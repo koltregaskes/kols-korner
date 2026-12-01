@@ -1,11 +1,103 @@
 {
-  "generated": "2026-11-30T16:50:44.108Z",
+  "generated": "2026-12-01T23:47:37.627Z",
   "site": "Kol's Korner",
   "article_count": 15,
   "articles": [
     {
-      "title": "Pangram says it doesn’t train on submissions. @Vanessid’s objection is consent.",
-      "url": "https://www.digg.com/ai/ft9u3fjf",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch",
+        "announcement",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-01T23:45:58.000Z",
+      "summary": "Jensen Huang has resigned from Nvidia following an affair, which could have ramifications for national security as the U.S. and China race to develop the most advanced AI infrastructure.",
+      "category": "industry-media"
+    },
+    {
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch",
+        "announcement",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-01T23:25:16.000Z",
+      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "category": "industry-media"
+    },
+    {
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch",
+        "announcement",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-01T21:31:12.000Z",
+      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch",
+        "announcement",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-01T21:21:29.000Z",
+      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Cléo trains robot policies without task-specific human demos, junyi42 says",
+      "url": "https://www.digg.com/ai/5tkrmjdm",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -23,13 +115,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-11-30T16:46:15.401Z",
-      "summary": "Pangram says it doesn’t train on submissions; @Vanessid calls a book check without consent “theft.”",
+      "date": "2026-12-01T21:16:22.767Z",
+      "summary": "Junyi42 says Cléo builds simulations, generates data and trains real-time robot policies, then repeats the loop.",
       "category": "industry-media"
     },
     {
-      "title": "Google backtracks on controversial AI training policy",
-      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -46,13 +138,13 @@
         "industry_move"
       ],
       "importance": 0.45,
-      "date": "2026-11-30T16:44:41.000Z",
-      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "date": "2026-12-01T20:50:04.000Z",
+      "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
       "category": "industry-media"
     },
     {
-      "title": "Sabrina Halper’s Will DePue episode puts AI sycophancy and Planet Nine on the same itinerary",
-      "url": "https://www.digg.com/ai/mzrvm3bw",
+      "title": "Ex-Anthropic employee warns of AI safety’s must-win trap",
+      "url": "https://www.digg.com/ai/9wumnfd9",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -70,32 +162,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-11-30T16:29:37.784Z",
-      "summary": "Halper announced a conversation about AI sycophancy, frontier-lab competition and independent research, including the search for Planet Nine.",
+      "date": "2026-12-01T20:26:35.034Z",
+      "summary": "Shaya Zarkesh urges rival AI labs to get past dueling essays, while crediting Anthropic’s own safety efforts.",
       "category": "industry-media"
     },
     {
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "source": "Hugging Face Blog",
-      "tags": [
-        "open_source",
-        "model_release",
-        "tool_use",
-        "agentic_framework"
-      ],
-      "matching_tags": [
-        "open_source",
-        "model_release"
-      ],
-      "importance": 0.45,
-      "date": "2026-11-30T16:17:39.000Z",
-      "summary": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "category": "platform-blog"
-    },
-    {
-      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -112,13 +185,13 @@
         "industry_move"
       ],
       "importance": 0.45,
-      "date": "2026-11-30T16:15:45.000Z",
-      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+      "date": "2026-12-01T20:16:23.000Z",
+      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
       "category": "industry-media"
     },
     {
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "title": "Meta’s Muse Charm is officially on sale",
+      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -135,13 +208,13 @@
         "industry_move"
       ],
       "importance": 0.45,
-      "date": "2026-11-30T15:59:45.000Z",
-      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+      "date": "2026-12-01T20:11:18.000Z",
+      "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
       "category": "industry-media"
     },
     {
-      "title": "A new AI scaling paper wants the whole training run, not just the final checkpoint",
-      "url": "https://www.digg.com/ai/2v3ar6fv",
+      "title": "Groktimus plays Diablo using Tesla self-driving techniques, @aelluswamy says",
+      "url": "https://www.digg.com/ai/lxe24jjj",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -159,36 +232,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-11-30T15:55:45.646Z",
-      "summary": "Researchers propose modeling losses, evaluation metrics and parameter norms throughout AI training, beyond the final checkpoint.",
+      "date": "2026-12-01T19:29:51.216Z",
+      "summary": "Groktimus takes in streaming video and outputs mouse and keyboard actions, according to @aelluswamy.",
       "category": "industry-media"
     },
     {
-      "title": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
-      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch",
-        "announcement",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "importance": 0.45,
-      "date": "2026-11-30T15:45:19.000Z",
-      "summary": "Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Bel-0 takes on encrypted AI. Keep your secrets out of the demo.",
-      "url": "https://www.digg.com/ai/tshdheyo",
+      "title": "Grok Bot announces event triggers, giving the timer a breather",
+      "url": "https://www.digg.com/ai/ha3isjvw",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -206,55 +256,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-11-30T15:17:10.243Z",
-      "summary": "Belfort’s Bel-0 computes on encrypted prompts, but a reported shared-key setup undercuts the demo’s promise of user-only privacy.",
+      "date": "2026-12-01T19:28:13.583Z",
+      "summary": "Grok Bot says routines can respond to messages, payments and replies without waiting for the next scheduled check.",
       "category": "industry-media"
     },
     {
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "source": "Hugging Face Blog",
-      "tags": [
-        "open_source",
-        "model_release",
-        "tool_use",
-        "agentic_framework"
-      ],
-      "matching_tags": [
-        "open_source",
-        "model_release"
-      ],
-      "importance": 0.45,
-      "date": "2026-11-30T15:10:01.000Z",
-      "summary": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "category": "platform-blog"
-    },
-    {
-      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch",
-        "announcement",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "importance": 0.45,
-      "date": "2026-11-30T15:05:53.000Z",
-      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Bret Taylor’s Truss wants AI-written code to come with proof",
-      "url": "https://www.digg.com/ai/g0irnohb",
+      "title": "AWS will bring Claude to customers’ own data centers, @wallstengine reports",
+      "url": "https://www.digg.com/ai/0n0wuff0",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -272,13 +280,36 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-11-30T14:55:18.936Z",
-      "summary": "The prototype language prioritizes reusable verification over easy human authoring, with code and its proof traveling together.",
+      "date": "2026-12-01T19:18:54.005Z",
+      "summary": "According to @wallstengine, AWS will run on-site Claude infrastructure while customers provide space and power.",
       "category": "industry-media"
     },
     {
-      "title": "prasenx credits “Sonnet Next” with an all-code three.js train ride",
-      "url": "https://www.digg.com/ai/dk8o25kh",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch",
+        "announcement",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-01T18:59:25.000Z",
+      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "category": "industry-media"
+    },
+    {
+      "title": "TerraFirma announces $290M Series B to put more construction robots to work",
+      "url": "https://www.digg.com/ai/p19alfq5",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -296,54 +327,32 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-11-30T14:48:28.032Z",
-      "summary": "prasenx says Claude Code routed the train-demo request to “Sonnet Next”; the demo site requires WebGPU.",
+      "date": "2026-12-01T18:58:06.081Z",
+      "summary": "The construction robotics company says its Felicis-led Series B values it at $2.9 billion.",
       "category": "industry-media"
     },
     {
-      "title": "This startup uses AI to predict building and bridge collapses from space",
-      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-      "source": "TechCrunch AI",
+      "title": "Meta’s $299 Muse Charm launches, but your phone can keep its job",
+      "url": "https://www.digg.com/ai/9i9dghnb",
+      "source": "Digg AI",
       "tags": [
         "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
         "industry_move"
       ],
       "matching_tags": [
-        "product_launch",
         "announcement",
-        "funding",
-        "acquisition",
-        "industry_move"
+        "industry_move",
+        "open_source",
+        "model_release",
+        "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-11-30T14:23:06.000Z",
-      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts",
-      "category": "industry-media"
-    },
-    {
-      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch",
-        "announcement",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "importance": 0.45,
-      "date": "2026-11-30T14:11:43.000Z",
-      "summary": "The eight-months-old startup raised a $200 million Series A led by Coatue.",
+      "date": "2026-12-01T18:56:52.149Z",
+      "summary": "The AI gadget is available to order in the US through Muse, with Meta store availability scheduled for December 3.",
       "category": "industry-media"
     }
   ],
