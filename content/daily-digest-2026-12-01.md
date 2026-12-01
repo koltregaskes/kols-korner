@@ -1,7 +1,7 @@
 ---
 title: "Daily Digest: Tuesday, 1 December 2026"
 date: 2026-12-01
-tags: ["ai", "news", "digest", "model_release", "hardware", "product_launch", "open_source", "ai_safety", "reasoning", "regulation", "policy", "acquisition", "industry_move", "opinion"]
+tags: ["ai", "news", "digest", "model_release", "open_source", "hardware", "regulation", "policy", "industry_move"]
 summary: "AI and technology news digest for Tuesday, 1 December 2026"
 ---
 
@@ -10,38 +10,6 @@ summary: "AI and technology news digest for Tuesday, 1 December 2026"
 This dated roundup collects the most interesting AI and technology developments found for Tuesday, 1 December 2026.
 
 ## Research & Products
-
-### NVIDIA releases AutoFA to diagnose why AI models fail—not just count mistakes
-
-The open-source toolkit combines standard error labels with agents that search for recurring problems. NVIDIA’s examples show why the right diagnosis can point to very different fixes.
-
-[Read more](https://superpowerdaily.com/posts/nvidia-releases-autofa-to-diagnose-why-ai-models-fail-not-just-count-mistakes)
-
----
-
-### Reflection releases open AI safety benchmark and two model safeguards
-
-The release pairs a 1,500-conversation benchmark with live cyber monitoring and conversation review. Its strongest detection figures come from company-run tests.
-
-[Read more](https://superpowerdaily.com/posts/reflection-releases-open-ai-safety-benchmark-and-two-model-safeguards)
-
----
-
-### KT introduces business AI model it says can run on a single Nvidia B200
-
-A preview is available through Token Factory and OpenRouter. KT claims competitive reasoning and coding performance, with a technical report due by year-end.
-
-[Read more](https://superpowerdaily.com/posts/kt-introduces-business-ai-model-it-says-can-run-on-a-single-nvidia-b200)
-
----
-
-### Anthropic delays next-generation AI training as safety work holds up releases
-
-The precautionary slowdown is not a response to a safety incident. Amodei’s proposed legal limits would go further than the company’s current experiments.
-
-[Read more](https://superpowerdaily.com/posts/anthropic-delays-next-generation-ai-training-as-safety-work-holds-up-releases)
-
----
 
 ### State of Open Source on Hugging Face: Fall 2026
 
@@ -61,19 +29,29 @@ The precautionary slowdown is not a response to a safety incident. Amodei’s pr
 
 ---
 
+### Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion
+
+[Read more](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models)
+
+---
+
+### AutoFA: Towards Targeted AI Improvement
+
+[Read more](https://huggingface.co/blog/nvidia/autofa)
+
+---
+
+### Edge AI in wonderland
+
+[Read more](https://huggingface.co/blog/Arm/edge-ai-in-wonderland)
+
+---
+
 ## Policy & Ethics
 
 ### Three questions facing Nvidia's Jensen Huang as he appears before Congress The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.
 
 [Read more](https://www.bbc.com/news/articles/c6174w90yr4eo)
-
----
-
-### Nvidia to require chip-location checks for non-U.S. AI cloud providers
-
-The Fleet Intelligence requirement is part of a wider compliance package covering remote cloud access, customer-site checks and new senior oversight roles.
-
-[Read more](https://superpowerdaily.com/posts/nvidia-to-require-chip-location-checks-for-non-u-s-ai-cloud-providers)
 
 ---
 
@@ -93,31 +71,11 @@ This story originally appeared in The Algorithm, our weekly newsletter on AI. To
 
 ---
 
-## Industry
+### Google backtracks on controversial AI training policy
 
-### France acquires Harmattan AI’s autonomous counter-drone defense system
+The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.
 
-Harmattan AI says the first order is ready for deployment. The contract lets France buy more without negotiating a new agreement.
-
-[Read more](https://superpowerdaily.com/posts/france-acquires-harmattan-ai-s-autonomous-counter-drone-defense-system)
-
----
-
-### Awin acquires majority stake in Upfluence, adding AI tools for creator campaigns
-
-The deal pairs creator discovery, outreach and negotiation tools with Awin’s advertiser network. Customers will keep their existing platforms and contacts.
-
-[Read more](https://superpowerdaily.com/posts/awin-acquires-majority-stake-in-upfluence-adding-ai-tools-for-creator-campaigns)
-
----
-
-## Tags: ai_safety, opinion
-
-### AI safety institute will gather roughly 50 mathematicians, co-founder says
-
-The Bay Area gathering is due to begin in January. Founding scientific director Jacob Tsimerman argues that testing AI behavior is not enough to understand it.
-
-[Read more](https://superpowerdaily.com/posts/ai-safety-institute-will-gather-roughly-50-mathematicians-co-founder-says)
+[Read more](https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/)
 
 ---
 
@@ -128,6 +86,34 @@ The Bay Area gathering is due to begin in January. Founding scientific director 
 Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now WorldLeague says powerful AI systems are beginning to get good at general-purpose robotics:…Once AI systems are generally good at robots, the singularity will really get going…Researchers with the National University of Singapore have built […]
 
 [Read more](https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/)
+
+---
+
+### Training Compute-Optimal Large Language Models
+
+[Read more](https://paperswithcode.com/papers/2203.15556)
+
+---
+
+### How gaming chip maker Nvidia became an AI giant worth trillions – in charts In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.
+
+[Read more](https://www.bbc.com/news/articles/cmlywr43871do)
+
+---
+
+### Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia
+
+Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.
+
+[Read more](https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/)
+
+---
+
+## Industry
+
+### Burnham wants to lead on AI security - but international agreement won't be easy Andy Burnham told MPs that AI could tip into a technology that creates significant harm.
+
+[Read more](https://www.bbc.com/news/articles/c8n501602qwzo)
 
 ---
 
