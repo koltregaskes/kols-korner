@@ -1,7 +1,7 @@
 ---
 title: "Daily Digest: Tuesday, 1 December 2026"
 date: 2026-12-01
-tags: ["ai", "news", "digest", "model_release", "open_source", "hardware", "regulation", "policy", "industry_move"]
+tags: ["ai", "news", "digest", "hardware", "product_launch", "announcement", "open_source", "model_release", "reasoning", "policy", "regulation"]
 summary: "AI and technology news digest for Tuesday, 1 December 2026"
 ---
 
@@ -11,15 +11,17 @@ This dated roundup collects the most interesting AI and technology developments 
 
 ## Research & Products
 
-### State of Open Source on Hugging Face: Fall 2026
+### NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks
 
-[Read more](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)
+NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]
+
+[Read more](https://blogs.nvidia.com/blog/open-model-risk-management-framework/)
 
 ---
 
-### A new model helps AI and humans team up effectively
+### State of Open Source on Hugging Face: Fall 2026
 
-[Read more](https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130)
+[Read more](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)
 
 ---
 
@@ -47,19 +49,51 @@ This dated roundup collects the most interesting AI and technology developments 
 
 ---
 
-## Policy & Ethics
+## Tags: hardware, announcement, open_source
 
-### Three questions facing Nvidia's Jensen Huang as he appears before Congress The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.
+### NVIDIA Advances Wireless Networks as Platforms for Physical AI
 
-[Read more](https://www.bbc.com/news/articles/c6174w90yr4eo)
+Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]
+
+[Read more](https://blogs.nvidia.com/blog/wireless-networks-physical-ai/)
 
 ---
+
+## Tags: hardware, reasoning
+
+### Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research
+
+NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]
+
+[Read more](https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/)
+
+---
+
+## Tags: hardware, open_source
+
+### NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device
+
+As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware — including NVIDIA RTX Spark, […]
+
+[Read more](https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/)
+
+---
+
+## Policy & Ethics
 
 ### Nvidia tightens chip controls as Huang rebuilds trust after governance shock
 
 Nvidia is tightening compliance controls on AI chips after board turmoil, new export scrutiny, and Jensen Huang’s return to the top job. The post Nvidia tightens chip controls as Huang rebuilds trust after governance shock appeared first on Superintelligence News - Artificial Intelligence News .
 
 [Read more](https://superintelligencenews.com/companies/nvidia-compliance-controls-board-turmoil/)
+
+---
+
+### Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing
+
+The newly reinstated Nvidia CEO is set to testify to House and Senate committees this week, setting up a likely lengthy series of investigations into how the company's top AI chips ended up in China.
+
+[Read more](https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings)
 
 ---
 
@@ -71,11 +105,9 @@ This story originally appeared in The Algorithm, our weekly newsletter on AI. To
 
 ---
 
-### Google backtracks on controversial AI training policy
+### Anthropic says it delayed its next model’s pretraining—and wants AI speed limits in law
 
-The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.
-
-[Read more](https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/)
+[Read more](https://www.digg.com/ai/a837kbv8)
 
 ---
 
@@ -92,28 +124,6 @@ Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, c
 ### Training Compute-Optimal Large Language Models
 
 [Read more](https://paperswithcode.com/papers/2203.15556)
-
----
-
-### How gaming chip maker Nvidia became an AI giant worth trillions – in charts In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.
-
-[Read more](https://www.bbc.com/news/articles/cmlywr43871do)
-
----
-
-### Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia
-
-Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.
-
-[Read more](https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/)
-
----
-
-## Industry
-
-### Burnham wants to lead on AI security - but international agreement won't be easy Andy Burnham told MPs that AI could tip into a technology that creates significant harm.
-
-[Read more](https://www.bbc.com/news/articles/c8n501602qwzo)
 
 ---
 
