@@ -2093,7 +2093,9 @@ ${newsCards}
 
   refreshed = `${refreshed.slice(0, sectionStart)}${newsSection}${refreshed.slice(sectionEnd + '</section>'.length)}`;
 
-  if (!refreshed.includes(latestNews[0].title) || !refreshed.includes(latestNewsShortDate)) {
+  // The cards are written through escapeHtml, so compare against the escaped title.
+  // A raw comparison fails for any title with an apostrophe, ampersand or quote.
+  if (!refreshed.includes(escapeHtml(latestNews[0].title)) || !refreshed.includes(latestNewsShortDate)) {
     throw new Error('Broadsheet homepage news refresh did not write the latest article and date.');
   }
 
@@ -2116,8 +2118,11 @@ async function writeHomePage(items, newsArticles = []) {
       console.log('[refresh] Preserved the broadsheet homepage and refreshed its live news desk.');
       return;
     }
-  } catch {
-    // No existing file; proceed with normal generation below.
+  } catch (error) {
+    // Only a missing file falls through to generation. Any other failure (for example a
+    // refresh error) must stop the build, otherwise the legacy template silently replaces
+    // the broadsheet homepage and drops its mailto form-action policy.
+    if (error?.code !== 'ENOENT') throw error;
   }
 
   const sortedItems = [...items].sort((a, b) => new Date(b.updatedTime) - new Date(a.updatedTime));
