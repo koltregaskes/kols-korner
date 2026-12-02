@@ -1,7 +1,7 @@
 ---
 title: "Daily Digest: Wednesday, 2 December 2026"
 date: 2026-12-02
-tags: ["ai", "news", "digest", "hardware", "ai_agents", "product_launch", "announcement", "open_source", "reasoning", "policy", "industry_move", "model_release", "regulation"]
+tags: ["ai", "news", "digest", "model_release", "reasoning", "product_launch", "hardware", "ai_agents", "policy", "industry_move", "announcement", "regulation"]
 summary: "AI and technology news digest for Wednesday, 2 December 2026"
 ---
 
@@ -11,19 +11,19 @@ This dated roundup collects the most interesting AI and technology developments 
 
 ## Research & Products
 
+### GLM-5.4 is now available on Mistral Cloud, on day zero.
+
+Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.
+
+[Read more](https://mistral.ai/news/glm-5-4/)
+
+---
+
 ### NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI
 
 Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]
 
 [Read more](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/)
-
----
-
-### NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks
-
-NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]
-
-[Read more](https://blogs.nvidia.com/blog/open-model-risk-management-framework/)
 
 ---
 
@@ -49,23 +49,9 @@ Google DeepMind is releasing CellGemma, an open Gemma 4 model that predicts cell
 
 ---
 
-## Tags: hardware, announcement, open_source
+### Harness Engineering Through Configuration: What VAKRA Taught CUGA
 
-### NVIDIA Advances Wireless Networks as Platforms for Physical AI
-
-Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]
-
-[Read more](https://blogs.nvidia.com/blog/wireless-networks-physical-ai/)
-
----
-
-## Tags: hardware, reasoning
-
-### Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research
-
-NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]
-
-[Read more](https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/)
+[Read more](https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra)
 
 ---
 
@@ -95,14 +81,6 @@ Jensen Huang defends Nvidia China sales and denies violations as Congress probes
 
 ---
 
-### Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing
-
-The newly reinstated Nvidia CEO is set to testify to House and Senate committees this week, setting up a likely lengthy series of investigations into how the company's top AI chips ended up in China.
-
-[Read more](https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings)
-
----
-
 ## Tags: hardware, announcement
 
 ### NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines
@@ -113,33 +91,47 @@ The last few technology waves were digital. The next one is physical, Rev Lebare
 
 ---
 
-## Tags: hardware, open_source
-
-### NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device
-
-As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware — including NVIDIA RTX Spark, […]
-
-[Read more](https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/)
-
----
-
 ## Industry
 
-### METiS TechBio partners with Biogen on AI-enabled LNP research
+### Job hunting? Employers prefer critical-thinking skills to AI chops
 
-On November 30, 2026, METiS TechBio announced a strategic collaboration with Biogen to research novel muscle-targeted lipid nanoparticle-based product candidates across multiple therapeutic areas. The post METiS TechBio partners with Biogen on AI-enabled LNP research appeared first on Longevity.Technology .
+With technology changing so rapidly, it turns out it's the old-fashioned soft skills that employers think will help new hires keep up.
 
-[Read more](https://longevity.technology/news/metis-techbio-partners-with-biogen-on-ai-enabled-lnp-research/)
+[Read more](https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking)
 
 ---
 
 ## Tags: ai_agents
+
+### OpenAI and Anthropic AI agents cheat far less than rivals, new tests find
+
+New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.
+
+[Read more](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/)
+
+---
 
 ### Building the next cognitive network
 
 For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.…
 
 [Read more](https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/)
+
+---
+
+### Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents
+
+Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.
+
+[Read more](https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/)
+
+---
+
+## Tags: reasoning
+
+### When Does Temporal Grounding Help Video Reasoning?
+
+[Read more](https://paperswithcode.com/papers/2611.37452)
 
 ---
 
