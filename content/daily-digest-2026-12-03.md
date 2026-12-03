@@ -1,7 +1,7 @@
 ---
 title: "Daily Digest: Thursday, 3 December 2026"
 date: 2026-12-03
-tags: ["ai", "news", "digest", "model_release", "reasoning", "product_launch", "ai_agents", "hardware", "regulation", "industry_move", "announcement", "policy", "ai_safety", "open_source"]
+tags: ["ai", "news", "digest", "hardware", "regulation", "ai_agents", "product_launch", "announcement", "industry_move", "ai_safety", "policy", "open_source", "model_release", "acquisition"]
 summary: "AI and technology news digest for Thursday, 3 December 2026"
 ---
 
@@ -9,21 +9,69 @@ summary: "AI and technology news digest for Thursday, 3 December 2026"
 
 This dated roundup collects the most interesting AI and technology developments found for Thursday, 3 December 2026.
 
-## Research & Products
+## Policy & Ethics
 
-### GLM-5.4 is now available on Mistral Cloud, on day zero.
+### Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’
 
-Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.
+The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.
 
-[Read more](https://mistral.ai/news/glm-5-4/)
+[Read more](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/)
 
 ---
+
+### How Jensen Huang Operates as Silicon Valley’s Most Powerful Deal Maker
+
+Mr. Huang, who is expected to testify in a Senate hearing on Thursday, has made himself the linchpin of the tech industry’s artificial intelligence boom.
+
+[Read more](https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html)
+
+---
+
+### Nvidia’s Jensen Huang Faces Congress After Reinstatement and China Chip Scrutiny
+
+Jensen Huang is back at Nvidia and in Congress’s sights over Nvidia China chips, Megaspeed ties and export-control concerns. The post Nvidia’s Jensen Huang Faces Congress After Reinstatement and China Chip Scrutiny appeared first on Superintelligence News - Artificial Intelligence News .
+
+[Read more](https://superintelligencenews.com/companies/nvidia-china-chips-jensen-huang-scrutiny/)
+
+---
+
+### WATCH LIVE: Nvidia CEO Jensen Huang testifies to Senate committee
+
+The CEO is facing questions over how his company's advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U.S. officials say had contact with Chinese intelligence.
+
+[Read more](https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing)
+
+---
+
+### Huang’s Closed-Door Capitol Hill Hearing Exposes the Fault Line Between Nvidia’s China Sales and Washington’s Trust Gap
+
+Huang’s closed-door hearing put Nvidia export controls under fresh scrutiny as lawmakers pressed China diversion, spy ties and compliance gaps. The post Huang’s Closed-Door Capitol Hill Hearing Exposes the Fault Line Between Nvidia’s China Sales and Washington’s Trust Gap appeared first on Superintelligence News - Artificial Intelligence News .
+
+[Read more](https://superintelligencenews.com/companies/nvidia-export-controls-hearing-china-scrutiny/)
+
+---
+
+### Warren turns Nvidia’s China sales into a Senate showdown with Jensen Huang
+
+Warren attacked Nvidia’s China sales at a Senate hearing as Huang pushed H200 access, sharpening Washington’s chip fight. The post Warren turns Nvidia’s China sales into a Senate showdown with Jensen Huang appeared first on Superintelligence News - Artificial Intelligence News .
+
+[Read more](https://superintelligencenews.com/companies/nvidia-china-sales-warren-senate-attack/)
+
+---
+
+## Research & Products
 
 ### Telegram launches Dictator AI agent in beta for macOS
 
 Telegram's Dictator AI agent is in beta for macOS, with API or local models, custom agents and an AI Assistant tab, but limited channel access.
 
 [Read more](https://www.testingcatalog.com/telegram-launches-dictator-ai-agent-in-beta-for-macos/)
+
+---
+
+### Baseten announces $3B round to help companies wrangle AI models
+
+[Read more](https://www.digg.com/ai/d22gy4ls)
 
 ---
 
@@ -41,81 +89,25 @@ Google is following last month’s Neon launch with Gemini 4 Live and Gemini 4 L
 
 ---
 
+### VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs
+
+[Read more](https://huggingface.co/blog/qvac/visionpsy2-blog)
+
+---
+
 ### Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning
 
 [Read more](https://huggingface.co/blog/allenai/molmoweb2)
 
 ---
 
-### Bezos introduces Ergo, Amazon’s 1.1-trillion-parameter open AI model
-
-[Read more](https://www.digg.com/ai/exktyj5n)
-
----
-
-### Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding
-
-[Read more](https://mistral.ai/news/keyrings-textorca-watermark/)
-
----
-
-### Content authenticity and detection tools for generative AI transparency
-
-[Read more](https://mistral.ai/news/content-authenticity/)
-
----
-
-## Policy & Ethics
-
-### Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’
-
-The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.
-
-[Read more](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/)
-
----
-
-### Huang’s Closed-Door Capitol Hill Hearing Exposes the Fault Line Between Nvidia’s China Sales and Washington’s Trust Gap
-
-Huang’s closed-door hearing put Nvidia export controls under fresh scrutiny as lawmakers pressed China diversion, spy ties and compliance gaps. The post Huang’s Closed-Door Capitol Hill Hearing Exposes the Fault Line Between Nvidia’s China Sales and Washington’s Trust Gap appeared first on Superintelligence News - Artificial Intelligence News .
-
-[Read more](https://superintelligencenews.com/companies/nvidia-export-controls-hearing-china-scrutiny/)
-
----
-
 ## Industry
 
-### Job hunting? Employers prefer critical-thinking skills to AI chops
+### We're Gonna Die By Default: Zvi Mowshowitz on ASI Preparedness, from The AI Alignment Podcast
 
-With technology changing so rapidly, it turns out it's the old-fashioned soft skills that employers think will help new hires keep up.
+Zvi Mowshowitz joins James Bowler to discuss preparedness for artificial superintelligence. The conversation examines frontier lab safety efforts, the limitations of current alignment frameworks, and neglected priorities in AI governance.
 
-[Read more](https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking)
-
----
-
-## Tags: ai_agents
-
-### Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents
-
-Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.
-
-[Read more](https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/)
-
----
-
-## Tags: ai_safety
-
-### Ex-Anthropic employee warns of AI safety’s must-win trap
-
-[Read more](https://www.digg.com/ai/9wumnfd9)
-
----
-
-## Tags: reasoning
-
-### When Does Temporal Grounding Help Video Reasoning?
-
-[Read more](https://paperswithcode.com/papers/2611.37452)
+[Read more](https://www.cognitiverevolution.ai/we-re-gonna-die-by-default-zvi-mowshowitz-on-asi-preparedness-from-the-ai-alignment-podcast/)
 
 ---
 
@@ -126,6 +118,16 @@ Ora, valued at $435M just six months after its founding, is working with Google,
 The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.
 
 [Read more](https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/)
+
+---
+
+## Tags: acquisition
+
+### Amid reorganization, Automattic buys an AI design tool for WordPress
+
+Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.
+
+[Read more](https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/)
 
 ---
 
