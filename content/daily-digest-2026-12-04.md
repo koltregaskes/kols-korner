@@ -1,7 +1,7 @@
 ---
 title: "Daily Digest: Friday, 4 December 2026"
 date: 2026-12-04
-tags: ["ai", "news", "digest", "product_launch", "announcement", "hardware", "regulation", "industry_move", "open_source", "ai_safety", "acquisition", "model_release"]
+tags: ["ai", "news", "digest", "model_release", "product_launch", "hardware", "regulation", "announcement", "open_source", "industry_move", "acquisition"]
 summary: "AI and technology news digest for Friday, 4 December 2026"
 ---
 
@@ -11,9 +11,23 @@ This dated roundup collects the most interesting AI and technology developments 
 
 ## Research & Products
 
+### Salesforce releases SOV-Omni-1-Mini, a voice AI that needs help talking back
+
+[Read more](https://www.digg.com/ai/9elf96t5)
+
+---
+
 ### Baseten announces $3B round to help companies wrangle AI models
 
 [Read more](https://www.digg.com/ai/d22gy4ls)
+
+---
+
+### ETH Zurich’s HumanLean aims to fix AI math proofs before researchers trust them
+
+ETH Zurich’s HumanLean aims to clean up AI math proofs after WIRED found theorem mismatches in releases from OpenAI and others. The post ETH Zurich’s HumanLean aims to fix AI math proofs before researchers trust them appeared first on Superintelligence News - Artificial Intelligence News .
+
+[Read more](https://superintelligencenews.com/ai-fields/large-language-models/ai-math-proofs-humanlean/)
 
 ---
 
@@ -25,9 +39,9 @@ Emergent launches Google Ads automation for its users, betting on AI-driven cust
 
 ---
 
-### Molmo 3: Bringing 3D understanding and grounding to an open vision-language model
+### Welcome Qwen 4: Cutting-edge intelligence on-device
 
-[Read more](https://huggingface.co/blog/allenai/molmo3)
+[Read more](https://huggingface.co/blog/qwen4)
 
 ---
 
@@ -47,27 +61,11 @@ Mr. Huang, who is expected to testify in a Senate hearing on Thursday, has made 
 
 ---
 
-### Warren turns Nvidia’s China sales into a Senate showdown with Jensen Huang
+### Morning news brief
 
-Warren attacked Nvidia’s China sales at a Senate hearing as Huang pushed H200 access, sharpening Washington’s chip fight. The post Warren turns Nvidia’s China sales into a Senate showdown with Jensen Huang appeared first on Superintelligence News - Artificial Intelligence News .
+Nvidia CEO Jensen Huang faced extensive questions during a contentious Senate hearing, NSA warns AI labs have discovered a potential threat to encryption, fears grow that U.S.-Iran war is expanding.
 
-[Read more](https://superintelligencenews.com/companies/nvidia-china-sales-warren-senate-attack/)
-
----
-
-### Nvidia’s Jensen Huang Faces Congress After Reinstatement and China Chip Scrutiny
-
-Jensen Huang is back at Nvidia and in Congress’s sights over Nvidia China chips, Megaspeed ties and export-control concerns. The post Nvidia’s Jensen Huang Faces Congress After Reinstatement and China Chip Scrutiny appeared first on Superintelligence News - Artificial Intelligence News .
-
-[Read more](https://superintelligencenews.com/companies/nvidia-china-chips-jensen-huang-scrutiny/)
-
----
-
-### Nvidia CEO Jensen Huang testifies to Senate committee
-
-The CEO is facing questions over how his company's advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U.S. officials say had contact with Chinese intelligence.
-
-[Read more](https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing)
+[Read more](https://www.npr.org/2026/12/04/nx-s1-6060041/morning-news-brief)
 
 ---
 
@@ -111,21 +109,19 @@ Huang acknowledged for the first time that Nvidia's advanced AI chips were smugg
 
 ---
 
+### Warren turns Nvidia’s China sales into a Senate showdown with Jensen Huang
+
+Warren attacked Nvidia’s China sales at a Senate hearing as Huang pushed H200 access, sharpening Washington’s chip fight. The post Warren turns Nvidia’s China sales into a Senate showdown with Jensen Huang appeared first on Superintelligence News - Artificial Intelligence News .
+
+[Read more](https://superintelligencenews.com/companies/nvidia-china-sales-warren-senate-attack/)
+
+---
+
 ## Tags: hardware, open_source
 
 ### MiniMax M4 is here: a new frontier model optimized for non-Nvidia chips with open weights to come
 
 [Read more](https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come)
-
----
-
-## Industry
-
-### We're Gonna Die By Default: Zvi Mowshowitz on ASI Preparedness, from The AI Alignment Podcast
-
-Zvi Mowshowitz joins James Bowler to discuss preparedness for artificial superintelligence. The conversation examines frontier lab safety efforts, the limitations of current alignment frameworks, and neglected priorities in AI governance.
-
-[Read more](https://www.cognitiverevolution.ai/we-re-gonna-die-by-default-zvi-mowshowitz-on-asi-preparedness-from-the-ai-alignment-podcast/)
 
 ---
 
