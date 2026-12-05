@@ -31,7 +31,7 @@ Gemini Spark helps automate everyday tasks, from inbox summaries to local event 
 
 We’ve compiled an overview of some of the top alternative browsers available today aiming to challenge Chrome and Safari.
 
-[Read more](https://techcrunch.com/2026/05/30/as-the-browser-wars-heat-up-here-are-the-hottest-alternatives-to-chrome-and-safari-in-2026/)
+[Read more](https://techcrunch.com/2026/07/22/as-the-browser-wars-heat-up-here-are-the-hottest-alternatives-to-chrome-and-safari-in-2026/)
 
 ---
 
