@@ -119,7 +119,7 @@ Linq offers an API that lets companies offer their AI assistants via iMessage, R
 
 These physical notetakers transcribe audio and give users summaries and action items of meetings using AI. Some even offer live translation.
 
-[Read more](https://techcrunch.com/2026/02/02/ai-notetaker-hardware-devices-pins-pendants-record-transcribe/)
+[Read more](https://techcrunch.com/2026/03/20/ai-notetaker-hardware-devices-pins-pendants-record-transcribe/)
 
 ---
 
