@@ -245,24 +245,6 @@ test('a non-retryable HTTP response fails immediately and names the source', asy
   assert.equal(fs.existsSync(outputPath), false)
 })
 
-test('the refresh workflow fetches the shared config and commits only the feed', () => {
-  const workflow = fs.readFileSync(
-    path.join(import.meta.dirname, '..', '.github', 'workflows', 'refresh-routed-feed.yml'),
-    'utf8',
-  )
-  assert.match(workflow, /cron: '15 5 \* \* \*'/)
-  assert.match(workflow, /repository: koltregaskes\/ai-resource-hub/)
-  assert.match(workflow, /shared\/website-tools\/pipelines\/news/)
-  assert.match(workflow, /persist-credentials: false/)
-  assert.match(workflow, /node scripts\/refresh-routed-feed\.mjs --pipeline/)
-  assert.match(workflow, /git add -- news-digests\/news-feed-latest.json/)
-  assert.doesNotMatch(workflow, /git add -A|git add \./)
-  assert.match(workflow, /gh workflow run pages\.yml --ref main/)
-  assert.match(workflow, /actions: write/)
-  assert.doesNotMatch(workflow, /actions\/deploy-pages@|Archive Pages artifact/)
-  assert.doesNotMatch(workflow, /secrets\.[A-Z0-9_]*(?:PAT|TOKEN)/)
-})
-
 test('one failed source does not discard two successful feeds', async () => {
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'kk-partial-'));
  pipeline(dir,['one','two','bad'].map(id=>({id,name:id,url:`https://example.com/${id}`,adapter:'rss',tags:['product_launch']})));

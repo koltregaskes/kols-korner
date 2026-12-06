@@ -16,14 +16,13 @@ The build uses [content/](../content/), [news-digests/](../news-digests/), track
 
 | Workflow | Trigger and action | Mini PC dependency |
 |---|---|---|
-| [refresh-routed-feed.yml](../.github/workflows/refresh-routed-feed.yml) | Daily 05:15 UTC; fetches using shared configuration from `koltregaskes/ai-resource-hub`, commits the routed feed and dispatches Pages when changed | GitHub-hosted Ubuntu; external repo access and sources still required |
+| [publish-routed-digest.yml](../.github/workflows/publish-routed-digest.yml) | Temporary publication fallback during the Mac handover. Disable after the Mac publisher proves live delivery. | Reads the committed feed. |
 | [routed-feed-freshness.yml](../.github/workflows/routed-feed-freshness.yml) | Daily 06:30 UTC; checks committed age and exact public feed bytes; retains `public-feed-proof` for 30 days | GitHub-hosted Ubuntu; public HTTPS required |
-| [publish-routed-digest.yml](../.github/workflows/publish-routed-digest.yml) | Daily 06:45 UTC or manual date; [publish-routed-news.mjs](../scripts/publish-routed-news.mjs) keeps existing dates, otherwise uses date-keyed input or committed feed, commits raw digest/post and explicitly dispatches Pages | GitHub-hosted Ubuntu; no Windows classifier file required for fallback |
 | [validate.yml](../.github/workflows/validate.yml) | PR, main push or manual; build, offline checks/tests and browser checks | GitHub-hosted Ubuntu |
 | [security.yml](../.github/workflows/security.yml) | PR, main push or manual; dependency audit, redacted history scan, internal/external links and static public boundary | GitHub-hosted Ubuntu; **no schedule** |
 | [daily-digest.yml](../.github/workflows/daily-digest.yml) | Manual build check only; does not publish | GitHub-hosted Ubuntu |
 
-These cron times are UTC: the same UK times in winter, one hour later during British Summer Time. Schedules can be delayed or missed. Feed proof runs before digest publication, so it does not prove that day's post. Bot commits explicitly dispatch Pages rather than relying on a bot push triggering another workflow. A dispatch succeeding does not prove a deployment succeeded.
+The Rooms OS central pipeline exports Kol’s Korner’s dated Markdown to the Mac. The Mac publisher builds the digest, imports the freshest central snapshot with `node scripts/import-mac-routed-feed.mjs PATH_TO_CENTRAL_DIGEST` and pushes the two issue files and feed JSON. The authenticated Mac push triggers Pages. Read the publisher receipt and exact Pages run before treating the issue as delivered.
 
 ## Rollback without force-pushing
 
@@ -87,7 +86,7 @@ Require a non-zero file count, every file matched, zero mismatched and zero unve
 | Held material | Existing copy and recovery boundary |
 |---|---|
 | Code, workflows, content and raw digests | Committed Git history in this repository on GitHub; local clones are additional copies only. No independent scheduled mirror, NAS backup, retention policy or tested off-site recovery is evidenced here. GitHub loss requires an existing trusted clone/archive. |
-| Routed input | [news-digests/news-feed-latest.json](../news-digests/news-feed-latest.json) is versioned when refresh commits. History retains earlier feeds; future refetching cannot reconstruct identical historical source bytes. Shared routing configuration lives in another repo and is not backed up here. |
+| Routed input | [news-digests/news-feed-latest.json](../news-digests/news-feed-latest.json) is versioned when the Mac publisher commits. History retains earlier feeds. Shared routing configuration lives in another repo and is not backed up here. |
 | Generated output and static assets | [site/](../site/) is tracked, including downloads; [site/data/](../site/data/) is rebuilt from inputs. A successful Pages artifact is the exact deployment copy, retained one day. Tracked output is useful recovery input but is not necessarily identical to a later Actions build. |
 | Proof and provider settings | Freshness artifacts last 30 days. Domain, DNS, TLS, Actions notification settings, repository variables and access settings are not restored by cloning. No server database, newsletter subscriber store or analytics collector is implemented, as recorded in [security-profile.json](security-profile.json). Reader favourites/flags live only in the reader's browser and have no server backup. |
 
@@ -113,7 +112,7 @@ git restore --source=GOOD_COMMIT_SHA -- news-digests/news-feed-latest.json
 node scripts/check-routed-feed-freshness.mjs
 ```
 
-A historical feed may correctly fail freshness: do not alter its timestamps to pass. Refresh through the existing owner/workflow or recover a genuinely fresh input, review differences, rebuild and run checks before a recovery PR. Preserve original essay and digest dates. Do not publish the detached historical checkout or overwrite current content wholesale. For exact artifact recovery, extract into a separate directory and compare all file hashes/counts with the saved artifact; after an approved redeploy, run [check-live.mjs](../scripts/check-live.mjs). Record actual restore results; no repository/data restoration or production rollback is claimed here.
+A historical feed may correctly fail freshness: do not alter its timestamps to pass. Refresh through the central Mac publisher or recover a genuinely fresh input, review differences, rebuild and run checks before a recovery PR. Preserve original essay and digest dates. Do not publish the detached historical checkout or overwrite current content wholesale. For exact artifact recovery, extract into a separate directory and compare all file hashes/counts with the saved artifact; after an approved redeploy, run [check-live.mjs](../scripts/check-live.mjs). Record actual restore results; no repository/data restoration or production rollback is claimed here.
 
 ## Failure alerts and response
 
@@ -121,16 +120,15 @@ A historical feed may correctly fail freshness: do not alter its timestamps to p
 
 | Failure | What the repository exposes today | First response |
 |---|---|---|
-| `publish-routed-digest` | Missing/stale fallback feed throws and fails; fresh empty feed explicitly says no matching items and skips deployment. An existing committed date is kept. Push/dispatch errors fail the job; no custom alert step. | Inspect source decision and date, upstream refresh, main commit and separately the Pages run. A publisher success is not a delivered post. |
-| `routed-feed-freshness` | [check-routed-feed-freshness.mjs](../scripts/check-routed-feed-freshness.mjs) fails on invalid/future or at least 24-hour-old generation/source data. [check-public-feed-proof.mjs](../scripts/check-public-feed-proof.mjs) runs even after failure, fails mismatches/HTTP errors and writes the proof artifact; artifact absence also fails upload. | Inspect proof/head and 05:15 refresh; verify committed and live bytes before retrying. An early missing-file read can prevent a proof file, so retain the failed job URL too. |
+| Mac routed-news publisher | The Mac receipt records central input, push, Pages and live digest readback. | Inspect the export, receipt, main commit and Pages run. |
+| `routed-feed-freshness` | [check-routed-feed-freshness.mjs](../scripts/check-routed-feed-freshness.mjs) fails on invalid or future-dated data, or a central export at least 24 hours old. [check-public-feed-proof.mjs](../scripts/check-public-feed-proof.mjs) runs even after failure, fails mismatches/HTTP errors and writes the proof artifact; artifact absence also fails upload. | Inspect proof/head and the central Mac export and publisher receipt; verify committed and live bytes before retrying. An early missing-file read can prevent a proof file, so retain the failed job URL too. |
 | `security` | **Not scheduled.** Audit, scanner and link/boundary jobs fail for detected errors. Some blocked/rate-limited external links are warnings/unverified and can leave a green job. | Inspect the exact failing job and head; retain redacted summaries only. Never open secrets. A green run is not comprehensive security acceptance. |
-| Refresh or Pages | Refresh fails on half-or-more source failures, preserving the feed; minority failures warn and can commit partial results. Pages build/deploy errors fail their run. | Preserve last good data/site, fix the specific error, then verify a fresh run and public output. |
+| Central feed import or Pages | The importer rejects an invalid or stale central export and preserves the last good feed. Pages build/deploy errors fail their run. | Preserve last good data/site, fix the specific error, then verify a fresh run and public output. |
 | A schedule never starts | No run means no failed-run notification. Freshness can catch an old feed only if its own schedule runs. No independent heartbeat or end-to-end digest delivery alert is configured. | Claude checks expected run presence daily and records missing execution as failed/unverified, not healthy. |
 
 Read-only triage from an already authenticated checkout:
 
 ```powershell
-gh run list --repo koltregaskes/kols-korner --workflow publish-routed-digest.yml --limit 5
 gh run list --repo koltregaskes/kols-korner --workflow routed-feed-freshness.yml --limit 5
 gh run list --repo koltregaskes/kols-korner --workflow security.yml --limit 5
 gh run view FAILED_RUN_ID --repo koltregaskes/kols-korner --json headSha,conclusion,url,jobs

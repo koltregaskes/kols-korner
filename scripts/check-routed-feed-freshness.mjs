@@ -2,9 +2,8 @@
 /**
  * Fails once the committed routed feed is a day old.
  *
- * This check runs on a schedule so a missed refresh is visible. The refresh
- * workflow is what fetches sources and commits the feed. This check does not
- * fetch or invent articles.
+ * The central Mac news publisher commits the site feed. The scheduled check
+ * reports stale input without fetching sources or writing content.
  */
 import fs from 'node:fs'
 import path from 'node:path'
@@ -13,7 +12,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url'
 const FEED_PATH = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'news-digests', 'news-feed-latest.json')
 const WARN_AFTER_DAYS = 1
 const HARD_MAX_DAYS = 3
-const MISSING_SOURCE = "The 05:15 UTC refresh fetches every source in the shared news sources.json and commits this file after a successful fetch, including an empty article list when nothing matches. A minority of failed sources is reported while successful sources are committed. A failure of half or more sources fails the refresh and preserves the previous file. This check means the committed feed was not replaced. Shared routing lists Kol's Korner as a destination (sites/kols-korner/news-digests)."
+const MISSING_SOURCE = 'Check the Rooms OS central export and Mac routed-news publisher receipt for Kol’s Korner. The publisher copies the central digest and imports the feed snapshot into news-digests/news-feed-latest.json.'
 
 export function assessRoutedFeedFreshness(feed, now = new Date()) {
   if (!feed || typeof feed !== 'object' || !Array.isArray(feed.articles)) {
@@ -39,7 +38,12 @@ export function assessRoutedFeedFreshness(feed, now = new Date()) {
   })
   if ([generatedMs, ...itemTimes].some(time => time > nowMs + 300000)) throw new Error('Routed feed timestamp is in the future.');
   const newestMs = itemTimes.length ? Math.max(...itemTimes) : generatedMs
-  const ageDays = Math.max(nowMs - generatedMs, nowMs - newestMs) / 86_400_000
+  // Central issues contain date-only or older source stories. The export timestamp
+  // measures delivery cadence; the story timestamps still detect future dates.
+  const ageMs = feed.provenance === 'rooms-os-central-news'
+    ? nowMs - generatedMs
+    : Math.max(nowMs - generatedMs, nowMs - newestMs)
+  const ageDays = ageMs / 86_400_000
 
   return {
     ageDays,
