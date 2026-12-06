@@ -543,7 +543,7 @@ body.news-page::before {
   border: 1px solid var(--color-border);
   background: var(--color-secondary);
   color: var(--color-text);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: var(--font-weight-semibold);
   cursor: pointer;
   transition: transform var(--duration-fast) var(--ease-standard), border-color var(--duration-fast) var(--ease-standard), color var(--duration-fast) var(--ease-standard), background var(--duration-fast) var(--ease-standard);
@@ -612,7 +612,7 @@ body.news-page::before {
   border-radius: 999px;
   border: 1px solid var(--color-border);
   background: var(--color-secondary);
-  font-size: 10px;
+  font-size: 12px;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--color-text-secondary);
@@ -964,7 +964,7 @@ body.news-page::before {
 
 .news-feed-label {
   color: var(--red);
-  font-size: 11px;
+  font-size: 12px;
 }
 
 .news-feed-title {

@@ -364,7 +364,7 @@ body {
   gap: 0.5rem;
   align-items: center;
   font-family: 'Berkeley Mono', ui-monospace, monospace;
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--text-muted);
@@ -417,7 +417,7 @@ body {
 .home-lead-readmore {
   margin: 0;
   font-family: 'Berkeley Mono', ui-monospace, monospace;
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
@@ -445,7 +445,7 @@ body {
 
 .home-shelf-label {
   font-family: 'Berkeley Mono', ui-monospace, monospace;
-  font-size: 0.7rem;
+  font-size: 0.8rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--text-muted);
@@ -481,7 +481,7 @@ body {
 
 .home-shelf-date {
   font-family: 'Berkeley Mono', ui-monospace, monospace;
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   letter-spacing: 0.05em;
   color: var(--text-muted);
   text-transform: uppercase;
@@ -504,7 +504,7 @@ body {
 
 .home-shelf-news-meta {
   font-family: 'Berkeley Mono', ui-monospace, monospace;
-  font-size: 0.74rem;
+  font-size: 0.8rem;
   letter-spacing: 0.05em;
   color: var(--text-muted);
   margin: 0 0 0.4rem;
@@ -512,7 +512,7 @@ body {
 
 .home-shelf-news-link {
   font-family: 'Berkeley Mono', ui-monospace, monospace;
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--accent);

@@ -4,13 +4,13 @@ Setup instructions for local development and GitHub Pages deployment.
 
 ## Prerequisites
 
-- Node.js 18+
+- Node.js 24 (matching GitHub Actions)
 - GitHub repository with Pages enabled
-- Optional Supabase project for the newsletter form
 
 ## Local Build
 
 ```bash
+npm ci
 node scripts/build.mjs
 ```
 
@@ -25,6 +25,7 @@ CUSTOM_DOMAIN=koltregaskes.com
 ## Local Preview
 
 ```bash
+npm ci
 node scripts/build.mjs
 cd site
 npx http-server -p 8080
@@ -80,3 +81,8 @@ The committed site builds without real Supabase credentials unless `SUPABASE_URL
 ### Custom domain mismatch
 
 Make sure the committed `CNAME`, the GitHub Pages custom domain setting, and your DNS records all use the same hostname.
+
+
+## Optional visit counts
+
+Provision the `kols-korner.goatcounter.com` site in the owner's GoatCounter account. Set the public GitHub Actions repository variable `KOLS_KORNER_GOATCOUNTER` to `1` and redeploy Pages to enable it. Use the dashboard to confirm a normal browser visit is counted. Clear the variable and redeploy to disable collection.

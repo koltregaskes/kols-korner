@@ -32,6 +32,7 @@ The shared news-gathering pipeline runs outside this repo. This repo consumes th
 ## Build
 
 ```bash
+npm ci
 node scripts/build.mjs
 python scripts/check-seo.py
 ```
@@ -84,6 +85,7 @@ CUSTOM_DOMAIN=koltregaskes.com
 ## Preview Locally
 
 ```bash
+npm ci
 node scripts/build.mjs
 cd site
 npx http-server -p 8080
