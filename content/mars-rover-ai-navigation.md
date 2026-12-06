@@ -62,4 +62,4 @@ The Mars rover is a proof of concept. The question isn't whether the tech works 
 ## Sources
 
 - [NASA on Perseverance's onboard AutoNav, 1 July 2021](https://science.nasa.gov/resource/computer-simulation-of-perseverances-first-autonav-drive/). AutoNav evaluates local routes and obstacles without input from Earth.
-- [JPL's first AI-planned drives report, 30 January 2026](https://www.jpl.nasa.gov/news/nasas-perseverance-rover-completes-first-ai-planned-drive-on-mars/). For the demonstration, Claude generated waypoints from JPL mission data on Earth. The rover executed the drives using its onboard navigation.
+- [JPL's first AI-planned drives report, 30 January 2026](https://www.nasa.gov/centers-and-facilities/jpl/nasas-perseverance-rover-completes-first-ai-planned-drive-on-mars/). For the demonstration, Claude generated waypoints from JPL mission data on Earth. The rover executed the drives using its onboard navigation.

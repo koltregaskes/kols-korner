@@ -39,4 +39,3 @@ Efficient, if nothing else.
 ## Sources
 
 - [SpaceX acquisition announcement, 2 February 2026](https://www.spacex.com/updates?s=04). The announcement discusses orbital data centres and making life multiplanetary. It does not contain the quoted phrase about autonomous spacecraft and robotic Mars colonies.
-- [Reuters coverage of the acquisition, 2 February 2026](https://ca.investing.com/news/stock-market-news/spacex-acquires-xai-as-musk-looks-to-unify-ai-and-space-ambitions-4433315).
