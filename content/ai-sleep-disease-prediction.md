@@ -10,7 +10,7 @@ image: Kol_Tregaskes_Editorial_photography_of_a_minimal_bedroom_at_nig_42507124-
 
 # AI Can Now Predict Diseases From How You Sleep
 
-Researchers have developed AI models that can [predict neurodegenerative diseases](https://www.crescendo.ai/news/latest-ai-news-and-updates) years before symptoms appear, just by analysing sleep patterns. Early detection for Parkinson's, Alzheimer's, and similar conditions. Potentially life-changing.
+Researchers have developed AI models that can [predict neurodegenerative diseases](https://pmc.ncbi.nlm.nih.gov/articles/PMC12920147/) years before symptoms appear, just by analysing sleep patterns. Early detection for Parkinson's, Alzheimer's, and similar conditions. Potentially life-changing.
 
 Also potentially a privacy nightmare, depending on who has access to your sleep data.
 
@@ -45,3 +45,7 @@ The tech isn't the problem. The governance is.
 If you're using sleep trackers, fitness wearables, or any device that monitors biometric data, ask yourself: *who has access to this, and what are they allowed to do with it?*
 
 Because the answer probably isn't "just you and your doctor."
+
+## Sources
+
+- [SleepFM study in Nature Medicine, 6 January 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC12920147/) and [Stanford Medicine's research summary, 6 January 2026](https://med.stanford.edu/news/all-news/2026/01/ai-sleep-disease.html). The study estimated future disease risk, including for Parkinson's disease and dementia, from clinical polysomnography recordings. It did not validate ordinary smartwatch data or show that it could diagnose an individual before symptoms.
