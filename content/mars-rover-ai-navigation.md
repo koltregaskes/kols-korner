@@ -10,7 +10,7 @@ image: Kol_Tregaskes_Editorial_photography_of_Mars_rover_on_rust-red_t_a3578ffd-
 
 # NASA's Mars Rover Just Got Smarter Than Its Engineers
 
-NASA's latest Mars rover has [achieved autonomous navigation](https://www.crescendo.ai/news/latest-ai-news-and-updates) using onboard AI. It can now plan routes, avoid obstacles, and make real-time decisions without waiting for commands from Earth.
+NASA's latest Mars rover has [achieved autonomous navigation](https://science.nasa.gov/resource/computer-simulation-of-perseverances-first-autonav-drive/) using onboard AI. It can now plan routes, avoid obstacles, and make real-time decisions without waiting for commands from Earth.
 
 This is a bigger deal than it sounds.
 
@@ -58,3 +58,8 @@ But the same AI principles - operate independently, make real-time decisions, ad
 Self-driving cars. Autonomous weapons. Critical infrastructure management. We're building systems that are too fast and too complex for meaningful human oversight, and we're doing it because the alternative (slow, manual control) isn't competitive.
 
 The Mars rover is a proof of concept. The question isn't whether the tech works - it clearly does. The question is where else we deploy it, and what happens when it makes a decision we wouldn't have made.
+
+## Sources
+
+- [NASA on Perseverance's onboard AutoNav, 1 July 2021](https://science.nasa.gov/resource/computer-simulation-of-perseverances-first-autonav-drive/). AutoNav evaluates local routes and obstacles without input from Earth.
+- [JPL's first AI-planned drives report, 30 January 2026](https://www.jpl.nasa.gov/news/nasas-perseverance-rover-completes-first-ai-planned-drive-on-mars/). For the demonstration, Claude generated waypoints from JPL mission data on Earth. The rover executed the drives using its onboard navigation.
