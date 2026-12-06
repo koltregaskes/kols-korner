@@ -28,6 +28,8 @@ jobs:
           node-version: "24.22.1"
           package-manager-cache: false
 
+      - run: npm ci
+
       - name: Build site from committed content
         run: node scripts/build.mjs
         env:

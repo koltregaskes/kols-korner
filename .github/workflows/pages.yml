@@ -30,11 +30,14 @@ jobs:
           node-version: "24.22.1"
           package-manager-cache: false
 
+      - run: npm ci
+
       - name: Build site from markdown
         run: node scripts/build.mjs
         env:
           GITHUB_OWNER: ${{ github.repository_owner }}
           GITHUB_REPO: ${{ github.event.repository.name }}
+          KOLS_KORNER_GOATCOUNTER: ${{ vars.KOLS_KORNER_GOATCOUNTER }}
           CUSTOM_DOMAIN: ${{ vars.CUSTOM_DOMAIN }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
@@ -50,6 +53,7 @@ jobs:
       - name: Validate metadata, sitemap and RSS before deployment
         run: python scripts/check-seo.py
         env:
+          KOLS_KORNER_GOATCOUNTER: ${{ vars.KOLS_KORNER_GOATCOUNTER }}
           CUSTOM_DOMAIN: ${{ vars.CUSTOM_DOMAIN }}
 
       - name: Verify every HTML meta policy and the unapplied header proposal

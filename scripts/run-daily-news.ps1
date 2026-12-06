@@ -183,6 +183,7 @@ try {
 
   Invoke-NativeStep -FilePath 'node' -ArgumentList @('scripts/generate-daily-digest.mjs', '--date', $TargetDate, '--allow-empty', '--force') -FailureLabel 'generate-daily-digest'
 
+  Invoke-NativeStep -FilePath $(if ($env:OS -eq 'Windows_NT') { 'npm.cmd' } else { 'npm' }) -ArgumentList @('ci') -FailureLabel 'build dependency installation'
   Invoke-NativeStep -FilePath 'node' -ArgumentList @('scripts/build.mjs') -FailureLabel 'build'
 
   $generatedChanges = @(

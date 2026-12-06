@@ -16,7 +16,16 @@ export async function secureHtml(root = 'site') {
       const file = path.join(dir, entry.name);
       if (entry.isDirectory()) await walk(file);
       else if (/\.html$/i.test(entry.name)) {
-        const html = await fs.readFile(file, 'utf8');
+        const original = await fs.readFile(file, 'utf8');
+        let html = original.replace(/(<meta\s+http-equiv="Content-Security-Policy"\s+content="[^"]*)connect-src 'self';/i,
+          "$1connect-src 'self' https://kols-korner.goatcounter.com;");
+        const relative = path.relative(root, file).split(path.sep).join('/');
+        const asset = path.posix.relative(path.posix.dirname(relative), 'assets/goatcounter.js');
+        html = html.replace(/\n?  <script data-kk-analytics src="[^"]+" defer><\/script>/g, '');
+        if (process.env.KOLS_KORNER_GOATCOUNTER === '1' &&
+            !/<meta\b[^>]*http-equiv="refresh"/i.test(html)) {
+          html = html.replace(/<\/body>/i, `  <script data-kk-analytics src="${asset}" defer></script>\n</body>`);
+        }
         let additions = '';
         if (!/http-equiv\s*=\s*["']Content-Security-Policy["']/i.test(html))
           additions += `\n  <meta http-equiv="Content-Security-Policy" content="${browserMeta.csp}">`;
@@ -25,8 +34,10 @@ export async function secureHtml(root = 'site') {
         if (additions) {
           if (!/<head\b[^>]*>/i.test(html)) throw new Error('Missing head: ' + file);
           // Keep the encoding declaration first where present.
-          const updated = html.replace(/(<head\b[^>]*>\s*(?:<meta\s+charset\s*=[^>]+>)?)/i, '$1' + additions);
-          await fs.writeFile(file, updated);
+          html = html.replace(/(<head\b[^>]*>\s*(?:<meta\s+charset\s*=[^>]+>)?)/i, '$1' + additions);
+        }
+        if (html !== original) {
+          await fs.writeFile(file, html);
           pages++;
         }
       }

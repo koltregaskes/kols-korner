@@ -60,7 +60,7 @@
             },
             "Content-Security-Policy": {
               "operation": "set",
-              "value": "default-src 'self'; script-src 'self' 'nonce-kk-jsonld'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' https: data: blob:; font-src 'self' https://fonts.gstatic.com; connect-src 'self'; media-src 'self' https: blob:; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-ancestors 'none';"
+              "value": "default-src 'self'; script-src 'self' 'nonce-kk-jsonld'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' https: data: blob:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://kols-korner.goatcounter.com; media-src 'self' https: blob:; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-ancestors 'none';"
             }
           }
         },
@@ -73,7 +73,7 @@
     "workerApi": "absent",
     "newsletterSending": "absent",
     "paymentProcessing": "absent",
-    "analyticsCollector": "absent"
+    "analyticsCollector": "GoatCounter, only when KOLS_KORNER_GOATCOUNTER is 1"
   },
   "contact": {
     "config": "site-config.json",
@@ -86,7 +86,7 @@
   },
   "pending": {
     "metaCoverage": "PR #34 intent carried onto current main; check-meta-security.py verifies every built HTML file including privacy, 404 and redirects. Deployment not verified.",
-    "analytics": "Collector contract held by #367 / #1498; do not invent a second collector",
+    "analytics": "Set Pages variable KOLS_KORNER_GOATCOUNTER to 1 only after the owner provisions kols-korner.goatcounter.com",
     "newsletter": "No email collection/sending in this build. Explicit launch not-required decision remains with #1495/#1496 owner",
     "monetisation": "Defer payment or donation integration until an approved umbrella support journey exists under #1502"
   },
@@ -97,11 +97,11 @@
     "staticSignatures": "not a JavaScript parser or comprehensive data-flow analysis"
   },
   "browserMeta": {
-    "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' https: data: blob:; font-src 'self' https://fonts.gstatic.com; connect-src 'self'; media-src 'self' https: blob:; object-src 'none'; base-uri 'self'; form-action 'self';",
+    "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' https: data: blob:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://kols-korner.goatcounter.com; media-src 'self' https: blob:; object-src 'none'; base-uri 'self'; form-action 'self';",
     "referrer": "strict-origin-when-cross-origin",
     "overrides": {
-      "index.html": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' https: data: blob:; font-src 'self' https://fonts.gstatic.com; connect-src 'self'; media-src 'self' https: blob:; object-src 'none'; base-uri 'self'; form-action 'self' mailto:;",
-      "news/index.html": "default-src 'self'; script-src 'self' 'nonce-kk-jsonld'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' https: data: blob:; font-src 'self' https://fonts.gstatic.com; connect-src 'self'; media-src 'self' https: blob:; object-src 'none'; base-uri 'self'; form-action 'self' mailto:;"
+      "index.html": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' https: data: blob:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://kols-korner.goatcounter.com; media-src 'self' https: blob:; object-src 'none'; base-uri 'self'; form-action 'self' mailto:;",
+      "news/index.html": "default-src 'self'; script-src 'self' 'nonce-kk-jsonld'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' https: data: blob:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://kols-korner.goatcounter.com; media-src 'self' https: blob:; object-src 'none'; base-uri 'self'; form-action 'self' mailto:;"
     }
   }
 }

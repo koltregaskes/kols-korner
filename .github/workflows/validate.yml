@@ -27,6 +27,8 @@ jobs:
           node-version: "24.22.1"
           package-manager-cache: false
 
+      - run: npm ci
+
       - name: Build site from markdown
         run: npm run build
         env:
@@ -58,8 +60,6 @@ jobs:
       - name: Verify operations runbook references
         run: node scripts/check-operations.mjs
 
-      - name: Install launch test dependencies
-        run: npm ci
       - name: Verify routed feed and digest recovery
         run: node --test tests/*.test.mjs scripts/publish-routed-news.test.mjs
       - name: Verify runner-installed Edge (no browser downloads)
