@@ -52,9 +52,9 @@ test('a one-day-old feed warns before it is three days old', () => {
   assert.equal(assessment.warn, true)
   assert.equal(assessment.hardFail, false)
   assert.ok(assessment.ageDays < HARD_MAX_DAYS)
-  assert.match(formatReport(assessment), /Missing source: The 05:15 UTC refresh/)
-  assert.match(MISSING_SOURCE, /sources\.json/)
-  assert.match(MISSING_SOURCE, /sites\/kols-korner\/news-digests/)
+  assert.match(formatReport(assessment), /Missing source: Check the Rooms OS central export/)
+  assert.match(MISSING_SOURCE, /Mac routed-news publisher receipt/)
+  assert.match(MISSING_SOURCE, /news-digests\/news-feed-latest\.json/)
 })
 
 test('the scheduled workflow runs this check every day and does not fetch', () => {
@@ -68,4 +68,16 @@ test('the scheduled workflow runs this check every day and does not fetch', () =
   assert.match(workflow, /workflow_dispatch:/)
   assert.doesNotMatch(workflow, /contents: write/)
   assert.doesNotMatch(workflow, /refresh-routed-feed/)
+})
+
+test('central delivery freshness uses the export timestamp even with date-only source dates', () => {
+  const feed = {
+    ...feedAt('2026-10-24T00:00:00Z'),
+    generated: '2026-10-25T23:20:00Z',
+    provenance: 'rooms-os-central-news',
+  }
+  assert.equal(assessRoutedFeedFreshness(feed, now).warn, false)
+  assert.equal(assessRoutedFeedFreshness(feed, new Date('2026-10-27')).warn, true)
+  feed.articles[0].date = '2026-10-27T00:00:00Z'
+  assert.throws(() => assessRoutedFeedFreshness(feed, now), /in the future/)
 })
