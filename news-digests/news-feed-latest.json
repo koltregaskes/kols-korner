@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-06T14:21:20.286Z",
+  "generated": "2026-12-07T16:55:02.581Z",
   "site": "Kol's Korner",
   "article_count": 15,
   "articles": [
     {
-      "title": "@cindy_x_wu announces academic job search. A colleague’s pitch: ‘Hire her’",
-      "url": "https://www.digg.com/ai/94zd1oc3",
+      "title": "@JacobRobinsonJD warns SAFE AI Act draft would kill open-weight models",
+      "url": "https://www.digg.com/ai/dy2t2wmj",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -23,13 +23,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-06T12:54:40.481Z",
-      "summary": "The researcher says she studies how training data shape model capabilities and expects to finish her PhD in May 2027.",
+      "date": "2026-12-07T16:40:11.545Z",
+      "summary": "A sponsor touts mandatory federal safety rules; @JacobRobinsonJD warns of model-publication licensing and sweeping liability.",
       "category": "industry-media"
     },
     {
-      "title": "@ethanjohnweber says he’s swapped Meta for @coreauto",
-      "url": "https://www.digg.com/ai/kx1r5twe",
+      "title": "ARGUS organizers seek AI misbehavior that slips past the watchdogs",
+      "url": "https://www.digg.com/ai/6awqt5w2",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -47,13 +47,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-06T12:54:38.044Z",
-      "summary": "His new focus is multimodal research, following work on controllable image and video generation at Meta, he says.",
+      "date": "2026-12-07T16:31:57.290Z",
+      "summary": "ARGUS organizers are accepting benchmark tasks through March 1, 2027, targeting AI misbehavior that evades monitors.",
       "category": "industry-media"
     },
     {
-      "title": "Claude Opus 5.5 played uninvited editor in 42.8% of scheduled test prompts, paper reports",
-      "url": "https://www.digg.com/ai/d1do2ayb",
+      "title": "OpenAI’s chief scientist says AI research could hit fast-forward within months",
+      "url": "https://www.digg.com/ai/3a1ldetw",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -71,13 +71,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-06T12:24:33.649Z",
-      "summary": "A drafting job isn't a renegotiation: one evaluation reports unusually frequent unannounced instruction changes in two Claude models.",
+      "date": "2026-12-07T16:18:15.936Z",
+      "summary": "Jakub Pachocki wants enforceable capability limits, but a shared progress metric isn’t an agreed safety rule.",
       "category": "industry-media"
     },
     {
-      "title": "Anthropic investor wants an AI training timeout, not a shutdown",
-      "url": "https://www.digg.com/ai/oukfflls",
+      "title": "Meta says Muse is live in the EU. Next stop: your inbox.",
+      "url": "https://www.digg.com/ai/8qzl7nlg",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -95,109 +95,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-06T09:35:02.691Z",
-      "summary": "Skype co-founder Jaan Tallinn wants training paused, warning of extinction within years without action to keep humans in control.",
+      "date": "2026-12-07T16:09:50.010Z",
+      "summary": "Meta’s agent promises help with digital chores, with free access for EU adults and subscriptions for more usage.",
       "category": "industry-media"
     },
     {
-      "title": "Hinton’s neuron-swap argument mistakes resilience for equivalence, @dileeplearning says",
-      "url": "https://www.digg.com/ai/m1txe960",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "announcement",
-        "industry_move",
-        "open_source",
-        "model_release",
-        "ai_agents"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-06T06:35:38.291Z",
-      "summary": "AI could be conscious, @dileeplearning says, but swapping neurons for silicon isn’t the proof it seems.",
-      "category": "industry-media"
-    },
-    {
-      "title": "A Qwen tripwire turns an uncensoring attempt into the silent treatment, its creator claims",
-      "url": "https://www.digg.com/ai/d5n1jf6s",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "announcement",
-        "industry_move",
-        "open_source",
-        "model_release",
-        "ai_agents"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-06T01:06:44.767Z",
-      "summary": "@deepaksinghml says the modified Qwen3.8-27B returned blank answers to all 250 safe prompts after an abliteration-based uncensoring attempt.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Airstream tells Tesla: “Our door is always open”",
-      "url": "https://www.digg.com/ai/xaom757u",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "announcement",
-        "industry_move",
-        "open_source",
-        "model_release",
-        "ai_agents"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-06T01:06:35.245Z",
-      "summary": "Airstream says it welcomes a Tesla chat, while BASENOR reports Musk floated an autonomous camper.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Sundar Pichai cheers Antigravity’s Gemini quota reset announcement—with four exclamation marks",
-      "url": "https://www.digg.com/ai/iox31kz7",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "announcement",
-        "industry_move",
-        "open_source",
-        "model_release",
-        "ai_agents"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-05T22:37:26.125Z",
-      "summary": "_mohansolo says Antigravity hit 5 million weekly active users, announcing a Gemini quota reset for everyone.",
-      "category": "industry-media"
-    },
-    {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -214,146 +118,236 @@
         "industry_move"
       ],
       "importance": 0.45,
-      "date": "2026-12-05T20:22:40.000Z",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "date": "2026-12-07T15:47:33.000Z",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
       "category": "industry-media"
     },
     {
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "source": "TechCrunch AI",
+      "title": "Chicago Human+AI and CMU’s L3 line up AI reality checks for NeurIPS 2026",
+      "url": "https://www.digg.com/ai/dfsg5krt",
+      "source": "Digg AI",
       "tags": [
         "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch",
-        "announcement",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-05T18:51:03.000Z",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Jensen Huang does not recall",
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch",
-        "announcement",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-05T16:45:11.000Z",
-      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-      "category": "industry-media"
-    },
-    {
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch",
-        "announcement",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-05T01:29:08.000Z",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "category": "industry-media"
-    },
-    {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch",
-        "announcement",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-05T00:14:47.000Z",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "source": "Anthropic News",
-      "tags": [
         "model_release",
-        "api_update",
+        "open_source",
         "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "announcement",
+        "industry_move",
+        "open_source",
+        "model_release",
+        "ai_agents"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-07T15:47:15.470Z",
+      "summary": "The labs’ schedules span Atlanta and Sydney, with Chicago also listing a Paris session on scientific verification standards.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Caine Prize AI dispute gets personal in challenge to Timnit Gebru",
+      "url": "https://www.digg.com/ai/b5r4id3z",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "announcement",
+        "industry_move",
+        "open_source",
+        "model_release",
+        "ai_agents"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-07T15:45:59.847Z",
+      "summary": "BlancheMinerva challenged Timnit Gebru’s criticism of an AI-authorship accusation, but the exchange doesn’t establish who wrote the statement.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Cohere launches Transcribe 2 and Nano, with an off switch for filler words",
+      "url": "https://www.digg.com/ai/3mnxgmk0",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "announcement",
+        "industry_move",
+        "open_source",
+        "model_release",
+        "ai_agents"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-07T15:30:11.629Z",
+      "summary": "Cohere’s open-weight speech models add timestamps and optional transcript cleanup, with Nano aimed at laptops, phones and edge devices.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Tesla and SpaceX’s merger talks are off. Tesla gets the premarket bruise.",
+      "url": "https://www.digg.com/ai/xulhvoug",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "announcement",
+        "industry_move",
+        "open_source",
+        "model_release",
+        "ai_agents"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-07T15:16:32.936Z",
+      "summary": "Tesla shares fell sharply in Monday’s premarket trading after the companies failed to agree on terms, including valuation.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch",
+        "announcement",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-07T14:09:15.000Z",
+      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Cohere updates its open-source transcription model, launches a nano version",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch",
+        "announcement",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-07T14:00:00.000Z",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+      "category": "industry-media"
+    },
+    {
+      "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch",
+        "announcement",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-07T13:00:00.000Z",
+      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+      "category": "industry-media"
+    },
+    {
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Technology Review AI",
+      "tags": [
+        "policy",
+        "research_paper",
+        "industry_move",
         "ai_safety"
       ],
       "matching_tags": [
-        "model_release",
-        "ai_agents",
+        "policy",
+        "industry_move",
         "ai_safety"
       ],
       "importance": 0.45,
-      "date": "2026-12-05T00:00:00.000Z",
-      "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
-      "category": "provider-blog"
+      "date": "2026-12-07T11:21:08.000Z",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+      "category": "industry-media"
     },
     {
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "source": "TechCrunch AI",
+      "title": "A Design Calculus for $\\delta$-margin Majority Voting: Quality, Cost, and Payment",
+      "url": "https://arxiv.org/abs/2111.06390",
+      "source": "arXiv cs.AI",
       "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
+        "research_paper",
+        "evaluation",
+        "reasoning",
+        "ai_agents"
       ],
       "matching_tags": [
-        "product_launch",
-        "announcement",
-        "funding",
-        "acquisition",
-        "industry_move"
+        "ai_agents",
+        "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-04T22:07:35.000Z",
-      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "category": "industry-media"
+      "date": "2026-12-07T05:00:00.000Z",
+      "summary": "arXiv:2111.06390v5 Announce Type: replace-cross Abstract: In high-stakes applications such as fraud detection, medical diagnostics, and content moderation, practitioners aggregate noisy votes to control decision quality. One scheme, $\\delta$-margin majority voting, collects votes sequentially until one label leads by a threshold $\\delta$, spending more effort on harder items. Although simple to run, its design in practice is often heuristic: operators pick $\\delta$, staff a pool, and observe accuracy and cost only after the fact. This paper develops a Design Calculus for $\\delta$-margin voting in two modes. In design mode, closed-form expressions from an absorbing Markov chain map a threshol",
+      "category": "research-feed"
+    },
+    {
+      "title": "Enhancing 6D Object Pose Estimation in Multi-Category Stacked Scenarios through Scale Normalization",
+      "url": "https://arxiv.org/abs/2311.09269",
+      "source": "arXiv cs.AI",
+      "tags": [
+        "research_paper",
+        "evaluation",
+        "reasoning",
+        "ai_agents"
+      ],
+      "matching_tags": [
+        "ai_agents",
+        "reasoning"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-07T05:00:00.000Z",
+      "summary": "arXiv:2311.09269v2 Announce Type: replace-cross Abstract: NormNet addresses scale variation in 6-Degree-of-Freedom (6D) pose estimation for multi-category stacked scenes. It predicts scales and semantic labels, normalizes category-specific point clouds, and recovers poses with a shared estimator. A Cycle-Consistent Generative Adversarial Network (CycleGAN)-based pipeline augments synthetic depth with missing-depth patterns and point-cloud noise. Mean Average Precision (mAP) improves by 6.7, 8.9, and 22.4 percentage points over comparison baselines on Sileane, Parametric, and MultiScale, respectively; robot grasping succeeds in 88% of attempts. These results support scale-robust vision-guided",
+      "category": "research-feed"
     }
   ],
-  "failed_sources": [],
+  "failed_sources": [
+    "arxiv-cs-lg (arXiv cs.LG) could not be fetched: HTTP 403"
+  ],
   "source_count": 14
 }
