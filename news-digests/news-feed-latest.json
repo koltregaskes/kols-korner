@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-08T16:37:43.041Z",
+  "generated": "2026-12-09T18:54:06.560Z",
   "site": "Kol's Korner",
   "article_count": 15,
   "articles": [
     {
-      "title": "redp314 says a custom Qwen4 engine runs in 6 GB on a Galaxy Z Fold 8",
-      "url": "https://www.digg.com/ai/vhijbs7p",
+      "title": "D. Scott Phoenix says AI builders fear catastrophe—and keep building anyway",
+      "url": "https://www.digg.com/ai/1z3anhp6",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -23,13 +23,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-08T16:34:21.891Z",
-      "summary": "redp314 reports roughly 22 tokens per second with a C engine built for the phone’s NPU.",
+      "date": "2026-12-09T18:47:25.860Z",
+      "summary": "Promoting The Second Law, Phoenix argues AI developers keep racing because they fear less-careful rivals.",
       "category": "industry-media"
     },
     {
-      "title": "Meta says Muse Ember 1.1 brings more brains for about half the cost per task",
-      "url": "https://www.digg.com/ai/xzeovsjr",
+      "title": "A creator says their AI-assisted Blu-ray hologram printer works. Cue the swearing.",
+      "url": "https://www.digg.com/ai/8cat5305",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -47,13 +47,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-08T16:21:32.648Z",
-      "summary": "Meta says the update is free through December 15, with lower token prices kicking in afterward.",
+      "date": "2026-12-09T18:25:53.234Z",
+      "summary": "The excited update follows @chiu_hans’s Gemini experiment, but the posts don’t explain the hardware or AI’s exact role.",
       "category": "industry-media"
     },
     {
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -70,13 +70,13 @@
         "industry_move"
       ],
       "importance": 0.45,
-      "date": "2026-12-08T16:00:00.000Z",
-      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "date": "2026-12-09T17:50:19.000Z",
+      "summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
       "category": "industry-media"
     },
     {
-      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
-      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -93,13 +93,13 @@
         "industry_move"
       ],
       "importance": 0.45,
-      "date": "2026-12-08T16:00:00.000Z",
-      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "date": "2026-12-09T17:47:47.000Z",
+      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
       "category": "industry-media"
     },
     {
-      "title": "FormalGen brings a proof checker to AI’s scientific LEGO set",
-      "url": "https://www.digg.com/ai/bjkdpwyf",
+      "title": "Ideogram 4.6 Dev brings open weights, not a commercial free-for-all",
+      "url": "https://www.digg.com/ai/1fsfsmm7",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -117,59 +117,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-08T15:58:19.242Z",
-      "summary": "Buehler says FormalGen generated nearly 60,000 chains of physical laws, with mathematical checks that don’t replace physical testing.",
+      "date": "2026-12-09T17:36:44.179Z",
+      "summary": "Ideogram’s downloadable image model promises precise edits, but its model card puts revenue and hosting limits on commercial use.",
       "category": "industry-media"
     },
     {
-      "title": "Nvidia keeps finding out about chip diversion from journalists",
-      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch",
-        "announcement",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-08T15:47:40.000Z",
-      "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
-      "category": "industry-media"
-    },
-    {
-      "title": "Roblox brings its AI game creation tool Build to the US",
-      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch",
-        "announcement",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-08T15:41:08.000Z",
-      "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
-      "category": "industry-media"
-    },
-    {
-      "title": "LoopMap’s 3D reconstruction trick: let the transformer try again",
-      "url": "https://www.digg.com/ai/m6axna7a",
+      "title": "FLUX 3.1 Video debuts with leaderboard bragging rights—and BFL’s own action-scene caveat",
+      "url": "https://www.digg.com/ai/2w3jb70p",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -187,13 +141,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-08T15:25:51.975Z",
-      "summary": "The researchers report accuracy gains across 23 datasets by looping a shared model, rather than stopping after one pass.",
+      "date": "2026-12-09T17:31:04.952Z",
+      "summary": "Intelligence reported two leaderboard wins at launch; BFL says shorter clips with a few references are the sweet spot.",
       "category": "industry-media"
     },
     {
-      "title": "NeurIPS honors a 2017 AI memory paper. Hold the victory lap.",
-      "url": "https://www.digg.com/ai/df478h1n",
+      "title": "Exa says it raised $500M—and now the web looks too small",
+      "url": "https://www.digg.com/ai/8kw5gmxh",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -211,13 +165,104 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-08T15:12:12.248Z",
-      "summary": "The Sejnowski-Hinton Prize recognizes elastic weight consolidation; coauthor Raia Hadsell says continual learning remains unsolved.",
+      "date": "2026-12-09T17:27:02.610Z",
+      "summary": "Exa puts its valuation at $7 billion as its founder targets satellite and subsea data, not just webpages.",
       "category": "industry-media"
     },
     {
-      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "title": "Zuzu wants your AI memory to survive an assistant switch",
+      "url": "https://www.digg.com/ai/0816zcnj",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "announcement",
+        "industry_move",
+        "open_source",
+        "model_release",
+        "ai_agents"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-09T17:25:08.706Z",
+      "summary": "The new assistant promises ChatGPT, Claude and Muse memory imports, plus file exports, with interoperability details still thin.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Google’s Gemini agent starts going global—with AI coworkers to onboard",
+      "url": "https://www.digg.com/ai/g1zgwdg7",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "announcement",
+        "industry_move",
+        "open_source",
+        "model_release",
+        "ai_agents"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-09T17:17:08.665Z",
+      "summary": "Google announces phased business access, self-serve plans and minis in preview; corporate email is no longer strictly human territory.",
+      "category": "industry-media"
+    },
+    {
+      "title": "OpenAI says 16 AI agents found a 9.3% Mazda drag cut—in simulation",
+      "url": "https://www.digg.com/ai/bp3u2zs9",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "announcement",
+        "industry_move",
+        "open_source",
+        "model_release",
+        "ai_agents"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-09T17:17:01.091Z",
+      "summary": "OpenAI’s virtual Mazda makeover became a group project after a nose-only improvement made whole-car drag worse in simulation.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "Hugging Face Blog",
+      "tags": [
+        "open_source",
+        "model_release",
+        "tool_use",
+        "agentic_framework"
+      ],
+      "matching_tags": [
+        "open_source",
+        "model_release"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-09T17:04:49.000Z",
+      "summary": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "category": "platform-blog"
+    },
+    {
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -234,85 +279,13 @@
         "industry_move"
       ],
       "importance": 0.45,
-      "date": "2026-12-08T15:01:22.000Z",
-      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+      "date": "2026-12-09T17:00:00.000Z",
+      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
       "category": "industry-media"
     },
     {
-      "title": "Vanta says it hit $400 million ARR—and put AI on screenshot duty",
-      "url": "https://www.digg.com/ai/pldhlea2",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "announcement",
-        "industry_move",
-        "open_source",
-        "model_release",
-        "ai_agents"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-08T14:56:43.411Z",
-      "summary": "Vanta reports a seven-month jump from $300 million to $400 million in annual recurring revenue, alongside rising AI usage.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Microsoft wants AI safety rules with an actual stop button",
-      "url": "https://www.digg.com/ai/owv04a3a",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "announcement",
-        "industry_move",
-        "open_source",
-        "model_release",
-        "ai_agents"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-08T14:30:31.098Z",
-      "summary": "The company wants legislation in the first half of 2027, including government evaluations and power to halt dangerous frontier releases.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Google and Kaggle open sign-ups for an AI agent reality check",
-      "url": "https://www.digg.com/ai/vszhy6mb",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "announcement",
-        "industry_move",
-        "open_source",
-        "model_release",
-        "ai_agents"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-08T14:28:56.942Z",
-      "summary": "The free, five-day online AI Evaluation Intensive runs January 25–29, 2027, for developers with agent-building experience.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -329,13 +302,13 @@
         "industry_move"
       ],
       "importance": 0.45,
-      "date": "2026-12-08T14:00:00.000Z",
-      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+      "date": "2026-12-09T16:30:00.000Z",
+      "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
       "category": "industry-media"
     },
     {
-      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -352,8 +325,28 @@
         "industry_move"
       ],
       "importance": 0.45,
-      "date": "2026-12-08T11:00:00.000Z",
-      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+      "date": "2026-12-09T15:25:26.000Z",
+      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+      "category": "industry-media"
+    },
+    {
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Technology Review AI",
+      "tags": [
+        "policy",
+        "research_paper",
+        "industry_move",
+        "ai_safety"
+      ],
+      "matching_tags": [
+        "policy",
+        "industry_move",
+        "ai_safety"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-09T14:54:05.000Z",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
       "category": "industry-media"
     }
   ],
