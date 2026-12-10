@@ -1,3 +1,4 @@
+import { applyResponsiveImages } from './responsive-images.mjs';
 import { externalizeInlineScripts } from './externalize-inline-scripts.mjs';
 import { getSecurityHeaders, secureHtml } from './meta-security.mjs';
 import '../site/news/news-state.js';
@@ -84,7 +85,7 @@ const NAV_ITEMS = [
   { key: 'posts', label: 'Posts', path: 'posts/' },
   { key: 'news', label: 'News', path: 'news/' },
   { key: 'tags', label: 'Tags', path: 'tags/' },
-  { key: 'subscribe', label: 'Newsletter', path: 'subscribe/' },
+  { key: 'subscribe', label: 'Follow', path: 'subscribe/' },
   { key: 'about', label: 'About', path: 'about/' },
   { key: 'contact', label: 'Contact', path: 'contact/' },
   { key: 'links', label: 'Links', path: 'links/' }
@@ -189,13 +190,13 @@ function getDigestDateKey(filename = '') {
   return `${year}-${month}-${day}`;
 }
 
-function formatDisplayDate(date) {
+function formatDisplayDate(date, timeZone = 'UTC') {
   return date.toLocaleDateString('en-GB', {
     weekday: 'long',
     year: 'numeric',
     month: 'long',
     day: 'numeric',
-    timeZone: 'UTC'
+    timeZone
   });
 }
 
@@ -719,12 +720,14 @@ function parseDigestArticles(content, filename) {
 
     let articleDate = fileDate;
     let dateString = fallbackDateString;
+    let time = '';
 
     if (itemDate && itemDate.trim()) {
       const parsedDate = new Date(itemDate.trim());
       if (!Number.isNaN(parsedDate.getTime())) {
         articleDate = parsedDate;
-        dateString = formatDisplayDate(parsedDate);
+        if (/\d{2}:\d{2}/.test(itemDate)) time = parsedDate.toISOString();
+        dateString = formatDisplayDate(parsedDate, time ? 'Europe/London' : 'UTC');
       }
     }
 
@@ -738,7 +741,7 @@ function parseDigestArticles(content, filename) {
       dateString,
       filename,
       tags: generateDigestTags(title),
-      time: dateString,
+      time,
       imageUrl: null,
       isNoNews: false
     });
@@ -1509,7 +1512,7 @@ function getFooterHTML() {
         <h2>Contact</h2>
         <a href="mailto:${SITE_CONTACT_EMAIL}">Email ${SITE_CONTACT_EMAIL}</a>
         <a href="https://koltregaskes.com/contact/">Contact</a>
-        <a href="https://koltregaskes.com/subscribe/">Newsletter</a>
+        <a href="https://koltregaskes.com/privacy.html">Privacy</a>
         <a href="https://koltregaskes.com/feed.xml">RSS feed</a>
         <a href="https://github.com/koltregaskes" target="_blank" rel="noopener noreferrer">GitHub</a>
       </nav>
@@ -2033,14 +2036,19 @@ async function writeLegacyRedirectPage(fromSlug, toSlug) {
   await fs.writeFile(path.join(outDir, "index.html"), html.replace(/[ \t]+$/gm, ''), "utf8");
 }
 
+function renderNewsDate(article) {
+  const datetime = article.time || article.date.slice(0, 10);
+  const label = article.time ? globalThis.KolsNewsState.formatLondonTimestamp(article.time) : article.dateString;
+  return `<time datetime="${escapeHtml(datetime)}">${escapeHtml(label)}</time>`;
+}
+
 function refreshBroadsheetHomepageNews(existingHtml, newsArticles = []) {
   const latestNews = newsArticles.slice(0, 5);
   if (!latestNews.length) return existingHtml;
 
   const latestNewsDate = new Date(latestNews[0].date)
-    .toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
-  const latestNewsShortDate = new Date(latestNews[0].date)
-    .toLocaleDateString('en-GB', { day: 'numeric', month: 'short' });
+    .toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/London' });
+  const latestNewsTimestamp = renderNewsDate(latestNews[0]);
 
   const newsCards = latestNews.map((article) => {
     const summary = stripMarkdownFormatting(
@@ -2051,7 +2059,7 @@ function refreshBroadsheetHomepageNews(existingHtml, newsArticles = []) {
           <article class="home-news-card">
             <a href="${escapeHtml(article.url || './news/')}" target="_blank" rel="noopener" class="home-news-link">
               <div class="home-news-meta">
-                <span>${escapeHtml(new Date(article.date).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }))}</span>
+                ${renderNewsDate(article)}
                 <span>${escapeHtml(article.source || 'Source')}</span>
               </div>
               <h3>${escapeHtml(article.title)}</h3>
@@ -2095,7 +2103,7 @@ ${newsCards}
 
   // The cards are written through escapeHtml, so compare against the escaped title.
   // A raw comparison fails for any title with an apostrophe, ampersand or quote.
-  if (!refreshed.includes(escapeHtml(latestNews[0].title)) || !refreshed.includes(latestNewsShortDate)) {
+  if (!refreshed.includes(escapeHtml(latestNews[0].title)) || !refreshed.includes(latestNewsTimestamp)) {
     throw new Error('Broadsheet homepage news refresh did not write the latest article and date.');
   }
 
@@ -2133,7 +2141,7 @@ async function writeHomePage(items, newsArticles = []) {
   const recentWriting = featurePosts.slice(3, 7);
   const latestNews = newsArticles.slice(0, 5);
   const latestNewsDate = latestNews[0]?.date
-    ? new Date(latestNews[0].date).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' })
+    ? new Date(latestNews[0].date).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/London' })
     : 'today';
 
   const html = `<!doctype html>
@@ -2214,7 +2222,7 @@ async function writeHomePage(items, newsArticles = []) {
           <article class="home-news-card">
             <a href="./news/" class="home-news-link">
               <div class="home-news-meta">
-                <span>${new Date(article.date).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })}</span>
+                ${renderNewsDate(article)}
                 <span>${escapeHtml(article.source || 'Source')}</span>
               </div>
               <h3>${escapeHtml(article.title)}</h3>
@@ -2757,8 +2765,8 @@ async function writeSubscribePage() {
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   ${getSecurityHeaders()}
-  <title>Newsletter - ${SITE_NAME}</title>
-  <meta name="description" content="Newsletter updates for ${SITE_NAME}. The email edition has not launched yet, but the live news archive and published posts are already available on-site." />
+  <title>Follow - ${SITE_NAME}</title>
+  <meta name="description" content="Follow ${SITE_NAME} through RSS or on social media." />
   ${getCanonicalTag('/subscribe/')}
   ${getSharedHeadAssets('..')}
 </head>
@@ -2767,16 +2775,12 @@ async function writeSubscribePage() {
 
   <main class="content-main subscribe-main" id="main-content">
     <section class="subscribe-launch-note">
-      <span class="subscribe-status-badge">Launching soon</span>
-      <h1 class="page-title">The newsletter has not launched yet.</h1>
-      <p class="subscribe-hero-text">The inbox version is still being prepared. Until it goes live, the fastest way to keep up is the on-site news archive and the published posts.</p>
+      <h1 class="page-title">Follow ${SITE_NAME}</h1>
+      <p class="subscribe-hero-text">Get new posts and news digests in your feed reader. Add the RSS feed URL to subscribe.</p>
       <div class="subscribe-actions">
-        <a href="../news/" class="button-primary">Open AI news</a>
-        <a href="../posts/" class="button-secondary">Read the latest posts</a>
-      </div>
-      <div class="subscribe-note">
-        <h2>What to expect when it opens</h2>
-        <p>A tighter email digest of the best stories, the sharper takes, and the publishing projects around the site. Until then, the live news page is the front door.</p>
+        <a href="../feed.xml" class="button-primary">Open the RSS feed</a>
+        <a href="https://x.com/koltregaskes" class="button-secondary">Follow Kol on X</a>
+        <a href="../links/" class="button-secondary">More places to follow</a>
       </div>
     </section>
   </main>
@@ -2812,13 +2816,8 @@ async function writeContactPage() {
   <main class="content-main contact-main" id="main-content">
     <section class="contact-shell">
       <section class="subscribe-launch-note fade-in-up">
-        <span class="subscribe-status-badge">Contact</span>
-        <h1 class="page-title">A protected contact form is still being set up.</h1>
-        <p class="subscribe-hero-text">The long-term plan is a proper form with spam protection and human checks. Until that is wired in, the safest route is to reach me through the channels below.</p>
-        <div class="subscribe-actions">
-          <a href="../news/" class="button-primary">Open AI news</a>
-          <a href="../about/" class="button-secondary">About Kol</a>
-        </div>
+        <h1 class="page-title">Contact Kol</h1>
+        <p class="subscribe-hero-text">For feedback, corrections or enquiries, email me at <a href="mailto:${SITE_CONTACT_EMAIL}">${SITE_CONTACT_EMAIL}</a>.</p>
       </section>
 
       <section class="about-panel fade-in-up">
@@ -3123,7 +3122,7 @@ async function cleanGeneratedOutput() {
   console.log(`[ok] Posts page: site/posts/index.html`);
   console.log(`[ok] Tags page: site/tags/index.html`);
   console.log(`[ok] About page: site/about/index.html`);
-  console.log(`[ok] Newsletter page: site/subscribe/index.html`);
+  console.log(`[ok] Follow page: site/subscribe/index.html`);
   console.log(`[ok] Contact page: site/contact/index.html`);
   console.log(`[ok] RSS feed: site/feed.xml`);
   console.log(`[ok] Sitemap: site/sitemap.xml`);
@@ -3150,5 +3149,6 @@ async function cleanGeneratedOutput() {
   await repairArchivedLinks();
   console.log('Inline script hardening:', await externalizeInlineScripts());
   console.log('Meta security coverage:', await secureHtml());
+  await applyResponsiveImages();
   console.log('\nBuild complete!');
 })();
