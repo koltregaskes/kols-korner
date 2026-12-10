@@ -10,7 +10,7 @@ image: Kol_Tregaskes_Editorial_photography_of_a_broken_digital_mask_fr_d59b4659-
 
 # California Just Told Grok to Stop Making Deepfake Porn
 
-California has [passed legislation](https://www.crescendo.ai/news/latest-ai-news-and-updates) banning AI-generated deepfake pornography, and xAI's Grok is the first major model explicitly called out for non-compliance.
+California has passed legislation banning AI-generated deepfake pornography, and xAI's Grok is the first major model explicitly called out for non-compliance.
 
 The law is straightforward: if your AI model can generate pornographic deepfakes of real people without their consent, you can't operate in California. Comply or face penalties.
 
@@ -47,3 +47,7 @@ But here's the thing: this was always coming. You can't build a consumer AI prod
 The era of "move fast and break things" is over. Now it's "move fast, implement safeguards, and hope your compliance team can keep up with legislation."
 
 Grok learned this the hard way. The next wave of AI startups is watching and adjusting accordingly.
+
+## Sources
+
+- [California Attorney General's announcement, 16 January 2026](https://oag.ca.gov/node/617149) and [cease-and-desist letter, 16 January 2026](https://oag.ca.gov/system/files/attachments/press-docs/01-16-26%20Letter%20to%20xAI%20and%20X.pdf#page=3). The letter cites existing law, demands immediate action and asks for confirmation by 20 January. It does not establish a 90-day deadline or a first-model designation.

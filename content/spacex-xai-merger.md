@@ -10,7 +10,7 @@ image: Kol_Tregaskes_Editorial_photography_of_a_SpaceX_rocket_on_launc_6f6877ca-
 
 # Elon Musk Merges SpaceX and xAI Because Of Course He Does
 
-Elon Musk [has announced a merger](https://www.crescendo.ai/news/latest-ai-news-and-updates) between SpaceX and xAI. The stated goal: embed Grok deeply into SpaceX operations to accelerate "fully autonomous spacecraft and robotic Mars colonies."
+Elon Musk [has announced a merger](https://www.spacex.com/updates?s=04) between SpaceX and xAI. The stated goal: embed Grok deeply into SpaceX operations to accelerate "fully autonomous spacecraft and robotic Mars colonies."
 
 Right. Because the bottleneck on Mars colonisation was definitely the AI chatbot situation.
 
@@ -35,3 +35,7 @@ If you wanted your AI company to avoid the regulatory scrutiny currently hammeri
 SpaceX gets to say it's "AI-powered" now. xAI gets to say it's mission-critical for space exploration. And Musk gets to keep both narratives running without having to explain xAI's standalone business case.
 
 Efficient, if nothing else.
+
+## Sources
+
+- [SpaceX acquisition announcement, 2 February 2026](https://www.spacex.com/updates?s=04). The announcement discusses orbital data centres and making life multiplanetary. It does not contain the quoted phrase about autonomous spacecraft and robotic Mars colonies.
