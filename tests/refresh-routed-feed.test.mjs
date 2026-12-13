@@ -125,7 +125,7 @@ test('an empty match writes a fresh empty feed and a matched item is written', a
     },
   ])
   const bodies = {
-    'https://export.arxiv.org/rss/cs.AI': '<rss version="2.0"><channel><title>cs.AI</title></channel></rss>',
+    'https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&max_results=40&sortBy=submittedDate&sortOrder=descending': '<feed><title>cs.AI</title></feed>',
     'https://techcrunch.com/category/artificial-intelligence/feed/': '<rss version="2.0"><channel><item><title>Grok clip</title><link>https://techcrunch.com/2026/10/25/grok/</link><pubDate>Sun, 25 Oct 2026 21:31:16 +0000</pubDate><description>Fetched from the feed.</description></item></channel></rss>',
   }
   const missed = await refreshRoutedFeed({
@@ -136,7 +136,7 @@ test('an empty match writes a fresh empty feed and a matched item is written', a
     fetchImpl: async (url) => ({
       ok: true,
       status: 200,
-      text: async () => url.endsWith('cs.AI') ? bodies[url] : '<rss version="2.0"><channel></channel></rss>',
+      text: async () => url.startsWith('https://export.arxiv.org/') ? bodies[url] : '<rss version="2.0"><channel></channel></rss>',
     }),
   })
   assert.deepEqual(missed.failures, [])
@@ -274,3 +274,42 @@ test('one failed source does not discard two successful feeds', async () => {
  assert.equal(result.feed.failed_sources.length,1);
  assert.equal(result.feed.source_count,3);
 });
+
+test('arXiv RSS configuration uses the category Atom API and retains publication dates', async (t) => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'kk-arxiv-'))
+  t.after(() => fs.rmSync(dir, { recursive: true, force: true }))
+  pipeline(dir, [{
+    id: 'arxiv-cs-ai',
+    name: 'arXiv cs.AI',
+    adapter: 'rss',
+    url: 'https://rss.arxiv.org/rss/cs.AI',
+    tags: ['open_source'],
+    maxItems: 200,
+  }])
+
+  const result = await refreshRoutedFeed({
+    pipelineDir: dir,
+    write: false,
+    now: new Date('2026-10-26T00:10:00Z'),
+    retries: 1,
+    fetchImpl: async (url, options) => {
+      const request = new URL(url)
+      assert.equal(request.origin + request.pathname, 'https://export.arxiv.org/api/query')
+      assert.deepEqual(Object.fromEntries(request.searchParams), {
+        search_query: 'cat:cs.AI', max_results: '100', sortBy: 'submittedDate', sortOrder: 'descending',
+      })
+      assert.equal(options.redirect, 'error')
+      assert.equal(options.headers.accept, 'application/atom+xml')
+      assert.match(options.headers['user-agent'], /KolRoutedFeed/)
+      assert.ok(options.signal instanceof AbortSignal)
+      return new Response(`<feed><entry><title>Paper</title>
+        <link rel="alternate" href="https://arxiv.org/abs/2610.00001"/>
+        <published>2026-10-25T21:35:00Z</published>
+        <updated>2026-10-25T22:00:00Z</updated>
+        <summary>Research abstract</summary></entry></feed>`)
+    },
+  })
+  assert.deepEqual(result.failures, [])
+  assert.equal(result.feed.articles[0].date, '2026-10-25T21:35:00.000Z')
+  assert.equal(result.feed.articles[0].url, 'https://arxiv.org/abs/2610.00001')
+})
