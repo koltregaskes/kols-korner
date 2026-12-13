@@ -1591,6 +1591,7 @@ async function readContentFiles() {
 
     for (const file of files) {
       if (!file.endsWith('.md')) continue;
+      if (/^queue[\\/]/.test(file)) continue;
       // Skip CLAUDE.md files and pages/ folder (static pages handled separately)
       if (file.toUpperCase().includes('CLAUDE.MD')) continue;
       if (file.startsWith('pages/') || file.startsWith('pages\\')) continue;

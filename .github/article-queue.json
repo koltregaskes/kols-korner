@@ -1,0 +1,12 @@
+{
+  "site": "kols-korner",
+  "name": "Kol's Korner",
+  "url": "https://koltregaskes.com/",
+  "queue": "content/queue",
+  "format": "korner",
+  "landing": "",
+  "topic_source": "news-digests/news-feed-latest.json",
+  "cadence": "weekly-mon",
+  "auto_publish": false,
+  "pangram_max_ai_probability": null
+}
