@@ -45,6 +45,8 @@ jobs:
           node-version: "24.22.1"
           package-manager-cache: false
 
+      - run: npm ci
+
       - name: Publish routed digest
         id: publish
         env:

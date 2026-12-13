@@ -6,7 +6,7 @@ const root = path.resolve('site');
 const origin = 'https://koltregaskes.com';
 const essay = (await fs.readdir(path.join(root, 'posts'))).find(name => !/^\d{4}-\d{2}-\d{2}$/.test(name));
 const routes = ['/', '/news/', '/links/', '/privacy.html', ...(essay ? [`/posts/${essay}/`] : [])];
-const types = {'.html':'text/html', '.css':'text/css', '.js':'text/javascript', '.json':'application/json', '.svg':'image/svg+xml', '.png':'image/png'};
+const types = {'.html':'text/html', '.css':'text/css', '.js':'text/javascript', '.json':'application/json', '.svg':'image/svg+xml', '.png':'image/png', '.webp':'image/webp'};
 
 for (const routePath of routes) test(`mobile performance ${routePath}`, async ({page}, info) => {
   await page.setViewportSize({width: 390, height: 844});
@@ -59,6 +59,14 @@ for (const routePath of routes) test(`mobile performance ${routePath}`, async ({
   await fs.writeFile(reportPath, JSON.stringify(report, null, 2));
   await info.attach('mobile-performance.json', {path: reportPath, contentType: 'application/json'});
   console.log(JSON.stringify({...report, resources: undefined}));
+  if (routePath === '/') {
+    const lead = page.locator('.lead-photo img');
+    await expect(lead).toHaveAttribute('loading', 'eager');
+    await expect(lead).toHaveAttribute('fetchpriority', 'high');
+    await expect(lead).toHaveAttribute('srcset', /\.webp/);
+    expect(report.decodedResourceBytes).toBeLessThan(2_000_000);
+    expect(Math.max(...resources.filter(resource => resource.image).map(resource => resource.bytes))).toBeLessThan(500_000);
+  }
   expect(metrics.lcp).not.toBeNull();
   expect(metrics.lcp).toBeLessThanOrEqual(2500);
   expect(metrics.cls).toBeLessThanOrEqual(0.1);
