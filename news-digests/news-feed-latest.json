@@ -1,35 +1,11 @@
 {
-  "generated": "2026-12-16T01:05:47.942Z",
+  "generated": "2026-12-16T15:56:18.428Z",
   "site": "Kol's Korner",
   "article_count": 15,
   "articles": [
     {
-      "title": "Google pitches Gemini’s cloud agent for multi-step business work",
-      "url": "https://www.digg.com/ai/12ponvvw",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "announcement",
-        "industry_move",
-        "open_source",
-        "model_release",
-        "ai_agents"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-15T23:57:13.333Z",
-      "summary": "Google says its Gemini agent works across email, documents and business apps, with Workspace access rolling out.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -46,13 +22,37 @@
         "industry_move"
       ],
       "importance": 0.45,
-      "date": "2026-12-15T23:48:41.000Z",
-      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "date": "2026-12-16T15:54:58.000Z",
+      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
       "category": "industry-media"
     },
     {
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "title": "@physical_int introduces π₁, reporting a robot-task horizon of nearly seven minutes",
+      "url": "https://www.digg.com/ai/jtirvsbd",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "announcement",
+        "industry_move",
+        "open_source",
+        "model_release",
+        "ai_agents"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-16T15:42:21.642Z",
+      "summary": "@physical_int says π₁ tackles longer robot tasks, from making wire harnesses to dialing in espresso.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -69,13 +69,13 @@
         "industry_move"
       ],
       "importance": 0.45,
-      "date": "2026-12-15T23:35:00.000Z",
-      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "date": "2026-12-16T15:34:04.000Z",
+      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
       "category": "industry-media"
     },
     {
-      "title": "OpenAI says GPT-6 Cyber adapted an NGINX exploit on the fly in tests",
-      "url": "https://www.digg.com/ai/xbhp1uxc",
+      "title": "Polyphron announces $82M for AI drug models. First, grow the tissue.",
+      "url": "https://www.digg.com/ai/ta2wdb5e",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -93,13 +93,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-15T23:20:09.089Z",
-      "summary": "OpenAI reports code execution in every NGINX test run under conditions that stopped a hardcoded exploit.",
+      "date": "2026-12-16T15:30:47.714Z",
+      "summary": "The startup plans a bigger tissue foundry to train drug-response models, but simulating people remains an open research question.",
       "category": "industry-media"
     },
     {
-      "title": "Gemini Decision 2 ties GLiDE’s benchmark lead, but not its smaller bill",
-      "url": "https://www.digg.com/ai/t74xpee2",
+      "title": "Chinese military buyers sought restricted AI chips at least 79 times, Rohan Paul says, citing WSJ",
+      "url": "https://www.digg.com/ai/7mwckttw",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -117,61 +117,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-15T22:23:41.835Z",
-      "summary": "Artificial Analysis finds Google’s new model faster than GLiDE, but roughly 2.4 times as costly per benchmark task.",
+      "date": "2026-12-16T15:10:12.193Z",
+      "summary": "Rohan Paul’s WSJ summary says Chinese-made chip tenders more than doubled, while Nvidia requests showed no significant decline.",
       "category": "industry-media"
     },
     {
-      "title": "TRACE Act petition to Congress: Don’t turn AI downloads into an ID checkpoint",
-      "url": "https://www.digg.com/ai/blpvclhu",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "announcement",
-        "industry_move",
-        "open_source",
-        "model_release",
-        "ai_agents"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-15T22:16:01.227Z",
-      "summary": "Andrew Ng is among listed signatories opposing proposed identity checks for certain foreign-origin models and their derivatives.",
-      "category": "industry-media"
-    },
-    {
-      "title": "@bot says Grok Bot routines now run twice as fast",
-      "url": "https://www.digg.com/ai/iqy6mfq1",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "announcement",
-        "industry_move",
-        "open_source",
-        "model_release",
-        "ai_agents"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-15T22:05:00.023Z",
-      "summary": "@bot says code mode turns routines into repeatable scripts, using 30% fewer tokens on complex tasks.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -188,13 +140,33 @@
         "industry_move"
       ],
       "importance": 0.45,
-      "date": "2026-12-15T21:34:10.000Z",
-      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "date": "2026-12-16T14:00:00.000Z",
+      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
       "category": "industry-media"
     },
     {
-      "title": "Four shredded documents, 20 minutes: an AI claim with missing pieces",
-      "url": "https://www.digg.com/ai/h18jyg1d",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source": "MIT Technology Review AI",
+      "tags": [
+        "policy",
+        "research_paper",
+        "industry_move",
+        "ai_safety"
+      ],
+      "matching_tags": [
+        "policy",
+        "industry_move",
+        "ai_safety"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-16T14:00:00.000Z",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
+      "category": "industry-media"
+    },
+    {
+      "title": "Databricks announces $4 billion round—and a company rulebook for AI agents",
+      "url": "https://www.digg.com/ai/t9hbxis1",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -212,130 +184,53 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-15T21:21:17.055Z",
-      "summary": "An X user claims “6.3 astra” recovered four shredded documents in 20 minutes; the result hasn’t been independently verified here.",
+      "date": "2026-12-16T13:57:18.506Z",
+      "summary": "Unity Ontology is Databricks’ pitch for giving AI agents company context, from official numbers to who approves changes.",
       "category": "industry-media"
     },
     {
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "source": "TechCrunch AI",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source": "MIT Technology Review AI",
       "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch",
-        "announcement",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-15T20:49:47.000Z",
-      "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Will a cuter robot get physical AI into homes faster?",
-      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch",
-        "announcement",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-15T20:28:45.000Z",
-      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-      "category": "industry-media"
-    },
-    {
-      "title": "AI agents are running into a busywork problem",
-      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch",
-        "announcement",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-15T19:48:51.000Z",
-      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Manifest announces $60M seed for AI’s prove-it phase",
-      "url": "https://www.digg.com/ai/4gtt3ngn",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
+        "policy",
         "research_paper",
-        "industry_move"
+        "industry_move",
+        "ai_safety"
       ],
       "matching_tags": [
-        "announcement",
+        "policy",
         "industry_move",
-        "open_source",
-        "model_release",
-        "ai_agents"
+        "ai_safety"
       ],
       "importance": 0.45,
-      "date": "2026-12-15T18:40:13.770Z",
-      "summary": "The Harbor team says Harbor Hub is generally available, bringing task sharing, agent test runs and experiment tracking together.",
+      "date": "2026-12-16T13:30:00.000Z",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
       "category": "industry-media"
     },
     {
-      "title": "ICML 2027 adds a $20 submission fee. OpenReview has bills, too.",
-      "url": "https://www.digg.com/ai/z8brz8b6",
-      "source": "Digg AI",
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "source": "MIT Technology Review AI",
       "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
+        "policy",
         "research_paper",
-        "industry_move"
+        "industry_move",
+        "ai_safety"
       ],
       "matching_tags": [
-        "announcement",
+        "policy",
         "industry_move",
-        "open_source",
-        "model_release",
-        "ai_agents"
+        "ai_safety"
       ],
       "importance": 0.45,
-      "date": "2026-12-15T18:35:41.549Z",
-      "summary": "Organizers say all fees will fund OpenReview, with waivers or $10 rates based on every author’s institutional location.",
+      "date": "2026-12-16T13:00:00.000Z",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
       "category": "industry-media"
     },
     {
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
       "source": "Hugging Face Blog",
       "tags": [
         "open_source",
@@ -348,13 +243,102 @@
         "model_release"
       ],
       "importance": 0.45,
-      "date": "2026-12-15T18:00:53.000Z",
-      "summary": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "date": "2026-12-16T12:20:44.000Z",
+      "summary": "Hugging Face Memo Series",
       "category": "platform-blog"
+    },
+    {
+      "title": "Arena Physica launches Heaviside-2 to tackle hardware design’s waiting game",
+      "url": "https://www.digg.com/ai/snoz8ltt",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "announcement",
+        "industry_move",
+        "open_source",
+        "model_release",
+        "ai_agents"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-16T11:08:00.192Z",
+      "summary": "Arena Physica says its billion-parameter model targets antennas and chip links; Atlas Fields Studio offers a limited beta preview.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Neuralink says Alex uses its implant to build after a spinal cord injury",
+      "url": "https://www.digg.com/ai/69j9k1zm",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "announcement",
+        "industry_move",
+        "open_source",
+        "model_release",
+        "ai_agents"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-16T10:40:11.313Z",
+      "summary": "The company is highlighting his experience after a spinal cord injury, while stressing that its devices remain investigational.",
+      "category": "industry-media"
+    },
+    {
+      "title": "ChrisGe05 says a KL penalty can make models contradict their own chain of thought",
+      "url": "https://www.digg.com/ai/l77wijnn",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "announcement",
+        "industry_move",
+        "open_source",
+        "model_release",
+        "ai_agents"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-16T09:37:06.871Z",
+      "summary": "ChrisGe05 reports “dissociated reasoning” during reinforcement learning and says a small GRPO change fixes it.",
+      "category": "industry-media"
+    },
+    {
+      "title": "When the Agent Learns Too: Learning to Incentivize with Unobserved Rewards",
+      "url": "https://arxiv.org/abs/2308.06717",
+      "source": "arXiv cs.AI",
+      "tags": [
+        "research_paper",
+        "evaluation",
+        "reasoning",
+        "ai_agents"
+      ],
+      "matching_tags": [
+        "ai_agents",
+        "reasoning"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-16T05:00:00.000Z",
+      "summary": "arXiv:2308.06717v3 Announce Type: replace-cross Abstract: Incentive programs often target agents who are still learning what their own choices are worth, such as farmers trying a new practice, new platform drivers, or newly electrified delivery fleets. This happens whenever a technology, market, or program is new to the agent, because its value shows only through experience. We study a principal who repeatedly offers such an agent an incentive for each of its options and observes its choices but not its rewards. The principal thus learns from a learner, which is hard for two reasons. First, a learning agent's choices mix persistent preferences with transitory suboptimal choices that fade as ",
+      "category": "research-feed"
     }
   ],
-  "failed_sources": [
-    "arxiv-cs-lg (arXiv cs.LG) could not be fetched: HTTP 403"
-  ],
+  "failed_sources": [],
   "source_count": 14
 }
