@@ -1,31 +1,32 @@
 {
-  "generated": "2026-12-17T11:38:22.163Z",
+  "generated": "2026-12-18T11:14:43.457Z",
   "site": "Kol's Korner",
   "article_count": 15,
   "articles": [
     {
-      "title": "These 10 charts show what changed in AI in 2026",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "source": "MIT Technology Review AI",
+      "title": "debuting it in 2024",
+      "url": "https://www.theverge.com/2024/12/12/24319808/hey-santa-are-you-real-or-just-a-chatbot",
+      "source": "The Verge AI",
       "tags": [
+        "announcement",
+        "product_launch",
         "policy",
-        "research_paper",
-        "industry_move",
-        "ai_safety"
+        "industry_move"
       ],
       "matching_tags": [
+        "product_launch",
+        "announcement",
         "policy",
-        "industry_move",
-        "ai_safety"
+        "industry_move"
       ],
       "importance": 0.45,
-      "date": "2026-12-17T09:40:09.000Z",
-      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
+      "date": "2026-12-18T10:44:54.000Z",
+      "summary": "debuting it in 2024",
       "category": "industry-media"
     },
     {
-      "title": "Strogatz's AI 'singularity in miniature' has a very long decimal",
-      "url": "https://www.digg.com/ai/lrhby4q5",
+      "title": "HeyGen announces Seedance 2.6—with a beta-sized asterisk",
+      "url": "https://www.digg.com/ai/a3dausoq",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -43,13 +44,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-17T09:36:37.767Z",
-      "summary": "Strogatz says AI-assisted research settled a 20-year synchronization problem by proving a known lower bound is the exact threshold.",
+      "date": "2026-12-18T08:10:29.743Z",
+      "summary": "HeyGen touts native 4K and multi-shot video, but says the rollout is in beta and queues may run long.",
       "category": "industry-media"
     },
     {
-      "title": "Talos Engine wants AI agents making games, not waiting for the editor",
-      "url": "https://www.digg.com/ai/7iiwkwzh",
+      "title": "Researchers report faster speculative decoding by locking in randomness",
+      "url": "https://www.digg.com/ai/bidhtstw",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -67,13 +68,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-17T08:58:46.668Z",
-      "summary": "Sean Pinnock’s Rust-based engine promises faster AI development, but access is invitation-only and its speed claims are developer-reported.",
+      "date": "2026-12-18T07:57:03.599Z",
+      "summary": "Zero Entropy researchers report 1.15× DFlash-2’s throughput in exact-decoding tests, with a faster variant relaxing exactness.",
       "category": "industry-media"
     },
     {
-      "title": "Keyboard optional? Localghost says Astra 6.3 understood their typing",
-      "url": "https://www.digg.com/ai/y6i3fwhk",
+      "title": "Adjudicator backs @DKokotajlo’s AI engineer-replacement prediction; @geoffreyirving disagrees",
+      "url": "https://www.digg.com/ai/wguwqcwj",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -91,13 +92,32 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-17T05:57:38.519Z",
-      "summary": "Astra 6.3 recognized intended typing despite misplaced fingers and wrong-key taps, according to localghost.",
+      "date": "2026-12-18T06:06:53.800Z",
+      "summary": "@nabla_theta backs Daniel’s prediction that AI could replace a circa-2023 OpenAI engineer; @geoffreyirving disagrees.",
       "category": "industry-media"
     },
     {
-      "title": "Geometry-induced Regularization in Deep ReLU Neural Networks",
-      "url": "https://arxiv.org/abs/2402.08269",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face Blog",
+      "tags": [
+        "open_source",
+        "model_release",
+        "tool_use",
+        "agentic_framework"
+      ],
+      "matching_tags": [
+        "open_source",
+        "model_release"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-18T05:00:13.000Z",
+      "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "category": "platform-blog"
+    },
+    {
+      "title": "Probably Approximately Correct Federated Learning",
+      "url": "https://arxiv.org/abs/2304.04641",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -110,13 +130,13 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-17T05:00:00.000Z",
-      "summary": "arXiv:2402.08269v3 Announce Type: replace Abstract: Neural networks with a large number of parameters often do not overfit, owing to implicit regularization that favors ''good'' networks. This phenomenon has attracted significant attention but is not yet fully understood. In this paper, we investigate implicit regularization from a geometric point of view. More precisely, we study the local geometry of deep ReLU neural networks. We show that, for a fixed architecture, as the weights vary, the image of a sample $X$ forms a set whose local dimension changes. The parameter space is partitioned into regions where this local dimension remains constant. The local dimension is invariant under the n",
+      "date": "2026-12-18T05:00:00.000Z",
+      "summary": "arXiv:2304.04641v5 Announce Type: replace-cross Abstract: Federated learning (FL) is a decentralized learning framework that prioritizes privacy, utility, and efficiency. Determining how to balance these three objectives is important for reliable federated learning. Can the trade-off be formulated as a multi-objective optimization problem to minimize utility loss and training cost while limiting privacy leakage? Exploring the Pareto frontier can require many evaluations. We introduce FedPAC, a framework that uses probably approximately correct (PAC) learning to study this trade-off in terms of sample complexity. For a fixed protection mechanism, step size, and distortion budget, we formulate",
       "category": "research-feed"
     },
     {
-      "title": "CORTEX: Role and Context Aware Explanations for AI-Driven Security Operations Centers",
-      "url": "https://arxiv.org/abs/2503.02065",
+      "title": "Inconsistency Handling in Prioritized Databases with Universal Constraints: Complexity Analysis and Links with Active Integrity Constraints",
+      "url": "https://arxiv.org/abs/2306.03523",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -129,13 +149,13 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-17T05:00:00.000Z",
-      "summary": "arXiv:2503.02065v3 Announce Type: replace-cross Abstract: Explainable AI (XAI) holds significant promise for enhancing transparency in AI-assisted threat detection, yet its utility in high-stakes environments like Security Operations Centers (SOCs) remains underexplored. In these fast-paced settings, analysts must rapidly assess alerts with limited cognitive bandwidth and high decision pressure. To better understand how explanations can support real-world SOC workflows, we conducted a three-month mixed-methods study including (1) a global survey (N=248) and (2) 24 semi-structured interviews with Tier-1 to Tier-3 analysts across four continents. Our findings reveal that analysts prioritize co",
+      "date": "2026-12-18T05:00:00.000Z",
+      "summary": "arXiv:2306.03523v4 Announce Type: replace-cross Abstract: This paper revisits the problem of repairing and querying inconsistent databases equipped with universal constraints. We adopt symmetric difference repairs, in which both deletions and additions of facts can be used to restore consistency, and suppose that preferred repair actions are specified via a binary priority relation over (negated) facts. Our first contribution is to show how existing notions of optimal repairs, defined for simpler denial constraints and repairs solely based on fact deletion, can be suitably extended to our richer setting. We next study the computational properties of the resulting repair notions, in particula",
       "category": "research-feed"
     },
     {
-      "title": "Pogobot: An Open-Source Robot Bridging Swarm Robotics and Programmable Active Matter",
-      "url": "https://arxiv.org/abs/2504.08686",
+      "title": "Semiring Provenance for Lightweight Description Logics",
+      "url": "https://arxiv.org/abs/2310.16472",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -148,13 +168,13 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-17T05:00:00.000Z",
-      "summary": "arXiv:2504.08686v3 Announce Type: replace-cross Abstract: This paper describes the Pogobot, an open-source platform specifically designed for research at the interface of swarm robotics and active matter. Pogobot features vibration-based or wheel-based locomotion, fast infrared communication, and an array of sensors in a compact, self-contained package (approx. 250 euros/unit). The platform's modular design, comprehensive API, and extensible architecture facilitate experiments in both swarm intelligence and active matter. Pogobots offer an accessible alternative to existing platforms while providing advanced capabilities including directional communication between units and fast locomotion, ",
+      "date": "2026-12-18T05:00:00.000Z",
+      "summary": "arXiv:2310.16472v5 Announce Type: replace-cross Abstract: We investigate semiring provenance--a successful framework originally defined in the relational database setting--for description logics. In this context, the ontology axioms are annotated with elements of a commutative semiring and these annotations are propagated to the ontology consequences in a way that reflects how they are derived. We define a provenance semantics for a language that encompasses several lightweight description logics and show its relationships with semantics that have been defined for ontologies annotated with a specific kind of annotation (such as fuzzy degrees). We show that under some restrictions on the semi",
       "category": "research-feed"
     },
     {
-      "title": "Equivariant Eikonal Neural Networks: Grid-Free, Scalable Travel-Time Prediction on Homogeneous Spaces",
-      "url": "https://arxiv.org/abs/2505.16035",
+      "title": "Learning to Defer in Congested Systems: The Speed-Accuracy Interplay",
+      "url": "https://arxiv.org/abs/2402.12237",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -167,13 +187,13 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-17T05:00:00.000Z",
-      "summary": "arXiv:2505.16035v4 Announce Type: replace-cross Abstract: We introduce Equivariant Neural Eikonal Solvers, a novel framework that integrates Equivariant Neural Fields (ENFs) with Neural Eikonal Solvers. Our approach employs a single neural field where a unified shared backbone is conditioned on signal-specific latent variables - represented as point clouds in a Lie group - to model diverse Eikonal solutions. The ENF integration ensures equivariant mapping from these latent representations to the solution field, delivering three key benefits: enhanced representation efficiency through weight-sharing, robust geometric grounding, and solution steerability. This steerability allows transformatio",
+      "date": "2026-12-18T05:00:00.000Z",
+      "summary": "arXiv:2402.12237v5 Announce Type: replace-cross Abstract: Applications with high job volumes and limited resources frequently use two-stage decision pipelines to balance speed and accuracy. A fast but less accurate decision maker screens each job, and when needed, defers it to a slower, more accurate decision maker. Such pipelines are especially common in high-stakes settings where artificial intelligence (AI) tools are deployed alongside human experts. For example, social media platforms combine AI and humans to promptly remove policy violations while protecting legitimate content. Motivated by these pipelines, we propose a model that captures the interplay between a fast decision maker (Fa",
       "category": "research-feed"
     },
     {
-      "title": "ARAG: Agentic Retrieval Augmented Generation for Personalized Recommendation",
-      "url": "https://arxiv.org/abs/2506.21931",
+      "title": "Reasoning Language Models: A Blueprint",
+      "url": "https://arxiv.org/abs/2501.11223",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -186,13 +206,13 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-17T05:00:00.000Z",
-      "summary": "arXiv:2506.21931v3 Announce Type: replace-cross Abstract: Retrieval-Augmented Generation (RAG) can improve recommendation by adding external context to large language model (LLM) prompts, but existing approaches rely on static retrieval heuristics that miss nuanced, evolving user preferences. We introduce ARAG, an Agentic Retrieval-Augmented Generation framework for personalized recommendation. Within the RAG pipeline, four LLM agents collaborate: a User Understanding Agent summarizes long-term and session preferences, a Natural Language Inference (NLI) Agent checks retrieved item documents against the inferred intent, a Context Summary Agent condenses the accepted evidence, and an Item Rank",
+      "date": "2026-12-18T05:00:00.000Z",
+      "summary": "arXiv:2501.11223v5 Announce Type: replace Abstract: Reasoning language models (RLMs), also known as Large Reasoning Models (LRMs), such as OpenAI's o1 and o3, DeepSeek-R1, and Alibaba's QwQ, have redefined AI's problem-solving capabilities by extending large language models (LLMs) with advanced reasoning mechanisms. Yet, their high costs, proprietary nature, and complex architectures - uniquely combining reinforcement learning (RL), search heuristics, and LLMs - present accessibility and scalability challenges. To address these, we propose a comprehensive blueprint that organizes RLM components into a modular framework, based on a survey and analysis of all RLM works. This blueprint incorpor",
       "category": "research-feed"
     },
     {
-      "title": "When Replay Misranks Vulnerability Patching Rules: A Game-Theoretic Analysis of Attacker Response",
-      "url": "https://arxiv.org/abs/2508.00478",
+      "title": "AI2STOW: End-to-End Deep Reinforcement Learning for Master Stowage Planning with Revenue Management under Demand Uncertainty",
+      "url": "https://arxiv.org/abs/2504.04469",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -205,13 +225,13 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-17T05:00:00.000Z",
-      "summary": "arXiv:2508.00478v3 Announce Type: replace-cross Abstract: Fixed-response replay scores vulnerability patching rules against exploitation recorded under the status quo, holding attacker behavior fixed. Yet reallocating a limited patching budget changes how long vulnerabilities stay exposed, and hence which exploits are worth developing. We study when this response reverses replay's ranking in a synthetic leader-follower game: defenders commit to a budgeted rule, an attacker observes it and develops exploits at a cost, and observed exploitation triggers delayed catalog listing. Policy-specific evaluation instead lets the attacker respond to each candidate rule. Under full adoption, replay and ",
+      "date": "2026-12-18T05:00:00.000Z",
+      "summary": "arXiv:2504.04469v2 Announce Type: replace-cross Abstract: The worldwide economy and environmental sustainability depend on efficient supply chains, in which container shipping is an environmentally friendly mode of transport. Liner shipping companies improve operational efficiency through stowage planning, a challenging combinatorial problem often decomposed into two NP-hard subproblems: master and slot planning. Master planning, the capacity planning of vessels, is closely related to revenue management. This article proposes AI2STOW, an end-to-end deep reinforcement learning policy for master planning under demand uncertainty. At each port, it reserves capacity through a linear program with",
       "category": "research-feed"
     },
     {
-      "title": "SpiderNets: Using Vision Models to Predict Human Fear From Aversive Images",
-      "url": "https://arxiv.org/abs/2509.04889",
+      "title": "A universal policy wrapper with guarantees",
+      "url": "https://arxiv.org/abs/2505.12354",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -224,13 +244,13 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-17T05:00:00.000Z",
-      "summary": "arXiv:2509.04889v3 Announce Type: replace-cross Abstract: Phobias are common anxiety disorders that often impair daily life. Exposure therapy, which involves confronting patients with fear-provoking visual stimuli, is the most effective treatment. To scale up computer-based exposure therapy and make it accessible to a larger number of people, it may become a requirement to automatically predict the fear response to visual content. This allows for rapid stimulus selection and adjustment of treatment intensity. However, it is not known whether we can rely on such predictions, nor how well they generalize across individuals and stimuli. Here we show that pretrained vision models, adapted via tr",
+      "date": "2026-12-18T05:00:00.000Z",
+      "summary": "arXiv:2505.12354v2 Announce Type: replace-cross Abstract: Many control tasks require driving the system into a prescribed goal set and subsequently keeping it there. The considered setting assumes that a working controller is available that provably reaches and maintains the goal, albeit with suboptimal performance. This controller is referred to as the fallback policy. Conversely, although state-of-the-art reinforcement-learning (RL) algorithms can discover policies with impressive empirical performance, the neural networks at their core act as opaque black boxes learned through data-driven exploration and, as such, provide no theoretical mechanism to guarantee that the system will ever rea",
       "category": "research-feed"
     },
     {
-      "title": "Private-RAG: Answering Multiple Queries with LLMs while Keeping Your Data Differentially Private",
-      "url": "https://arxiv.org/abs/2511.07637",
+      "title": "PARSI: Persian Authorship Recognition via Stylometric Integration",
+      "url": "https://arxiv.org/abs/2506.21840",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -243,13 +263,13 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-17T05:00:00.000Z",
-      "summary": "arXiv:2511.07637v2 Announce Type: replace-cross Abstract: Retrieval-augmented generation (RAG) enhances large language models (LLMs) by retrieving documents from an external corpus at inference time. When this corpus contains sensitive information, however, unprotected RAG systems are at risk of leaking private information. Prior work has introduced differential privacy (DP) guarantees for RAG, but only in single-query settings, which fall short of realistic usage. In this paper, we study the more practical multi-query setting and propose two DP-RAG algorithms. The first, MURAG, leverages an individual privacy filter so that the accumulated privacy loss only depends on how frequently each do",
+      "date": "2026-12-18T05:00:00.000Z",
+      "summary": "arXiv:2506.21840v2 Announce Type: replace-cross Abstract: Authorship attribution in classical Persian poetry is complicated by uneven corpus survival, shared formal conventions, short texts, and competing labels across textual witnesses. We present Persian Authorship Recognition via Stylometric Integration (PARSI), a large-scale framework that combines lexical and character stylometry with contextual textual representations and author-level similarity while treating uncertainty as part of the attribution problem. The study draws on 128,588 poems by 197 poets and evaluates authorship at the canonical-poem level under duplicate-aware data separation. On the sequestered benchmark, the primary t",
       "category": "research-feed"
     },
     {
-      "title": "Finding Needles in the Haystack: Long-Tail Data Valuation in Real-Synthetic Mixtures",
-      "url": "https://arxiv.org/abs/2511.13640",
+      "title": "Edge Intelligence with Spiking Neural Networks: A Survey",
+      "url": "https://arxiv.org/abs/2507.14069",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -262,13 +282,13 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-17T05:00:00.000Z",
-      "summary": "arXiv:2511.13640v2 Announce Type: replace-cross Abstract: Large language models (LLMs) have achieved strong performance on common and well-represented concepts, but they still struggle with rare concepts that appear infrequently in real-world data. This issue reflects a common long-tail distribution in the real world, arising in financial fraud detection, e-commerce recommendation, scientific discovery, and rare disease diagnosis, where rare concepts are often important but difficult to learn. This issue becomes more complex when LLM training corpora mix real and synthetic data, because generative models tend to reproduce high-probability patterns and overlook rare patterns, thereby weakenin",
+      "date": "2026-12-18T05:00:00.000Z",
+      "summary": "arXiv:2507.14069v2 Announce Type: replace-cross Abstract: The convergence of artificial intelligence and edge computing has spurred growing interest in enabling intelligent services directly on resource-constrained devices. While traditional deep learning models require significant computational resources and centralized data management, the resulting latency, bandwidth consumption, and privacy concerns have exposed critical limitations in cloud-centric paradigms. Brain-inspired computing, particularly Spiking Neural Networks (SNNs), offers a promising alternative by emulating biological neuronal dynamics to achieve low-power, event-driven computation. This survey provides a comprehensive ov",
       "category": "research-feed"
     },
     {
-      "title": "Sufficient Explanations in Databases and their Connections to Database Repairs",
-      "url": "https://arxiv.org/abs/2511.15623",
+      "title": "Expressive Power of Graph Transformers via Logic",
+      "url": "https://arxiv.org/abs/2508.01067",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -281,27 +301,8 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-17T05:00:00.000Z",
-      "summary": "arXiv:2511.15623v3 Announce Type: replace-cross Abstract: We investigate the notion of sufficient explanation, and a sufficiency-degree as attribution score for database tuples in relation to query answering. We also investigate and exploit connections with database repairs as used for dealing with inconsistent databases; and with causality-based necessary explanations, obtaining new computational results. We show how to use answer-set programs to specify sufficient explanations and compute sufficiency-degrees.",
-      "category": "research-feed"
-    },
-    {
-      "title": "StableTrack: Stabilizing Multi-Object Tracking on Low-Frequency Detections",
-      "url": "https://arxiv.org/abs/2511.20418",
-      "source": "arXiv cs.AI",
-      "tags": [
-        "research_paper",
-        "evaluation",
-        "reasoning",
-        "ai_agents"
-      ],
-      "matching_tags": [
-        "ai_agents",
-        "reasoning"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-17T05:00:00.000Z",
-      "summary": "arXiv:2511.20418v3 Announce Type: replace-cross Abstract: Multi-object tracking (MOT) requires detecting objects and consistently associating them across video frames. Most existing approaches assume high-frequency detections and perform association directly between consecutive frames, which limits their applicability in resource-constrained scenarios. We propose StableTrack, a MOT framework that reformulates cross-frame association for low-frequency detections. Instead of direct frame-to-frame matching, StableTrack performs association on intermediate frames without detections by projecting tracklets and detections using visual tracking and the Kalman Filter, enabling reliable matching unde",
+      "date": "2026-12-18T05:00:00.000Z",
+      "summary": "arXiv:2508.01067v3 Announce Type: replace-cross Abstract: Transformers are the basis of modern large language models, but relatively little is known about their precise expressive power on graphs. We study the expressive power of graph transformers (GTs) by Dwivedi and Bresson (2020) and GPS-networks by Ramp\\'asek et al. (2022), both under soft-attention and average hard-attention. Our study covers two scenarios: the theoretical setting with real numbers and the more practical case with floats. With reals, we show that in restriction to vertex properties definable in first-order logic (FO), GPS-networks have the same expressive power as graded modal logic (GML) with the global modality. With",
       "category": "research-feed"
     }
   ],
