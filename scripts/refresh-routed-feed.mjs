@@ -11,6 +11,7 @@
  */
 import fs from 'node:fs'
 import path from 'node:path'
+import { setTimeout as delay } from 'node:timers/promises'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 
 const SITE_SLUG = 'kols-korner'
@@ -23,6 +24,10 @@ const FETCH_HEADERS = {
   accept: 'text/html,application/xhtml+xml,application/xml,application/rss+xml,application/json;q=0.9,*/*;q=0.8',
   'accept-language': 'en-US,en;q=0.9',
 }
+const FETCH_TIMEOUT_MS = 20000
+const ARXIV_API = 'https://export.arxiv.org/api/query'
+const ARXIV_USER_AGENT = 'KolRoutedFeed/1.0 (+https://koltregaskes.com/)'
+const ARXIV_REQUEST_INTERVAL_MS = 3000
 const RETRY_STATUSES = new Set([429, 500, 502, 503, 504])
 const MONTHS = {
   jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5,
@@ -383,21 +388,24 @@ function tagEntries(entries, source, importance) {
   }))
 }
 
-async function fetchText(url, fetchImpl, retries) {
+async function fetchText(url, fetchImpl, retries, arxiv = false) {
   let lastError = 'fetch failed'
   const attempts = Math.max(1, retries)
+  const userAgents = arxiv ? [ARXIV_USER_AGENT] : USER_AGENTS
   for (let attempt = 1; attempt <= attempts; attempt += 1) {
-    for (const userAgent of USER_AGENTS) {
+    for (const userAgent of userAgents) {
       try {
         const response = await fetchImpl(url, {
-          redirect: 'follow',
-          headers: { ...FETCH_HEADERS, 'user-agent': userAgent },
-          signal: AbortSignal.timeout(20000),
+          redirect: arxiv ? 'error' : 'follow',
+          headers: arxiv
+            ? { accept: 'application/atom+xml', 'user-agent': userAgent }
+            : { ...FETCH_HEADERS, 'user-agent': userAgent },
+          ...(arxiv ? {} : { signal: AbortSignal.timeout(FETCH_TIMEOUT_MS) }),
         })
         const text = await response.text()
         if (response.ok) return text
         lastError = `HTTP ${response.status}`
-        if (!RETRY_STATUSES.has(response.status) && response.status !== 400) {
+        if (!RETRY_STATUSES.has(response.status) && (arxiv || response.status !== 400)) {
           const failure = new Error(lastError)
           failure.nonRetryable = true
           throw failure
@@ -408,14 +416,32 @@ async function fetchText(url, fetchImpl, retries) {
       }
     }
     if (attempt < attempts) {
-      await new Promise((resolve) => setTimeout(resolve, attempt * 2000))
+      await delay(attempt * 2000)
     }
   }
   throw new Error(lastError)
 }
 
-async function fetchSource(source, fetchImpl, retries) {
+function arxivApiUrl(source) {
+  if (source.adapter !== 'rss') return null
+  const { hostname, pathname } = new URL(source.url)
+  if (!['arxiv.org', 'rss.arxiv.org', 'export.arxiv.org'].includes(hostname)) return null
+  const category = /^\/rss\/([a-z-]+(?:\.[a-z-]+)?)\/?$/i.exec(pathname)?.[1]
+  if (!category) return null
+  const api = new URL(ARXIV_API)
+  api.search = new URLSearchParams({
+    search_query: `cat:${category}`,
+    max_results: String(Math.min(source.maxItems || 40, 100)),
+    sortBy: 'submittedDate',
+    sortOrder: 'descending',
+  })
+  return api.href
+}
+
+async function fetchSource(source, fetchImpl, retries, fetchArxiv) {
   if (!source?.url) throw new Error('source URL is missing')
+  const apiUrl = arxivApiUrl(source)
+  if (apiUrl) return parseRss(await fetchText(apiUrl, fetchArxiv, retries, true), source)
   const body = await fetchText(source.url, fetchImpl, retries)
   if (source.adapter === 'rss') return parseRss(body, source)
   if (source.adapter === 'html') return parseHtml(body, source)
@@ -456,9 +482,17 @@ async function refreshRoutedFeed({
   if (!siteFilter?.name) throw new Error(`Site filter ${siteSlug} is missing from site-filters.json.`)
   const failures = []
   const tagged = []
+  let nextArxivRequest = 0
+  const fetchArxiv = async (url, options) => {
+    // Sources and retries are fetched sequentially, with at least three seconds between arXiv requests.
+    const remaining = nextArxivRequest - performance.now()
+    if (remaining > 0) await delay(Math.ceil(remaining))
+    nextArxivRequest = performance.now() + ARXIV_REQUEST_INTERVAL_MS
+    return fetchImpl(url, { ...options, signal: AbortSignal.timeout(FETCH_TIMEOUT_MS) })
+  }
   for (const source of sources) {
     try {
-      const entries = await fetchSource(source, fetchImpl, retries)
+      const entries = await fetchSource(source, fetchImpl, retries, fetchArxiv)
       tagged.push(...tagEntries(entries, source, Number(siteFilter.min_importance_score ?? 0)))
       console.log(`${source.id}: fetched ${entries.length} dated entries`)
     } catch (error) {
