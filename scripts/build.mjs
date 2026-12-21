@@ -43,6 +43,24 @@ async function generateVideoThumbnail(videoPath, outputPath) {
   }
 }
 
+// Generate a resized WebP display variant for large PNG/JPEG images.
+// Cards and post heroes use thumbnailUrl, so they get the small file while
+// mediaUrl keeps the original for the full view.
+const CWEBP_PATH = process.env.CWEBP_PATH || "cwebp";
+const WEBP_MAX_BYTES = 400 * 1024;
+const WEBP_MAX_WIDTH = 1600;
+
+async function generateImageWebpVariant(srcPath, outputPath) {
+  try {
+    const cmd = `"${CWEBP_PATH}" -quiet -q 82 -resize ${WEBP_MAX_WIDTH} 0 "${srcPath}" -o "${outputPath}"`;
+    await execAsync(cmd);
+    return true;
+  } catch (error) {
+    console.warn(`  -> Could not generate WebP variant: ${error.message}`);
+    return false;
+  }
+}
+
 // Generate audio waveform image using ffmpeg
 async function generateAudioWaveform(audioPath, outputPath) {
   try {
@@ -1573,6 +1591,20 @@ async function copyMedia(srcPath, title, kind = 'image') {
       thumbnailUrl = mediaUrl; // Images are their own thumbnails
       mediaMeta = await getImageDimensions(destPath);
       thumbnailMeta = mediaMeta;
+
+      const stats = await fs.stat(destPath);
+      if (['.png', '.jpg', '.jpeg'].includes(ext) && stats.size > WEBP_MAX_BYTES) {
+        const webpFilename = `${slugify(title)}.webp`;
+        const webpPath = path.join(destDir, webpFilename);
+        // Reuse a committed variant when present so CI without cwebp still
+        // emits the small thumbnail; otherwise generate it locally.
+        const webpReady = (await fs.stat(webpPath).catch(() => null)) !== null
+          || await generateImageWebpVariant(destPath, webpPath);
+        if (webpReady) {
+          thumbnailUrl = `./media/${webpFilename}`;
+          thumbnailMeta = await getImageDimensions(webpPath);
+        }
+      }
     }
 
     return { mediaUrl, thumbnailUrl, mediaMeta, thumbnailMeta };
