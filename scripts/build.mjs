@@ -43,6 +43,24 @@ async function generateVideoThumbnail(videoPath, outputPath) {
   }
 }
 
+// Generate a resized WebP display variant for large PNG/JPEG images.
+// Cards and post heroes use thumbnailUrl, so they get the small file while
+// mediaUrl keeps the original for the full view.
+const CWEBP_PATH = process.env.CWEBP_PATH || "cwebp";
+const WEBP_MAX_BYTES = 400 * 1024;
+const WEBP_MAX_WIDTH = 1600;
+
+async function generateImageWebpVariant(srcPath, outputPath) {
+  try {
+    const cmd = `"${CWEBP_PATH}" -quiet -q 82 -resize ${WEBP_MAX_WIDTH} 0 "${srcPath}" -o "${outputPath}"`;
+    await execAsync(cmd);
+    return true;
+  } catch (error) {
+    console.warn(`  -> Could not generate WebP variant: ${error.message}`);
+    return false;
+  }
+}
+
 // Generate audio waveform image using ffmpeg
 async function generateAudioWaveform(audioPath, outputPath) {
   try {
@@ -1573,6 +1591,21 @@ async function copyMedia(srcPath, title, kind = 'image') {
       thumbnailUrl = mediaUrl; // Images are their own thumbnails
       mediaMeta = await getImageDimensions(destPath);
       thumbnailMeta = mediaMeta;
+
+      const stats = await fs.stat(destPath);
+      if (['.png', '.jpg', '.jpeg'].includes(ext) && stats.size > WEBP_MAX_BYTES) {
+        const fingerprint = crypto.createHash('sha256').update(await fs.readFile(destPath)).digest('hex').slice(0, 16);
+        const webpFilename = `${slugify(title)}-${fingerprint}.webp`;
+        const webpPath = path.join(destDir, webpFilename);
+        // Only consider variants for the current source bytes. This also lets
+        // CI reuse committed variants without needing cwebp.
+        const webpReady = (await fs.stat(webpPath).catch(() => null)) !== null
+          || await generateImageWebpVariant(destPath, webpPath);
+        if (webpReady) {
+          thumbnailUrl = `./media/${webpFilename}`;
+          thumbnailMeta = await getImageDimensions(webpPath);
+        }
+      }
     }
 
     return { mediaUrl, thumbnailUrl, mediaMeta, thumbnailMeta };
@@ -2102,6 +2135,21 @@ ${newsCards}
   return refreshed;
 }
 
+function refreshBroadsheetImages(html, items) {
+  const postsBySlug = new Map(items.map(item => [item.slug, item]));
+  return html.replace(/(<a\b[^>]*\shref="\.\/posts\/([\w-]+)\/"[^>]*>)([\s\S]*?)(<\/a>)/g,
+    (anchor, opening, slug, content, closing) => {
+      const post = postsBySlug.get(slug);
+      if (!post?.thumbnailUrl) return anchor;
+
+      // Replace the whole local thumbnail tag so URLs, quotes and dimensions
+      // come from the same renderer as the archive cards and post heroes.
+      const updated = content.replace(/<img\b[^>]*\ssrc="\.\/media\/[^>]*>/i,
+        () => renderThumbnailImage(post, escapeHtml(post.title)));
+      return opening + updated + closing;
+    });
+}
+
 async function writeHomePage(items, newsArticles = []) {
   // 2026-05-20 — broadsheet preservation guard.
   // The committed site/index.html is the Hi-Fi broadsheet design (DESIGN.md). The
@@ -2113,7 +2161,9 @@ async function writeHomePage(items, newsArticles = []) {
   try {
     const existing = await fs.readFile("site/index.html", "utf8");
     if (existing.includes('class="dateline"') && existing.includes('class="hash"')) {
-      const refreshed = refreshBroadsheetHomepageNews(existing, newsArticles);
+      const refreshed = refreshBroadsheetImages(
+        refreshBroadsheetHomepageNews(existing, newsArticles), items
+      );
       await fs.writeFile("site/index.html", refreshed.replace(/[ \t]+$/gm, ''), "utf8");
       console.log('[refresh] Preserved the broadsheet homepage and refreshed its live news desk.');
       return;
@@ -3052,7 +3102,7 @@ async function cleanGeneratedOutput() {
   // Write all pages
   // 2026-05-20 — writeHomePage call restored now that cleanGeneratedOutput
   // no longer deletes site/index.html. The internal guard sees the broadsheet
-  // markers and skips, leaving the committed broadsheet file untouched.
+  // markers and refreshes its news desk and post thumbnails in place.
   await writeHomePage(items, newsArticles);
   await writePostsPage(items);
   await writeTagsPage(items, newsArticles);

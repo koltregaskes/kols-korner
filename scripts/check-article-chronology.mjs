@@ -22,6 +22,7 @@ const archivedProjections = {
   'daily-digest-2026-07-29.md': ['2026-10-27', 'scheduled for 23-27 October 2026'],
   'daily-digest-2026-10-03.md': ['2027-04-01', 'Schedules Three GPT-5 API Models for Shutdown on April 1, 2027'],
   'daily-digest-2026-10-24.md': ['2026-11-04', 'Full model weights will be released by Nov 4, 2026'],
+  'daily-digest-2026-12-07.md': ['2027-03-01', 'accepting benchmark tasks through March 1, 2027'],
 }
 
 function dateKey(value) {
