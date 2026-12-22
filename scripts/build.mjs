@@ -1594,7 +1594,8 @@ async function copyMedia(srcPath, title, kind = 'image') {
 
       const stats = await fs.stat(destPath);
       if (['.png', '.jpg', '.jpeg'].includes(ext) && stats.size > WEBP_MAX_BYTES) {
-        const webpFilename = `${slugify(title)}.webp`;
+        const fingerprint = crypto.createHash('sha256').update(await fs.readFile(destPath)).digest('hex').slice(0, 16);
+        const webpFilename = `${slugify(title)}-${fingerprint}.webp`;
         const webpPath = path.join(destDir, webpFilename);
         // Reuse a committed variant when present so CI without cwebp still
         // emits the small thumbnail; otherwise generate it locally.
