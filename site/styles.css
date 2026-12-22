@@ -1573,13 +1573,11 @@ img {
 }
 
 .fade-in-up {
-  opacity: 0;
   transform: translateY(18px);
-  transition: opacity 220ms var(--ease), transform 220ms var(--ease);
+  transition: transform 220ms var(--ease);
 }
 
 .fade-in-up.is-visible {
-  opacity: 1;
   transform: translateY(0);
 }
 
@@ -1802,7 +1800,6 @@ img {
   }
 
   .fade-in-up {
-    opacity: 1;
     transform: none;
   }
 
