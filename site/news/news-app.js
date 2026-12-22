@@ -159,7 +159,7 @@ class NewsApp {
                                 day: 'numeric',
                                 month: 'long',
                                 year: 'numeric',
-                                timeZone: 'UTC'
+                                timeZone: 'Europe/London'
                             }),
                         filename: 'news-feed-latest.json',
                         tags: this.uiTagsForRoutedArticle(article),
@@ -456,15 +456,18 @@ class NewsApp {
                 // Use the actual article date if available, otherwise fall back to file date
                 let articleDate = fileDate;
                 let articleDateString = dateString;
+                let time = '';
                 if (itemDate && itemDate.trim()) {
                     const parsedDate = new Date(itemDate.trim());
                     if (!isNaN(parsedDate.getTime())) {
                         articleDate = parsedDate;
+                        if (/\d{2}:\d{2}/.test(itemDate)) time = parsedDate.toISOString();
                         articleDateString = parsedDate.toLocaleDateString('en-GB', {
                             weekday: 'long',
                             year: 'numeric',
                             month: 'long',
-                            day: 'numeric'
+                            day: 'numeric',
+                            timeZone: 'Europe/London'
                         });
                     }
                 }
@@ -482,7 +485,7 @@ class NewsApp {
                     dateString: articleDateString,
                     filename: filename,
                     tags: tags,
-                    time: articleDateString,
+                    time,
                     imageUrl: null,
                     isNoNews: false
                 });
@@ -774,7 +777,8 @@ class NewsApp {
             weekday: 'long',
             day: 'numeric',
             month: 'long',
-            year: 'numeric'
+            year: 'numeric',
+            timeZone: 'Europe/London'
         });
     }
 
@@ -1064,10 +1068,13 @@ class NewsApp {
                     </a>`
             : `${titleHtml}${article.sourceUnavailable ? " (source no longer available)" : ""}`;
 
+        const dateLabel = /^\d{4}-\d{2}-\d{2}T/.test(article.time ?? '')
+            ? KolsNewsState.formatLondonTimestamp(article.time) || article.dateString
+            : article.dateString;
         card.innerHTML = `
             <div class="card-content">
                 <div class="card-header">
-                    <span class="card-date">${escapeHtml(article.dateString)}</span>
+                    <span class="card-date">${escapeHtml(dateLabel)}</span>
                 </div>
                 <div class="card-actions">
                     <button class="news-action-btn flag-btn" type="button">Report</button>

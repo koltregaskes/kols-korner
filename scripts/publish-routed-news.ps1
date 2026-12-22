@@ -180,6 +180,7 @@ try {
     '--force'
   ) -FailureLabel 'digest generation'
 
+  Invoke-NativeStep -FilePath $(if ($env:OS -eq 'Windows_NT') { 'npm.cmd' } else { 'npm' }) -ArgumentList @('ci') -FailureLabel 'build dependency installation'
   Invoke-NativeStep -FilePath 'node' -ArgumentList @('scripts/build.mjs') -FailureLabel 'site build'
   Invoke-NativeStep -FilePath 'node' -ArgumentList @(
     'scripts/check-news-freshness.mjs',

@@ -87,6 +87,7 @@ def check_contract(profile, document):
         'news/index.html': meta['csp'].replace("form-action 'self';", "form-action 'self' mailto:;").replace("script-src 'self';", "script-src 'self' 'nonce-kk-jsonld';")
     }, 'preserved-page policy drift'
     directives = dict((d.strip().split(maxsplit=1) + [''])[:2] for d in meta['csp'].split(';') if d.strip())
+    assert directives['connect-src'] == "'self' https://kols-korner.goatcounter.com"
     assert directives['script-src'] == "'self'"
     assert directives['object-src'] == "'none'"
     assert directives['base-uri'] == directives['form-action'] == "'self'"

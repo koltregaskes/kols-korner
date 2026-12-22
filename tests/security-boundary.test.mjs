@@ -2,7 +2,7 @@ import test from 'node:test';import assert from 'node:assert/strict';import fs f
 test('launch security boundary explicitly records host-only headers and absent collection paths',()=>{
  const contract=JSON.parse(fs.readFileSync('launch/security-profile.json','utf8'));
  assert.equal(contract.host.provider,'github-pages');assert.equal(contract.host.repositoryCanSetResponseHeaders,false);
- for(const item of ['forms','workerApi','newsletterSending','paymentProcessing','analyticsCollector'])assert.equal(contract.interfaces[item],'absent');
+ for(const item of ['forms','workerApi','newsletterSending','paymentProcessing'])assert.equal(contract.interfaces[item],'absent');
 });
 
 import {inspectHtml,inspectScript,checkBoundary} from '../scripts/check-public-boundary.mjs';
