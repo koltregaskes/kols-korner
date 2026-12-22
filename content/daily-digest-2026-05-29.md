@@ -63,7 +63,7 @@ You now have until tonight at 11:59 p.m. PT to lock in Early Bird savings of up 
 
 If you're looking for a fun way to connect with nature while collecting bird species on an app like Pokémon, give this smart feeder a try.
 
-[Read more](https://techcrunch.com/2026/05/29/kiwibits-ai-powered-bird-feeder-is-my-new-backyard-buddy/)
+[Read more](https://techcrunch.com/2026/06/23/kiwibits-ai-powered-bird-feeder-is-my-new-backyard-buddy/)
 
 ---
 

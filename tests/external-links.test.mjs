@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import {checkExternalUrl,classifyDisposition,collectExternalUrls} from '../scripts/check-external-links.mjs';
+import {checkExternalUrl,checkExternalUrlWithConfirmation,classifyDisposition,collectExternalUrls} from '../scripts/check-external-links.mjs';
 
 test('only 404 and 410 are broken; blocked and throttled hosts remain unverified with explicit dispositions',async()=>{
  const expectedDispositions={200:'verified-http-ok',401:'blocked-auth-or-paywall',403:'blocked-bot-challenge',404:'broken-http-not-found',410:'broken-http-not-found',429:'rate-limited-upstream',500:'upstream-server-error'};
@@ -72,4 +72,22 @@ test('external media collection checks both source and poster regardless of attr
   'https://media.example.test/second.jpg','https://media.example.test/second.mp4',
  ]);
  assert.equal(entries.filter(entry=>entry.download).length,2);
+});
+
+test('downgrade confirmation preserves the video query and never requests the HTTP target',async()=>{
+ const watch='https://www.youtube.com/watch?v=iXw4qwy5Ld4';
+ const target='http://www.youtube.com/watch?v=iXw4qwy5Ld4';
+ for(const confirmationStatus of [200,302,403]){
+  const requested=[];
+  const result=await checkExternalUrlWithConfirmation(watch,{fetchImpl:async url=>{
+   requested.push(url);
+   if(requested.length===1||confirmationStatus===302){
+    return {status:302,headers:new Headers({location:target})};
+   }
+   return {status:confirmationStatus,ok:confirmationStatus===200,url:watch};
+  }});
+  assert.deepEqual(requested,[watch,watch]);
+  assert.equal(result.status,confirmationStatus===200?'ok':'unsafe');
+  assert.equal(result.finalUrl,confirmationStatus===200?watch:target);
+ }
 });

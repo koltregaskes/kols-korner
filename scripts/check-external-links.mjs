@@ -58,6 +58,24 @@ export async function checkExternalUrl(url,{fetchImpl=fetch,retry=false,deadline
  }
 }
 
+// Confirm a suspected downgrade from the original HTTPS URL. Never request
+// the insecure target, and require a successful HTTPS probe to clear the finding.
+export async function checkExternalUrlWithConfirmation(url,options={}) {
+ const deadline=options.deadline??Date.now()+20000;
+ const first=await checkExternalUrl(url,{...options,deadline});
+ if(first.code!=='https-downgrade'||Date.now()>=deadline)return first;
+ const confirmation=await checkExternalUrl(url,{...options,deadline,retry:false});
+ return confirmation.status==='ok'?confirmation:first;
+}
+
+function unsafeLinkLabel(raw) {
+ const url=new URL(raw);
+ const videoId=url.searchParams.get('v');
+ const videoLabel=url.hostname==='www.youtube.com'&&url.pathname==='/watch'&&/^[A-Za-z0-9_-]{11}$/.test(videoId)
+  ? '?v='+videoId : '';
+ return url.origin+url.pathname+videoLabel;
+}
+
 async function walk(dir){return (await Promise.all((await fs.readdir(dir,{withFileTypes:true})).map(e=>e.isDirectory()?walk(path.join(dir,e.name)):e.name.endsWith('.html')?[path.join(dir,e.name)]:[]))).flat()}
 
 export async function collectExternalUrls(directory='site',{includeJson=true}={}) {
@@ -128,13 +146,13 @@ async function main(){
      results.push({...entry,status:'unverified',code:'deadline',disposition,hops:0,finalUrl:entry.url});
      continue;
     }
-    const result=await checkExternalUrl(entry.url,{retry,deadline});
+    const result=await checkExternalUrlWithConfirmation(entry.url,{retry,deadline});
     checked++;
     if(result.hops>0)redirected++;
     if(result.hops>maxHops)maxHops=result.hops;
     results.push({...entry,...result});
     if(result.status==='ok')ok++;
-    else if(result.status==='unsafe'){unsafe++;console.log(`UNSAFE ${result.code} [${result.disposition}] ${new URL(entry.url).origin}${new URL(entry.url).pathname}`);}
+    else if(result.status==='unsafe'){unsafe++;console.log(`UNSAFE ${result.code} [${result.disposition}] ${unsafeLinkLabel(entry.url)}`);}
     else if(result.status==='broken'){failed++;console.log(`BROKEN ${result.code} [${result.disposition}] ${new URL(entry.url).origin}${new URL(entry.url).pathname}`);}
     else if(result.status==='unverified')recordUnverified(entry,result.code,result.disposition,result.hops,result.finalUrl);
    }
