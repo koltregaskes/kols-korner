@@ -67,7 +67,8 @@ jobs:
         if: steps.commit.outputs.committed == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: bash scripts/publish-via-gate.sh "chore: refresh routed news feed" refresh-routed-feed
+        run: |
+          bash scripts/publish-via-gate.sh "chore: refresh routed news feed" refresh-routed-feed
 
       - name: Deploy through the single Pages workflow
         if: steps.commit.outputs.committed == 'true'
