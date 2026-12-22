@@ -474,31 +474,32 @@ function commitAndPush(date) {
     `chore: publish routed news for ${date}`
   ]);
 
-  const push = spawnSync('git', ['push', 'origin', 'HEAD:main'], {
+  // main requires the release-gate check, so commits publish through a gated
+  // pull request instead of pushing to main directly (GH006).
+  const publish = spawnSync('bash', [
+    'scripts/publish-via-gate.sh',
+    `chore: publish routed news for ${date}`,
+    'publish-routed-digest'
+  ], {
     cwd: repoRoot,
-    encoding: 'utf8'
+    encoding: 'utf8',
+    env: process.env
   });
-  if (push.stdout) process.stdout.write(scrubSecrets(push.stdout));
-  if (push.stderr) process.stderr.write(scrubSecrets(push.stderr));
-  if (push.status !== 0) {
-    const detail = scrubSecrets(`${push.stderr || ''}\n${push.stdout || ''}`).trim();
+  if (publish.stdout) process.stdout.write(scrubSecrets(publish.stdout));
+  if (publish.stderr) process.stderr.write(scrubSecrets(publish.stderr));
+  if (publish.status !== 0) {
+    const detail = scrubSecrets(`${publish.stderr || ''}\n${publish.stdout || ''}`).trim();
     throw new Error(
       [
-        `git push to main failed with exit code ${push.status}.`,
+        `Gated publish failed with exit code ${publish.status}.`,
         detail,
-        'If this is a permission or ruleset refusal, the missing piece is a credential allowed to push to main. This workflow uses the built-in GITHUB_TOKEN with contents: write.'
+        'The publish-via-gate script opens a pull request and merges it once the required release-gate check passes.'
       ].filter(Boolean).join('\n')
     );
   }
 
   const head = git(['rev-parse', 'HEAD']).stdout.trim();
-  const remoteLine = git(['ls-remote', 'origin', 'refs/heads/main']).stdout.trim();
-  const remoteCommit = remoteLine.split(/\s+/)[0];
-  if (remoteCommit !== head) {
-    throw new Error(`Remote main readback mismatch: expected ${head}, found ${remoteCommit || 'nothing'}`);
-  }
-
-  console.log(`Pushed routed news for ${date} at commit ${head}.`);
+  console.log(`Published routed news for ${date} from commit ${head}.`);
   return 'published';
 }
 
