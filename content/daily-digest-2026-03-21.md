@@ -165,7 +165,7 @@ Mastercard has developed a large tabular model (an LTM as opposed to an LLM) tha
 
 An anonymous Substack post accuses compliance startup Delve of “falsely” convincing “hundreds of customers they were compliant” with privacy and security regulations.
 
-[Read more](https://techcrunch.com/2026/03/21/delve-accused-of-misleading-customers-with-fake-compliance/)
+[Read more](https://techcrunch.com/2026/03/22/delve-accused-of-misleading-customers-with-fake-compliance/)
 
 ---
 
