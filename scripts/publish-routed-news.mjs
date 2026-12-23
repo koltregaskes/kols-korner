@@ -474,6 +474,13 @@ function commitAndPush(date) {
     `chore: publish routed news for ${date}`
   ]);
 
+  // The site build writes under site/. The worktree was clean before the build and
+  // only the two source files are published, so discard what it generated.
+  if (git(['ls-files', '--', 'site']).stdout.trim()) {
+    git(['restore', '--staged', '--worktree', '--', 'site']);
+  }
+  git(['clean', '-fdq', '--', 'site']);
+
   // main requires the release-gate check, so commits publish through a gated
   // pull request instead of pushing to main directly (GH006).
   const publish = spawnSync('bash', [
