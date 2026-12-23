@@ -1814,6 +1814,15 @@ img {
   white-space: nowrap;
 }
 
+/* A long source name wraps on narrow cards: keep it on the right. */
+.home-news-meta {
+  gap: 0.75rem;
+}
+
+.home-news-meta > :last-child {
+  text-align: right;
+}
+
 @media (max-width: 720px) {
   .lead-meta {
     gap: 0.4rem;
