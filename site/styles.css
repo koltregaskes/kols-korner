@@ -8,8 +8,8 @@
   --muted: #8a8c93;
   --line: #2a2d33;
   --line-soft: #363941;
-  --red: #ef4444;
-  --red-hover: #f76b6b;
+  --red: #f87171;
+  --red-hover: #fca5a5;
   --red-soft: rgba(239, 68, 68, 0.16);
   /* Filled red behind white text: #d72b2b keeps white text at 4.9:1 (the brand #ef4444 is 3.8:1). */
   --red-fill: #d72b2b;
@@ -79,8 +79,8 @@
   --muted: #66686e;
   --line: #15171c;
   --line-soft: #c2c0b8;
-  --red: #c62828;
-  --red-hover: #b41f1f;
+  --red: #b71c1c;
+  --red-hover: #9f1818;
   --red-soft: rgba(215, 43, 43, 0.1);
   --image-a: #dcdbd3;
   --image-b: #cdccc3;
@@ -153,7 +153,7 @@ img {
 }
 
 ::selection {
-  background: var(--red);
+  background: var(--red-fill);
   color: #fff;
 }
 
