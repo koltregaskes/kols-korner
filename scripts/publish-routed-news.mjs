@@ -474,6 +474,10 @@ function commitAndPush(date) {
     `chore: publish routed news for ${date}`
   ]);
 
+  // The site build rewrites tracked files under site/. Only the two source files
+  // are published, so set the rest aside or the gate script refuses a dirty tree.
+  git(['stash', 'push', '--quiet', '--', 'site']);
+
   // main requires the release-gate check, so commits publish through a gated
   // pull request instead of pushing to main directly (GH006).
   const publish = spawnSync('bash', [
