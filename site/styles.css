@@ -223,7 +223,7 @@ img {
   border-bottom: 1px solid var(--line-soft);
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 0.69rem;
+  font-size: 0.8rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -270,7 +270,7 @@ img {
   margin-left: 0.8rem;
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-size: 0.8rem;
   font-style: normal;
   font-weight: 400;
   letter-spacing: 0.16em;
@@ -282,7 +282,7 @@ img {
   justify-content: flex-end;
   gap: clamp(0.8rem, 1.7vw, 1.35rem);
   font-family: var(--font-mono);
-  font-size: 0.76rem;
+  font-size: 0.8rem;
   letter-spacing: 0.06em;
   text-transform: lowercase;
 }
@@ -322,7 +322,7 @@ img {
   padding: 0.45rem 0.7rem;
   border-radius: 999px;
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.8rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
@@ -400,7 +400,7 @@ img {
 .post-item-meta {
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -491,7 +491,7 @@ img {
   background: var(--bg);
   color: var(--ink);
   font-family: var(--font-mono);
-  font-size: 0.64rem;
+  font-size: 0.8rem;
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
@@ -510,7 +510,7 @@ img {
   background: rgba(14, 15, 18, 0.82);
   color: var(--ink-soft);
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.8rem;
 }
 
 :root[data-theme="light"] .img-cap {
@@ -535,7 +535,7 @@ img {
   border-radius: 999px;
   color: var(--ink-soft);
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.8rem;
 }
 
 .tag::before {
@@ -559,7 +559,7 @@ img {
 .digest-story-link {
   color: var(--red);
   font-family: var(--font-mono);
-  font-size: 0.76rem;
+  font-size: 0.8rem;
   letter-spacing: 0.05em;
 }
 
@@ -591,14 +591,14 @@ img {
   left: 0.25rem;
   top: 0.25rem;
   padding: 0.08rem 0.25rem;
-  font-size: 0.5rem;
+  font-size: 0.8rem;
 }
 
 .rail-date {
   display: block;
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.8rem;
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
@@ -619,7 +619,7 @@ img {
   padding-top: 1rem;
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.8rem;
 }
 
 .section,
@@ -773,7 +773,7 @@ img {
   margin: 0 0 0.75rem;
   color: var(--red);
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -950,7 +950,7 @@ img {
 .post-pagination-label {
   color: var(--red);
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.8rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -984,7 +984,7 @@ img {
   border-radius: 999px;
   color: var(--red);
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.8rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -1113,7 +1113,7 @@ img {
 .posts-stream-number {
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -1144,7 +1144,7 @@ img {
   background: rgba(255, 255, 255, 0.018);
   color: var(--ink-soft);
   font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.8rem;
   letter-spacing: 0.05em;
   text-transform: uppercase;
   transition: border-color 180ms var(--ease), color 180ms var(--ease), transform 180ms var(--ease), background 180ms var(--ease);
@@ -1170,7 +1170,7 @@ img {
 .posts-search span {
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.8rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -1340,7 +1340,7 @@ img {
   border-radius: 999px;
   color: var(--ink-soft);
   font-family: var(--font-mono);
-  font-size: 0.78rem;
+  font-size: 0.8rem;
 }
 
 .tag-cloud a.active,
@@ -1479,7 +1479,7 @@ img {
   margin: 0 0 0.35rem;
   color: var(--red);
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
@@ -1497,7 +1497,7 @@ img {
 .footer-col a {
   color: var(--ink-soft);
   font-family: var(--font-mono);
-  font-size: 0.78rem;
+  font-size: 0.8rem;
 }
 
 .footer-estate-panel {
@@ -1515,7 +1515,7 @@ img {
   margin: 0 0 0.15rem;
   color: var(--red);
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   letter-spacing: 0.12em;
   line-height: 1.7;
   text-transform: uppercase;
@@ -1537,7 +1537,7 @@ img {
   justify-self: end;
   color: var(--red);
   font-family: var(--font-mono);
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   white-space: nowrap;
 }
 
@@ -1569,7 +1569,7 @@ img {
   margin: 1rem 0 0;
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.8rem;
 }
 
 .fade-in-up {
@@ -1724,7 +1724,7 @@ img {
     display: flex;
     justify-content: flex-start;
     padding: 0.45rem 16px;
-    font-size: 0.62rem;
+    font-size: 0.8rem;
   }
 
   .dateline span:first-child {
@@ -1806,5 +1806,20 @@ img {
   .posts-filter-chip:hover,
   .posts-filter-chip.active {
     transform: none;
+  }
+}
+
+/* Keep rows on one line now that labels have a 12px floor. */
+.home-news-meta > :first-child {
+  white-space: nowrap;
+}
+
+@media (max-width: 720px) {
+  .lead-meta {
+    gap: 0.4rem;
+  }
+
+  .lead-meta .tag {
+    padding-inline: 0.45rem;
   }
 }
