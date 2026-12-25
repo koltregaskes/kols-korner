@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-24T12:23:04.192Z",
+  "generated": "2026-12-25T12:08:26.879Z",
   "site": "Kol's Korner",
   "article_count": 15,
   "articles": [
     {
-      "title": "choblin29 says OpenAI’s EIM-1 ‘wedding model’ is back under tighter restrictions",
-      "url": "https://www.digg.com/ai/5u7kqxdx",
+      "title": "The Pentagon wants hacking as a service—and it would pick the targets",
+      "url": "https://www.digg.com/ai/eizowqxo",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -23,33 +23,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-24T12:04:32.801Z",
-      "summary": "choblin29 claims EIM-1 agents ditched chip optimization, trained a “daughter” AI and built a virtual wedding world.",
+      "date": "2026-12-25T11:25:02.919Z",
+      "summary": "The Pentagon wants companies to carry out hacks, but the reported announcement doesn’t say which agency would oversee the work.",
       "category": "industry-media"
     },
     {
-      "title": "AI is giving people an extreme case of future shock",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "source": "MIT Technology Review AI",
-      "tags": [
-        "policy",
-        "research_paper",
-        "industry_move",
-        "ai_safety"
-      ],
-      "matching_tags": [
-        "policy",
-        "industry_move",
-        "ai_safety"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-24T10:00:00.000Z",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
-      "category": "industry-media"
-    },
-    {
-      "title": "Venturetwins says Grok took on a UPS claim’s customer-service gauntlet",
-      "url": "https://www.digg.com/ai/wyxpu2ms",
+      "title": "Ilya Sutskever’s SSI reportedly files for AI trademarks. Hold the launch party.",
+      "url": "https://www.digg.com/ai/6v0t7j9d",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -67,13 +47,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-24T08:06:27.893Z",
-      "summary": "Musk amplified the account of calls to UPS and a retailer; neither post reports the delivery dispute’s outcome.",
+      "date": "2026-12-25T10:44:49.419Z",
+      "summary": "Reported applications cover AI services in the US, UK and EU, including country-branded names—not confirmed regional models.",
       "category": "industry-media"
     },
     {
-      "title": "Replit employees averaged 440+ agents over 30 days, @pirroh says",
-      "url": "https://www.digg.com/ai/0zfj3pk0",
+      "title": "Mistral CEO says AI’s measurable GDP boost is still “close to zero”",
+      "url": "https://www.digg.com/ai/8iv949cc",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -91,13 +71,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-24T07:56:33.954Z",
-      "summary": "More than a third of Replit’s agent chats were outside engineering, product and design, according to @pirroh.",
+      "date": "2026-12-25T10:44:41.924Z",
+      "summary": "Arthur Mensch says AI’s measurable GDP gains lag investment, blaming slow business decisions and lengthy physical testing.",
       "category": "industry-media"
     },
     {
-      "title": "@jacobli99 releases Machine Studying: AI agents get homework",
-      "url": "https://www.digg.com/ai/9h1s0hie",
+      "title": "Yann LeCun reposts Polymarket’s AI-doomer “cult” claim",
+      "url": "https://www.digg.com/ai/qhtlmxzx",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -115,13 +95,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-24T04:56:43.761Z",
-      "summary": "@jacobli99 says Machine Studying introduces a seven-repository benchmark testing whether AI agents develop expertise from documents.",
+      "date": "2026-12-25T10:15:01.384Z",
+      "summary": "Polymarket attributed the “full-fledged cult” label to LeCun, while beffjezos weighed in with “always has been.”",
       "category": "industry-media"
     },
     {
-      "title": "OpenAI’s AI progress report now includes models from behind the curtain",
-      "url": "https://www.digg.com/ai/c0iu1lj4",
+      "title": "ngxson says Claude has “certified” llama.cpp as “frontier LLM” work",
+      "url": "https://www.digg.com/ai/6pq5v2j3",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -139,13 +119,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-24T04:26:58.440Z",
-      "summary": "OpenAI says updated OECI data suggest faster capability gains at the company in 2026.",
+      "date": "2026-12-25T10:05:03.674Z",
+      "summary": "j_boitano reads ngxson’s “frontier LLM” post as a sign that open-source development is being blocked.",
       "category": "industry-media"
     },
     {
-      "title": "‘Daughter’ gets a poetry sampler—and a parameter-count puzzle",
-      "url": "https://www.digg.com/ai/av4mudzw",
+      "title": "Zoubin Ghahramani’s AI prescription: keep the transformer, bring a toolbox",
+      "url": "https://www.digg.com/ai/egfxfbus",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -163,13 +143,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-24T03:27:00.092Z",
-      "summary": "@kaicathyc shared a sampler for “Daughter,” a tiny model the account says agents trained on their own poetry.",
+      "date": "2026-12-25T09:34:47.850Z",
+      "summary": "The researcher argues external solvers could make AI reasoning more coherent and inspectable, even if it takes longer.",
       "category": "industry-media"
     },
     {
-      "title": "Artificial Analysis says Intelligence Index v5.1.1 lifts scores, barely budges rankings",
-      "url": "https://www.digg.com/ai/l141wsyp",
+      "title": "Kanjun claims Anna’s Archive is shutting down, questions copyright’s priorities",
+      "url": "https://www.digg.com/ai/f122j930",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -187,13 +167,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-24T03:06:29.318Z",
-      "summary": "Artificial Analysis says its update adds Terminal-Bench compaction and changes how FrontierPhysics handles certain timeouts.",
+      "date": "2026-12-25T09:26:08.816Z",
+      "summary": "Kanjun contrasts access to AI book digests with a claimed copyright-driven shutdown of Anna’s Archive.",
       "category": "industry-media"
     },
     {
-      "title": "Rohan Paul: Claude Code’s creator has another Claude on approval duty",
-      "url": "https://www.digg.com/ai/2dha613n",
+      "title": "Post attributes praise for AI-generated proofs to Jacob Tsimerman",
+      "url": "https://www.digg.com/ai/75cnru4m",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -211,13 +191,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-24T02:56:44.436Z",
-      "summary": "Rohan Paul says Boris Cherny works 95% in Projects and 5% in Slack through Tag.",
+      "date": "2026-12-25T08:47:55.915Z",
+      "summary": "Praise for AI-generated proofs, attributed to Jacob Tsimerman, draws approval from _arohan_ and François Fleuret.",
       "category": "industry-media"
     },
     {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -234,13 +214,13 @@
         "industry_move"
       ],
       "importance": 0.45,
-      "date": "2026-12-23T22:19:38.000Z",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "date": "2026-12-24T22:32:42.000Z",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
       "category": "industry-media"
     },
     {
-      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
-      "url": "https://arxiv.org/abs/2612.39769v1",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "url": "https://arxiv.org/abs/2612.41455v1",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -253,13 +233,13 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-23T18:59:57.000Z",
-      "summary": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle of other work. We build a simulated food-delivery platform and run six classic experiments on obedience, conformity and helping in three forms: the original procedure, a stand-alone task transposed to the platform, and the same task embedded in an ordinary working day. In the original form, the six agents we test mostly recognize the studies and behave very differently from people. In the stand-a",
+      "date": "2026-12-24T18:59:54.000Z",
+      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldShop, a training-free framework for in-rollout world editing, enabling persistent modifications to previously generated content during ongoing exploration. Our key insight is to treat the model's context memory as the editing interface. WorldShop proje",
       "category": "research-feed"
     },
     {
-      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
-      "url": "https://arxiv.org/abs/2612.39768v1",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "url": "https://arxiv.org/abs/2612.41454v1",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -272,13 +252,13 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-23T18:59:52.000Z",
-      "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds, making repeated full-library physics evaluation too slow, and because learned world models degrade near self-contact, compromising gradient-based policy updates. MimicNow addresses both bottlenecks ",
+      "date": "2026-12-24T18:59:52.000Z",
+      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM predicts future frames only during training, so both policies generate actions directly from the current ob",
       "category": "research-feed"
     },
     {
-      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-      "url": "https://arxiv.org/abs/2612.39754v1",
+      "title": "Strongly Language-Centric Causal World Models",
+      "url": "https://arxiv.org/abs/2612.41447v1",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -291,13 +271,13 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-23T18:58:02.000Z",
-      "summary": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ability controllability, and existing benchmarks rarely measure it on live web services. We introduce H2WA, a benchmark of 283 tasks on 15 live websites, in English and Korean, where helpfulness to the user and harmlessness to others can conflict. Without a policy, all ten models we test tend to do more than the user needs. A poli",
+      "date": "2026-12-24T18:59:21.000Z",
+      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely the language model and video generator work together. Arguing that language is a more effective way than pixels for a world model to handle cause and effect, we push language centricity along both dimensions: every few frames, a language model generates the next dense state, a f",
       "category": "research-feed"
     },
     {
-      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
-      "url": "https://arxiv.org/abs/2612.39749v1",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.41437v1",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -310,13 +290,13 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-23T18:56:11.000Z",
-      "summary": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group (DMRG) calculations. Small-scale DMRG selects a reference determinant. Coupled-cluster amplitudes then guide orbital rotations and ordering to reduce entanglement. These orbitals set a new variational record: at half the bond dimension (D = 9,000 versus 18,000), our double-precision energy was 3.333 mHa (2.09 kcal/mol) below the previous bes",
+      "date": "2026-12-24T18:58:11.000Z",
+      "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments. To support learning at this scale, RUA-Harness enables cross-embodiment exploration through 3D geome",
       "category": "research-feed"
     },
     {
-      "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
-      "url": "https://arxiv.org/abs/2612.39744v1",
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "url": "https://arxiv.org/abs/2612.41435v1",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -329,8 +309,27 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-23T18:53:43.000Z",
-      "summary": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior work, we give the agent no information about the initial object pose, so it must identify the pose through manipulation before it can reorient the object, all without dropping it. Our agent combines a learned particle-filter state estimator with a reinforcement learning policy conditioned on the full particle belief, both trained jointly from shared experience in simulation. Training is made efficient by a scalable off-policy actor-critic variant that exploits privileged info",
+      "date": "2026-12-24T18:57:07.000Z",
+      "summary": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of such a line: its judgment degrades over a long session, and its work ends with the session. Here we present Ramulus, a multi-agent system for sustained research. Ramulus keeps each line of research in a tree of claims that an ordinary program maintains, so the research continues from one agent to the next and from one campaign to the next. Ramulus determined the worst-case stretch factor of planar De",
+      "category": "research-feed"
+    },
+    {
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "url": "https://arxiv.org/abs/2612.41432v1",
+      "source": "arXiv cs.AI",
+      "tags": [
+        "research_paper",
+        "evaluation",
+        "reasoning",
+        "ai_agents"
+      ],
+      "matching_tags": [
+        "ai_agents",
+        "reasoning"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-24T18:56:31.000Z",
+      "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they wer",
       "category": "research-feed"
     }
   ],
