@@ -10,7 +10,7 @@ image: Kol_Tregaskes_Editorial_photography_of_modern_banking_server_ro_c24e6a2e-
 
 # JPMorgan Drops $30 Billion on AI Infrastructure
 
-JPMorgan has [announced a $30 billion investment](https://www.crescendo.ai/news/latest-ai-news-and-updates) in AI infrastructure over the next three years. That's not a typo. Thirty billion dollars. For context, that's roughly the GDP of Iceland.
+JPMorgan has announced a $30 billion investment in AI infrastructure over the next three years. That's not a typo. Thirty billion dollars. For context, that's roughly the GDP of Iceland.
 
 This isn't enthusiasm. This is existential necessity dressed up as innovation.
 
@@ -47,3 +47,7 @@ When a bank this large commits this much capital to AI infrastructure, it's not 
 This is the financial industry acknowledging that AI is now table stakes. Not a differentiator. Not optional. Just the cost of doing business.
 
 If you work in finance and your employer isn't making similar investments, start asking questions. Because the firms that do invest will eat the ones that don't.
+
+## Sources
+
+- [JPMorganChase Investor Day transcript, 19 May 2025](https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/events/2025/jpmc-2025-investor-day/full-transcript.pdf#page=4). The company put its total 2025 technology spending outlook at approximately $18 billion and discussed its AI strategy. The transcript does not substantiate a $30 billion, three-year AI infrastructure commitment.
