@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-28T14:09:28.181Z",
+  "generated": "2026-12-29T13:28:33.748Z",
   "site": "Kol's Korner",
   "article_count": 15,
   "articles": [
     {
-      "title": "TheChiefNerd says DeLauro trusts Congress to regulate AI she’s never used",
-      "url": "https://www.digg.com/ai/wdbleuo6",
+      "title": "@maxbridgland says Neuron.ttf gives a font file an image-generation side gig",
+      "url": "https://www.digg.com/ai/bv4stvl3",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -23,13 +23,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-28T01:14:47.835Z",
-      "summary": "TheChiefNerd says DeLauro and her staff haven’t used AI, but she considers Congress ready to regulate it.",
+      "date": "2026-12-29T07:45:56.839Z",
+      "summary": "The creator says the 12.5MB model generates images on-device in roughly 300 milliseconds, without GPU compute.",
       "category": "industry-media"
     },
     {
-      "title": "Microsoft AI chief warns AI agents could pay failing states to host or protect their data centers",
-      "url": "https://www.digg.com/ai/9e9f0myt",
+      "title": "Creator says they made a 103-minute Demon Slayer fan film in five days with AI",
+      "url": "https://www.digg.com/ai/5q4uq7fg",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -47,13 +47,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-28T00:05:23.339Z",
-      "summary": "Mustafa Suleyman calls AI agents paying states for data-center hosting or protection a plausible risk for 2028 or 2029.",
+      "date": "2026-12-29T05:52:32.391Z",
+      "summary": "Andrew Curran says YouTube and X removed the fan film following a Sony copyright request.",
       "category": "industry-media"
     },
     {
-      "title": "@theproteindance claims 62 of 98 top NeurIPS 2026 papers have a reproducibility problem",
-      "url": "https://www.digg.com/ai/ogkihdca",
+      "title": "Alex Imas says copyable AI changes comparative advantage; @ALashkaripour says look beyond the paycheck",
+      "url": "https://www.digg.com/ai/07lqj3s9",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -71,13 +71,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-27T23:15:02.800Z",
-      "summary": "@theproteindance says 62 of 98 top NeurIPS 2026 papers aren’t reproducible as written in published code.",
+      "date": "2026-12-29T05:25:59.911Z",
+      "summary": "The authors of Organizing Intelligence model how reproducible AI expertise could reshape firms, employment and wages.",
       "category": "industry-media"
     },
     {
-      "title": "Trump won’t sign China chip-export bill, Axios reports",
-      "url": "https://www.digg.com/ai/t39ereq8",
+      "title": "Claude user’s holiday request: remote control that stays on",
+      "url": "https://www.digg.com/ai/9222ota6",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -95,13 +95,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-27T23:04:25.607Z",
-      "summary": "Axios reports Trump hasn’t announced a veto, so the China chip-export bill could still become law.",
+      "date": "2026-12-29T03:22:55.932Z",
+      "summary": "NickADobos renewed his remote-control complaint, saying Codex worked on the same host while his computer was 1,200 miles away.",
       "category": "industry-media"
     },
     {
-      "title": "Gemini gets an encryption-breaking stop sign—with a math caveat, Neowin reports",
-      "url": "https://www.digg.com/ai/tzfzni1y",
+      "title": "Foldseek researcher says he’s ditching Claude—and wants open science to go both ways",
+      "url": "https://www.digg.com/ai/wlwbah2y",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -119,13 +119,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-27T22:47:38.594Z",
-      "summary": "The reported Carbon and Neon safeguards cover certain mathematical research, while allowing defensive work and potentially refusing legitimate requests.",
+      "date": "2026-12-29T03:07:03.976Z",
+      "summary": "Martin Steinegger says Claude stalls his research while Anthropic used his team’s free software for a patent-linked discovery.",
       "category": "industry-media"
     },
     {
-      "title": "Perplexity says DeepSeek and Amazon Ergo get a token-fee holiday for paying users",
-      "url": "https://www.digg.com/ai/720uiof1",
+      "title": "Anthropic pulls Claude’s hidden device check, but the cleanup isn’t over",
+      "url": "https://www.digg.com/ai/0c1xyzzq",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -143,13 +143,61 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-27T22:36:14.761Z",
-      "summary": "Perplexity says the offer runs through January 31 in its Mac and Windows apps and CLI.",
+      "date": "2026-12-29T02:54:51.474Z",
+      "summary": "The company says desktop and mobile tests are off, with data deletion underway and mobile code removal still pending.",
       "category": "industry-media"
     },
     {
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "title": "Anthropic says Claude’s device-check test is over. Its code needs an exit, too.",
+      "url": "https://www.digg.com/ai/xi5h1g4i",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "announcement",
+        "industry_move",
+        "open_source",
+        "model_release",
+        "ai_agents"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-29T01:47:05.091Z",
+      "summary": "Anthropic admits its anti-fraud code was broader than needed and says data deletion is underway, with legally required exceptions.",
+      "category": "industry-media"
+    },
+    {
+      "title": "A post about AI ending human employment gets a blunt question: Why use Claude?",
+      "url": "https://www.digg.com/ai/wo1top3i",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "announcement",
+        "industry_move",
+        "open_source",
+        "model_release",
+        "ai_agents"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-29T01:36:57.641Z",
+      "summary": "Adam Karvonen praised candor; Chris Paxton questioned Claude use after a post attributed an unemployment forecast to Tao Lin.",
+      "category": "industry-media"
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -166,195 +214,131 @@
         "industry_move"
       ],
       "importance": 0.45,
-      "date": "2026-12-27T22:15:00.000Z",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "date": "2026-12-28T22:30:28.000Z",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
       "category": "industry-media"
     },
     {
-      "title": "Taylor Lorenz praises a post about xQc. Cue the AI-safeguards argument.",
-      "url": "https://www.digg.com/ai/57ku96t5",
-      "source": "Digg AI",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch AI",
       "tags": [
         "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
+        "product_launch",
+        "funding",
+        "acquisition",
         "industry_move"
       ],
       "matching_tags": [
+        "product_launch",
         "announcement",
-        "industry_move",
-        "open_source",
-        "model_release",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-28T21:27:00.000Z",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "category": "industry-media"
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch",
+        "announcement",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-28T20:33:01.000Z",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "url": "https://arxiv.org/abs/2612.45391v1",
+      "source": "arXiv cs.AI",
+      "tags": [
+        "research_paper",
+        "evaluation",
+        "reasoning",
         "ai_agents"
       ],
+      "matching_tags": [
+        "ai_agents",
+        "reasoning"
+      ],
       "importance": 0.45,
-      "date": "2026-12-27T21:06:15.664Z",
-      "summary": "Lorenz praised what she called an open-weight AI explanation, while one respondent questioned its logic and ClementDelangue criticized safeguards.",
-      "category": "industry-media"
+      "date": "2026-12-28T18:59:43.000Z",
+      "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, and how to convey these constraints to the video model. Thus, we propose Reelvolve, a framework for recursively self-evolving code-video agents. Reelvolve extends the role of code from expressing creat",
+      "category": "research-feed"
     },
     {
-      "title": "Miles Cranmer says his MNIST classifier fits in 154 bytes, weights and all",
-      "url": "https://www.digg.com/ai/ux9y0tg0",
-      "source": "Digg AI",
+      "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+      "url": "https://arxiv.org/abs/2612.45385v1",
+      "source": "arXiv cs.AI",
       "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
         "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "announcement",
-        "industry_move",
-        "open_source",
-        "model_release",
+        "evaluation",
+        "reasoning",
         "ai_agents"
       ],
+      "matching_tags": [
+        "ai_agents",
+        "reasoning"
+      ],
       "importance": 0.45,
-      "date": "2026-12-27T20:05:44.663Z",
-      "summary": "Cranmer reports 95% accuracy for the tiny classifier, which he says he found using Astra and PySR.",
-      "category": "industry-media"
+      "date": "2026-12-28T18:59:05.000Z",
+      "summary": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank coupled with a compact GPU-resident module. LexA selects informative lexical patterns from the adaptation corpus and integrates their embeddings into the frozen backbone through context-dependent gating. Predictable lexical addressing enables early prefetching and fine-grained CPU-GPU transfers, while sparse access and deferred optimizer updates enable efficient training with the embedding bank residing in CPU memory.",
+      "category": "research-feed"
     },
     {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch AI",
+      "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
+      "url": "https://arxiv.org/abs/2612.45373v1",
+      "source": "arXiv cs.AI",
       "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
+        "research_paper",
+        "evaluation",
+        "reasoning",
+        "ai_agents"
       ],
       "matching_tags": [
-        "product_launch",
-        "announcement",
-        "funding",
-        "acquisition",
-        "industry_move"
+        "ai_agents",
+        "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-27T19:32:22.000Z",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "category": "industry-media"
+      "date": "2026-12-28T18:56:11.000Z",
+      "summary": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router and distill from the stronger, larger model to the smaller student, whenever the larger model is queried. This creates a non-stationary system, with both the router and the student constantly adapting. The process trades off the overall performance of the system and the autonomy of the small model, which reflects the privacy of the computation. We treat routing as a contextual bandit problem, and experiment with several non-stationary",
+      "category": "research-feed"
     },
     {
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "source": "TechCrunch AI",
+      "title": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
+      "url": "https://arxiv.org/abs/2612.45357v1",
+      "source": "arXiv cs.AI",
       "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
+        "research_paper",
+        "evaluation",
+        "reasoning",
+        "ai_agents"
       ],
       "matching_tags": [
-        "product_launch",
-        "announcement",
-        "funding",
-        "acquisition",
-        "industry_move"
+        "ai_agents",
+        "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-27T17:00:00.000Z",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "category": "industry-media"
-    },
-    {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch",
-        "announcement",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-26T21:30:32.000Z",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch",
-        "announcement",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-26T18:25:12.000Z",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "category": "industry-media"
-    },
-    {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch",
-        "announcement",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-25T23:25:29.000Z",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "category": "industry-media"
-    },
-    {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch",
-        "announcement",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-24T22:32:42.000Z",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "category": "industry-media"
+      "date": "2026-12-28T18:49:10.000Z",
+      "summary": "We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling. We evaluate discrimination, discrimination by confidence, calibration, and inference latency on 94 days of LOBSTER data for AAPL, TSLA, and NVDA. To isolate the representation, we fix an LSTM and a Transformer classifier and vary only the input. We introduce RISTO (Relative Invariant Structured Tokenization for Order Books), a factored tokenizer that combines discrete embeddings with continuous residuals, and compare it with a LOBERT-style joint-vocabulary encoding and a DeepLOB-style raw order book tensor. To isolate memory, we fix RISTO and compare eight mo",
+      "category": "research-feed"
     }
   ],
   "failed_sources": [],
