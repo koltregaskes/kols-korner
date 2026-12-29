@@ -1,5 +1,7 @@
 # DT3 - 13-main-website-koltregaskes
 
+> **Dated history (note added 29 December 2026).** The `airesourcehub.com` address below is not ours; the live site is `theairesourcehub.com`. The original text is left unchanged. Do not copy its links.
+
 https://gemini.google.com/share/4379762997ef
 
 Created with Gemini 3 Deep Think
