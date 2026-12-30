@@ -40,18 +40,29 @@ export function utcCronToday(now, hour, minute) {
   );
 }
 
+// Latest cron whose 12-hour grace has already expired. After UTC midnight,
+// today's grace has not expired yet, so this still names yesterday's occurrence.
+export function latestDueCron(now, hour, minute) {
+  const todayCron = utcCronToday(now, hour, minute);
+  if (now.getTime() >= todayCron + MISS_GRACE_MS) {
+    return todayCron;
+  }
+  return todayCron - 24 * 60 * 60 * 1000;
+}
+
 export function assessSchedule({ now, hour, minute, lastScheduleRunAt }) {
   const nowMs = now.getTime();
   const cronToday = utcCronToday(now, hour, minute);
+  const dueCron = latestDueCron(now, hour, minute);
   const lastMs = lastScheduleRunAt ? new Date(lastScheduleRunAt).getTime() : NaN;
-  const startedToday = Number.isFinite(lastMs) && lastMs >= cronToday;
-  const missed = nowMs >= cronToday + MISS_GRACE_MS && !startedToday;
+  const startedForDue = Number.isFinite(lastMs) && lastMs >= dueCron;
+  const missed = !startedForDue;
   const stale = !Number.isFinite(lastMs) || nowMs - lastMs >= STALE_AFTER_MS;
-  return { missed, stale, cronToday, startedToday };
+  return { missed, stale, cronToday, dueCron, startedForDue };
 }
 
-export function scheduleEventId(kind, file, now) {
-  const day = now.toISOString().slice(0, 10);
+export function scheduleEventId(kind, file, occurrence) {
+  const day = occurrence.toISOString().slice(0, 10);
   return `${kind}:${file}:${day}`;
 }
 
@@ -124,6 +135,7 @@ async function main() {
         workflow,
         eventKind: "schedule_missed",
         lastScheduleRunAt,
+        dueCron: assessment.dueCron,
         title: `${workflow.name} schedule missed`,
       });
     }
@@ -150,10 +162,14 @@ async function main() {
 
   const delivered = [];
   for (const finding of findings) {
+    const occurrence =
+      finding.eventKind === "schedule_missed"
+        ? new Date(finding.dueCron)
+        : now;
     const sourceEventId = scheduleEventId(
       finding.eventKind,
       finding.workflow.file,
-      now,
+      occurrence,
     );
     const htmlUrl = `https://github.com/${repository}/actions/workflows/${finding.workflow.file}`;
     const summary = [

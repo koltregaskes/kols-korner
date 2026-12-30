@@ -66,6 +66,18 @@ test("alert scripts never disable certificate verification", () => {
   assert.match(watchdog, /requireDatabaseUrl/);
 });
 
+test("failure alert concurrency cannot cancel another run's pending delivery", () => {
+  assert.match(
+    failureWorkflow,
+    /group: workflow-failure-alert-\$\{\{\s*github\.event\.workflow_run\.id\s*\}\}/,
+  );
+  assert.equal(
+    /^concurrency:\n  group: workflow-failure-alert\n/m.test(failureWorkflow),
+    false,
+  );
+  assert.match(failureWorkflow, /cancel-in-progress: false/);
+});
+
 test("failure alert watches current main workflows including digest and freshness", () => {
   for (const name of [
     "Daily News Digest (Manual Build Check)",
@@ -131,6 +143,33 @@ test("a schedule run today clears the missed flag", () => {
   });
   assert.equal(assessment.missed, false);
   assert.equal(assessment.stale, false);
+});
+
+test("an overdue schedule stays missed after UTC midnight", () => {
+  const last = "2026-12-29T15:28:14.000Z";
+  const beforeMidnight = assessSchedule({
+    now: new Date("2026-12-30T23:20:00.000Z"),
+    hour: 6,
+    minute: 45,
+    lastScheduleRunAt: last,
+  });
+  const afterMidnight = assessSchedule({
+    now: new Date("2026-12-31T00:20:00.000Z"),
+    hour: 6,
+    minute: 45,
+    lastScheduleRunAt: last,
+  });
+  assert.equal(beforeMidnight.missed, true);
+  assert.equal(afterMidnight.missed, true);
+  assert.equal(afterMidnight.stale, false);
+  assert.equal(
+    scheduleEventId(
+      "schedule_missed",
+      "publish-routed-digest.yml",
+      new Date(afterMidnight.dueCron),
+    ),
+    "schedule_missed:publish-routed-digest.yml:2026-12-30",
+  );
 });
 
 test("no schedule run for 36 hours is stale", () => {

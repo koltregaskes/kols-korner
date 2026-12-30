@@ -9,6 +9,8 @@ These scripts write failed workflows and missed or stale schedules to the existi
 
 `workflow-failure-alert.yml` records a watched workflow that finished `failure` or `timed_out`.
 
+`workflow-failure-alert.yml` keys concurrency by the originating workflow run id, so one failure cannot cancel another pending alert.
+
 `schedule-watchdog.yml` records a missed or stale run of:
 
 - Refresh routed feed (`15 5 * * *`)

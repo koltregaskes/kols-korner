@@ -24,7 +24,8 @@ permissions:
   contents: read
 
 concurrency:
-  group: workflow-failure-alert
+  # Key by the originating run so a later failure cannot cancel a pending alert.
+  group: workflow-failure-alert-${{ github.event.workflow_run.id }}
   cancel-in-progress: false
 
 jobs:
