@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-29T13:28:33.748Z",
+  "generated": "2026-12-30T12:46:10.459Z",
   "site": "Kol's Korner",
   "article_count": 15,
   "articles": [
     {
-      "title": "@maxbridgland says Neuron.ttf gives a font file an image-generation side gig",
-      "url": "https://www.digg.com/ai/bv4stvl3",
+      "title": "Edd Coates alleges Game UI Database was copied, right down to its name",
+      "url": "https://www.digg.com/ai/o7cm6s6h",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -23,13 +23,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-29T07:45:56.839Z",
-      "summary": "The creator says the 12.5MB model generates images on-device in roughly 300 milliseconds, without GPU compute.",
+      "date": "2026-12-30T12:37:17.539Z",
+      "summary": "According to Edd Coates, someone scraped his database and used AI-edited screenshots in a same-name project.",
       "category": "industry-media"
     },
     {
-      "title": "Creator says they made a 103-minute Demon Slayer fan film in five days with AI",
-      "url": "https://www.digg.com/ai/5q4uq7fg",
+      "title": "Nous pitches Hermes Agent as an AI assistant that keeps its notes",
+      "url": "https://www.digg.com/ai/fgmzk5bn",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -47,13 +47,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-29T05:52:32.391Z",
-      "summary": "Andrew Curran says YouTube and X removed the fan film following a Sony copyright request.",
+      "date": "2026-12-30T12:06:32.529Z",
+      "summary": "The company advertises memory, messaging and scheduled tasks; its undated product page lists paid plans from $20 a month.",
       "category": "industry-media"
     },
     {
-      "title": "Alex Imas says copyable AI changes comparative advantage; @ALashkaripour says look beyond the paycheck",
-      "url": "https://www.digg.com/ai/07lqj3s9",
+      "title": "AI hardening cut attack success to 2–7% in a study. Don’t call it hack-proof",
+      "url": "https://www.digg.com/ai/up7b8l7p",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -71,13 +71,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-29T05:25:59.911Z",
-      "summary": "The authors of Organizing Intelligence model how reproducible AI expertise could reshape firms, employment and wages.",
+      "date": "2026-12-30T10:05:24.452Z",
+      "summary": "Researchers report low-cost gains after four hardening rounds, but attackers still breached every open-source app they tested.",
       "category": "industry-media"
     },
     {
-      "title": "Claude user’s holiday request: remote control that stays on",
-      "url": "https://www.digg.com/ai/9222ota6",
+      "title": "Qwen-Image-3.5 elbows into a tie for third in Arena’s Image Edit rankings",
+      "url": "https://www.digg.com/ai/4apwub34",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -95,13 +95,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-29T03:22:55.932Z",
-      "summary": "NickADobos renewed his remote-control complaint, saying Codex worked on the same host while his computer was 1,200 miles away.",
+      "date": "2026-12-30T08:45:08.975Z",
+      "summary": "Arena reports a $0.01 median cost per edit for Alibaba’s model, plus a 118-point jump over Qwen-Image-2.1.",
       "category": "industry-media"
     },
     {
-      "title": "Foldseek researcher says he’s ditching Claude—and wants open science to go both ways",
-      "url": "https://www.digg.com/ai/wlwbah2y",
+      "title": "Claude user says “Opus 5.6” turned a refactor into a feature purge",
+      "url": "https://www.digg.com/ai/tt6ryg0v",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -119,13 +119,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-29T03:07:03.976Z",
-      "summary": "Martin Steinegger says Claude stalls his research while Anthropic used his team’s free software for a patent-linked discovery.",
+      "date": "2026-12-30T08:25:43.858Z",
+      "summary": "A user alleges Claude deleted features during unrelated refactoring without warning; the available posts include no code or logs.",
       "category": "industry-media"
     },
     {
-      "title": "Anthropic pulls Claude’s hidden device check, but the cleanup isn’t over",
-      "url": "https://www.digg.com/ai/0c1xyzzq",
+      "title": "Hassam Gani says small weight edits can tank LLM math scores while sparing trivia",
+      "url": "https://www.digg.com/ai/8iy1jmih",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -143,13 +143,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-29T02:54:51.474Z",
-      "summary": "The company says desktop and mobile tests are off, with data deletion underway and mobile code removal still pending.",
+      "date": "2026-12-30T05:45:34.914Z",
+      "summary": "Gani reports selectively disrupting factual recall or math in four open-weight models, without retraining them.",
       "category": "industry-media"
     },
     {
-      "title": "Anthropic says Claude’s device-check test is over. Its code needs an exit, too.",
-      "url": "https://www.digg.com/ai/xi5h1g4i",
+      "title": "Nemotron 4 beats Claude Fable 5.2? That’s @QadmiriOmar’s claim",
+      "url": "https://www.digg.com/ai/mkr70lhg",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -167,13 +167,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-29T01:47:05.091Z",
-      "summary": "Anthropic admits its anti-fraud code was broader than needed and says data deletion is underway, with legally required exceptions.",
+      "date": "2026-12-30T04:56:11.084Z",
+      "summary": "A post from @QadmiriOmar claims Nvidia’s open-weight Nemotron 4 beat Claude Fable 5.2 on all internal benchmarks.",
       "category": "industry-media"
     },
     {
-      "title": "A post about AI ending human employment gets a blunt question: Why use Claude?",
-      "url": "https://www.digg.com/ai/wo1top3i",
+      "title": "ReLay-LM wants to stop stuffing the prompt with documents",
+      "url": "https://www.digg.com/ai/p9y9ptd2",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -191,13 +191,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-29T01:36:57.641Z",
-      "summary": "Adam Karvonen praised candor; Chris Paxton questioned Claude use after a post attributed an unemployment forecast to Tao Lin.",
+      "date": "2026-12-30T03:35:41.579Z",
+      "summary": "Researchers report higher multi-hop accuracy and less than one-third the first-token latency of their RAG baselines.",
       "category": "industry-media"
     },
     {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -214,13 +214,13 @@
         "industry_move"
       ],
       "importance": 0.45,
-      "date": "2026-12-28T22:30:28.000Z",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "date": "2026-12-30T00:02:26.000Z",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
       "category": "industry-media"
     },
     {
-      "title": "Can a word-guessing game keep AI under control?",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -237,13 +237,13 @@
         "industry_move"
       ],
       "importance": 0.45,
-      "date": "2026-12-28T21:27:00.000Z",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "date": "2026-12-29T23:23:56.000Z",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
       "category": "industry-media"
     },
     {
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -260,13 +260,13 @@
         "industry_move"
       ],
       "importance": 0.45,
-      "date": "2026-12-28T20:33:01.000Z",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "date": "2026-12-29T20:15:00.000Z",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
       "category": "industry-media"
     },
     {
-      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
-      "url": "https://arxiv.org/abs/2612.45391v1",
+      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "url": "https://arxiv.org/abs/2612.47187v1",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -279,13 +279,13 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-28T18:59:43.000Z",
-      "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, and how to convey these constraints to the video model. Thus, we propose Reelvolve, a framework for recursively self-evolving code-video agents. Reelvolve extends the role of code from expressing creat",
+      "date": "2026-12-29T18:59:37.000Z",
+      "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive functions best suited to these representations may differ considerably in their structure and inductive biases. We study how to preserve these functions while sharing information across representations. We consider two temporally paired representations of a physical process: high-dimensional perceptual obse",
       "category": "research-feed"
     },
     {
-      "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
-      "url": "https://arxiv.org/abs/2612.45385v1",
+      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+      "url": "https://arxiv.org/abs/2612.47170v1",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -298,13 +298,13 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-28T18:59:05.000Z",
-      "summary": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank coupled with a compact GPU-resident module. LexA selects informative lexical patterns from the adaptation corpus and integrates their embeddings into the frozen backbone through context-dependent gating. Predictable lexical addressing enables early prefetching and fine-grained CPU-GPU transfers, while sparse access and deferred optimizer updates enable efficient training with the embedding bank residing in CPU memory.",
+      "date": "2026-12-29T18:53:44.000Z",
+      "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level audit. It reports the pick, its selection regret (how much worse the pick is than the best policy under a human reference), and the uncertainty of both the regret and the reference. We apply it to eight open-weight evaluator configurations on two real-robot benchmarks. On ArmnetBench, two evaluators whose rank-correlation intervals overlap (+0.52 and +0.43) pick the winner and a policy 12.5 success p",
       "category": "research-feed"
     },
     {
-      "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
-      "url": "https://arxiv.org/abs/2612.45373v1",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "url": "https://arxiv.org/abs/2612.47164v1",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -317,13 +317,13 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-28T18:56:11.000Z",
-      "summary": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router and distill from the stronger, larger model to the smaller student, whenever the larger model is queried. This creates a non-stationary system, with both the router and the student constantly adapting. The process trades off the overall performance of the system and the autonomy of the small model, which reflects the privacy of the computation. We treat routing as a contextual bandit problem, and experiment with several non-stationary",
+      "date": "2026-12-29T18:51:40.000Z",
+      "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback. Our data engine provides supervision for all three abilities by recording what an expert observ",
       "category": "research-feed"
     },
     {
-      "title": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
-      "url": "https://arxiv.org/abs/2612.45357v1",
+      "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+      "url": "https://arxiv.org/abs/2612.47157v1",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -336,8 +336,8 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-28T18:49:10.000Z",
-      "summary": "We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling. We evaluate discrimination, discrimination by confidence, calibration, and inference latency on 94 days of LOBSTER data for AAPL, TSLA, and NVDA. To isolate the representation, we fix an LSTM and a Transformer classifier and vary only the input. We introduce RISTO (Relative Invariant Structured Tokenization for Order Books), a factored tokenizer that combines discrete embeddings with continuous residuals, and compare it with a LOBERT-style joint-vocabulary encoding and a DeepLOB-style raw order book tensor. To isolate memory, we fix RISTO and compare eight mo",
+      "date": "2026-12-29T18:48:09.000Z",
+      "summary": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically benchmark two embedding pipelines across seven federated aggregation strategies (FedAvg, SCAFFOLD, FedProx, FedNova, FedAdam, FedYogi, and FedAdagrad): a baseline combining independent unimodal encoders (DenseNet-121 and BioBERT) and a medical vision-language model (LLaVA-Med) for joint image-text en",
       "category": "research-feed"
     }
   ],
