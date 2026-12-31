@@ -500,7 +500,7 @@ function commitAndPush(date) {
       [
         `Gated publish failed with exit code ${publish.status}.`,
         detail,
-        'The publish-via-gate script opens a pull request and merges it once the required release-gate check passes.'
+        'The publish-via-gate script opens a pull request and merges it once all pull request checks (including release-gate) pass.'
       ].filter(Boolean).join('\n')
     );
   }
