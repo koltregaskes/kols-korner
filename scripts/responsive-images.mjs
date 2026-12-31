@@ -16,7 +16,9 @@ export function responsiveImageTag(tag,relative,manifest){
  return clean.replace(/\bsrc="[^"]+"/i,()=>`src="${href(fallback.path)}" srcset="${image.variants.map(v=>`${href(v.path)} ${v.width}w`).join(', ')}" sizes="(max-width: 600px) calc(200vw - 80px), (max-width: 980px) 120vw, 1280px"`);
 }
 export async function applyResponsiveImages(site='site'){
- const manifest=JSON.parse(await fs.readFile(path.join(site,'media/responsive/manifest.json'),'utf8'));
+ let manifest;
+ try{manifest=JSON.parse(await fs.readFile(path.join(site,'media/responsive/manifest.json'),'utf8'));}
+ catch(error){if(error.code==='ENOENT')return {pages:0,images:0};throw error;}
  for(const image of manifest.images){
   if(digest(await fs.readFile(path.join(site,image.source)))!==image.sha256)throw Error(`Responsive image source changed: ${image.source}; regenerate derivatives`);
   for(const variant of image.variants)if(digest(await fs.readFile(path.join(site,variant.path)))!==variant.sha256)throw Error(`Responsive derivative changed: ${variant.path}`);

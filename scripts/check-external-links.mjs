@@ -84,6 +84,21 @@ function unsafeLinkLabel(raw) {
 
 async function walk(dir){return (await Promise.all((await fs.readdir(dir,{withFileTypes:true})).map(e=>e.isDirectory()?walk(path.join(dir,e.name)):e.name.endsWith('.html')?[path.join(dir,e.name)]:[]))).flat()}
 
+const FEED_INVENTORY_FILES=['data/news-articles.json','data/news-feed-latest.json'];
+
+export async function feedInventoryProblems(directory='site'){
+ const root=path.resolve(directory),problems=[];
+ for(const rel of FEED_INVENTORY_FILES){
+  let raw;
+  try{raw=await fs.readFile(path.join(root,rel),'utf8');}
+  catch{problems.push(`${rel} missing`);continue;}
+  let parsed;
+  try{parsed=JSON.parse(raw);}catch{problems.push(`${rel} malformed JSON`);continue;}
+  if(!parsed||typeof parsed!=='object'||!Array.isArray(parsed.articles))problems.push(`${rel} has no articles array`);
+ }
+ return problems;
+}
+
 export async function collectExternalUrls(directory='site',{includeJson=true}={}) {
  const root=path.resolve(directory),urls=new Map();
  const add=(raw,source)=>{
@@ -117,7 +132,7 @@ export async function collectExternalUrls(directory='site',{includeJson=true}={}
   } catch {}
  }
  if(includeJson) {
-  for(const rel of ['data/news-articles.json','data/news-feed-latest.json']) {
+  for(const rel of FEED_INVENTORY_FILES) {
    try {
     const parsed=JSON.parse(await fs.readFile(path.join(root,rel),'utf8'));
     for(const item of (parsed.articles||[]))if(item?.url&&!item.sourceUnavailable)add(item.url,rel);
@@ -130,6 +145,11 @@ export async function collectExternalUrls(directory='site',{includeJson=true}={}
 async function main(){
  const args=process.argv.slice(2),reportIdx=args.indexOf('--report'),reportPath=reportIdx>=0?args[reportIdx+1]:null;
  const includeJson=!args.includes('--html-only');
+ if(includeJson){
+  const problems=await feedInventoryProblems('site');
+  for(const problem of problems)console.log(`FEED INVENTORY ${problem}`);
+  if(problems.length&&args.includes('--strict')){process.exitCode=1;return;}
+ }
  const entries=await collectExternalUrls('site',{includeJson});
  const archive=entries.filter(e=>new URL(e.url).hostname==='web.archive.org');
  const other=entries.filter(e=>new URL(e.url).hostname!=='web.archive.org');
