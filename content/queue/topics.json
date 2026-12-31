@@ -1,0 +1,44 @@
+[
+  {
+    "day": 1,
+    "slug": "what-a-local-model-costs-in-memory-and-attention",
+    "title": "What a local model costs in memory and attention",
+    "source_to_consult": "news-digests/news-feed-latest.json"
+  },
+  {
+    "day": 2,
+    "slug": "a-week-of-keeping-an-agent-s-receipts",
+    "title": "A week of keeping an agent's receipts",
+    "source_to_consult": "news-digests/news-feed-latest.json"
+  },
+  {
+    "day": 3,
+    "slug": "the-small-repairs-that-make-personal-automation-worth-keeping",
+    "title": "The small repairs that make personal automation worth keeping",
+    "source_to_consult": "news-digests/news-feed-latest.json"
+  },
+  {
+    "day": 4,
+    "slug": "what-a-daily-news-feed-leaves-out",
+    "title": "What a daily news feed leaves out",
+    "source_to_consult": "news-digests/news-feed-latest.json"
+  },
+  {
+    "day": 5,
+    "slug": "a-practical-test-of-offline-writing-tools",
+    "title": "A practical test of offline writing tools",
+    "source_to_consult": "news-digests/news-feed-latest.json"
+  },
+  {
+    "day": 6,
+    "slug": "how-to-decide-which-tools-to-retire",
+    "title": "How to decide which tools to retire",
+    "source_to_consult": "news-digests/news-feed-latest.json"
+  },
+  {
+    "day": 7,
+    "slug": "the-work-that-still-needs-a-human-sign-off",
+    "title": "The work that still needs a human sign-off",
+    "source_to_consult": "news-digests/news-feed-latest.json"
+  }
+]
