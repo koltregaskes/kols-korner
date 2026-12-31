@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-30T12:46:10.459Z",
+  "generated": "2026-12-31T13:01:33.768Z",
   "site": "Kol's Korner",
   "article_count": 15,
   "articles": [
     {
-      "title": "Edd Coates alleges Game UI Database was copied, right down to its name",
-      "url": "https://www.digg.com/ai/o7cm6s6h",
+      "title": "Suhail shares claim of silent Gemini Neon fallback to Flash Lite",
+      "url": "https://www.digg.com/ai/1w6lb6gu",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -23,13 +23,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-30T12:37:17.539Z",
-      "summary": "According to Edd Coates, someone scraped his database and used AI-edited screenshots in a same-name project.",
+      "date": "2026-12-31T12:16:14.592Z",
+      "summary": "Nerfcheck calls Gemini 4 Neon “nerfed,” citing reduced capability, refusals and 1.8 times its usual reports.",
       "category": "industry-media"
     },
     {
-      "title": "Nous pitches Hermes Agent as an AI assistant that keeps its notes",
-      "url": "https://www.digg.com/ai/fgmzk5bn",
+      "title": "thdxr says Opus wouldn't store Anthropic jokes. Tough crowd.",
+      "url": "https://www.digg.com/ai/91v6b8s7",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -47,13 +47,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-30T12:06:32.529Z",
-      "summary": "The company advertises memory, messaging and scheduled tasks; its undated product page lists paid plans from $20 a month.",
+      "date": "2026-12-31T10:45:38.002Z",
+      "summary": "thdxr says Opus refused to store Dario or Anthropic jokes in a Slack workflow; the account remains unverified.",
       "category": "industry-media"
     },
     {
-      "title": "AI hardening cut attack success to 2–7% in a study. Don’t call it hack-proof",
-      "url": "https://www.digg.com/ai/up7b8l7p",
+      "title": "Qwen-Image-3.5 promises marathon edits; Audio 4 Live takes a beat",
+      "url": "https://www.digg.com/ai/q10e8jmq",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -71,13 +71,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-30T10:05:24.452Z",
-      "summary": "Researchers report low-cost gains after four hardening rounds, but attackers still breached every open-source app they tested.",
+      "date": "2026-12-31T09:52:03.000Z",
+      "summary": "Qwen-Image-3.5 accepts up to 10 reference images; Alibaba’s voice alpha pairs reported benchmark gains with higher input-audio costs.",
       "category": "industry-media"
     },
     {
-      "title": "Qwen-Image-3.5 elbows into a tie for third in Arena’s Image Edit rankings",
-      "url": "https://www.digg.com/ai/4apwub34",
+      "title": "Qwen-Audio-4-ASR tops non-streaming AA-WER Index by a whisker, Artificial Analysis reports",
+      "url": "https://www.digg.com/ai/0q6jmeoi",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -95,13 +95,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-30T08:45:08.975Z",
-      "summary": "Arena reports a $0.01 median cost per edit for Alibaba’s model, plus a 118-point jump over Qwen-Image-2.1.",
+      "date": "2026-12-31T05:36:01.499Z",
+      "summary": "Qwen says its new Audio-4 lineup covers live voice interaction, speech recognition and controllable speech generation.",
       "category": "industry-media"
     },
     {
-      "title": "Claude user says “Opus 5.6” turned a refactor into a feature purge",
-      "url": "https://www.digg.com/ai/tt6ryg0v",
+      "title": "Asmongold’s game jam pitch: Over $100,000 in prizes and a jab at Concord",
+      "url": "https://www.digg.com/ai/2g1ztnjb",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -119,13 +119,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-30T08:25:43.858Z",
-      "summary": "A user alleges Claude deleted features during unrelated refactoring without warning; the available posts include no code or logs.",
+      "date": "2026-12-31T05:25:52.134Z",
+      "summary": "Asmongold says his Initiative Game Jam runs January 1–28 and welcomes all developers, team sizes and tools.",
       "category": "industry-media"
     },
     {
-      "title": "Hassam Gani says small weight edits can tank LLM math scores while sparing trivia",
-      "url": "https://www.digg.com/ai/8iy1jmih",
+      "title": "GoldenEye 007 gets an Opus 5.6 facelift, creator says",
+      "url": "https://www.digg.com/ai/hhvfs7hb",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -143,13 +143,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-30T05:45:34.914Z",
-      "summary": "Gani reports selectively disrupting factual recall or math in four open-weight models, without retraining them.",
+      "date": "2026-12-31T05:15:59.730Z",
+      "summary": "The creator says the original N64 ROM still runs underneath the graphics overhaul, keeping gameplay unchanged.",
       "category": "industry-media"
     },
     {
-      "title": "Nemotron 4 beats Claude Fable 5.2? That’s @QadmiriOmar’s claim",
-      "url": "https://www.digg.com/ai/mkr70lhg",
+      "title": "@thsottiaux says the ‘last reset of the year’ already had a sequel scheduled",
+      "url": "https://www.digg.com/ai/66xthdgr",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -167,13 +167,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-30T04:56:11.084Z",
-      "summary": "A post from @QadmiriOmar claims Nvidia’s open-weight Nemotron 4 beat Claude Fable 5.2 on all internal benchmarks.",
+      "date": "2026-12-31T04:45:48.985Z",
+      "summary": "An apology-style post teases another usage-limit reset; Yuchenj_UW calls it trolling, but exact timing and eligibility remain unspecified.",
       "category": "industry-media"
     },
     {
-      "title": "ReLay-LM wants to stop stuffing the prompt with documents",
-      "url": "https://www.digg.com/ai/p9y9ptd2",
+      "title": "Gary Marcus calls Cybercab’s “full” self-driving “a joke”",
+      "url": "https://www.digg.com/ai/z7dhf1i6",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -191,82 +191,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-30T03:35:41.579Z",
-      "summary": "Researchers report higher multi-hop accuracy and less than one-third the first-token latency of their RAG baselines.",
+      "date": "2026-12-31T03:57:00.691Z",
+      "summary": "Cybercab tops out at 50 mph and avoids highways and heavy rain, Gary Marcus says.",
       "category": "industry-media"
     },
     {
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch",
-        "announcement",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-30T00:02:26.000Z",
-      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-      "category": "industry-media"
-    },
-    {
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch",
-        "announcement",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-29T23:23:56.000Z",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "category": "industry-media"
-    },
-    {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch",
-        "announcement",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-29T20:15:00.000Z",
-      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
-      "url": "https://arxiv.org/abs/2612.47187v1",
+      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+      "url": "https://arxiv.org/abs/2612.49157v1",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -279,13 +210,13 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-29T18:59:37.000Z",
-      "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive functions best suited to these representations may differ considerably in their structure and inductive biases. We study how to preserve these functions while sharing information across representations. We consider two temporally paired representations of a physical process: high-dimensional perceptual obse",
+      "date": "2026-12-30T18:59:49.000Z",
+      "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI. Since a task constrains the body only through hand-object contact and foot placement, its high-level policy, System 1 (S1), predicts only the poses of the wrists and ankles and is pretrained on about 50,000 hours of egocentri",
       "category": "research-feed"
     },
     {
-      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
-      "url": "https://arxiv.org/abs/2612.47170v1",
+      "title": "Threat Protection Configuration for AI-Assisted Programming",
+      "url": "https://arxiv.org/abs/2612.49152v1",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -298,13 +229,13 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-29T18:53:44.000Z",
-      "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level audit. It reports the pick, its selection regret (how much worse the pick is than the best policy under a human reference), and the uncertainty of both the regret and the reference. We apply it to eight open-weight evaluator configurations on two real-robot benchmarks. On ArmnetBench, two evaluators whose rank-correlation intervals overlap (+0.52 and +0.43) pick the winner and a policy 12.5 success p",
+      "date": "2026-12-30T18:58:26.000Z",
+      "summary": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term goals, such as learning and software quality, call for more. Other stakeholders, such as instructors, mentors, and team leads, often share these goals but have little direct control over how the AI is used. We investigate how stakeholders can articulate their concerns as threat models and use them to configure AI coding assistants with protections for those longer-term goals. Thr",
       "category": "research-feed"
     },
     {
-      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-      "url": "https://arxiv.org/abs/2612.47164v1",
+      "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+      "url": "https://arxiv.org/abs/2612.49141v1",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -317,13 +248,13 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-29T18:51:40.000Z",
-      "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback. Our data engine provides supervision for all three abilities by recording what an expert observ",
+      "date": "2026-12-30T18:57:00.000Z",
+      "summary": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian Splatting and its dynamic extensions, provide high visual quality and real-time rendering capabilities, but their deployment over mobile networks remains constrained by large data volumes, reconstruction complexity,and stringent delivery requirements.In this context, compression is essential not only to reduce storage and transmission overhead, but also to enable scalable immersive content delivery under bandwidth and",
       "category": "research-feed"
     },
     {
-      "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
-      "url": "https://arxiv.org/abs/2612.47157v1",
+      "title": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
+      "url": "https://arxiv.org/abs/2612.49124v1",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -336,8 +267,65 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-29T18:48:09.000Z",
-      "summary": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically benchmark two embedding pipelines across seven federated aggregation strategies (FedAvg, SCAFFOLD, FedProx, FedNova, FedAdam, FedYogi, and FedAdagrad): a baseline combining independent unimodal encoders (DenseNet-121 and BioBERT) and a medical vision-language model (LLaVA-Med) for joint image-text en",
+      "date": "2026-12-30T18:52:35.000Z",
+      "summary": "We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\\varepsilon_i$-differential privacy. For Gaussian mean testing, each center sums bounded transformations of individual observations and adds Laplace noise calibrated to the transformation's range. As the number of independent centers grows with fixed proportions of each $(n_i,\\varepsilon_i)$ pair, we maximize local asymptotic power over the transformations and the weights in a weighted-sum test. The optimum clips observations at center-specific thresholds and weights the privatized statistics equally.",
+      "category": "research-feed"
+    },
+    {
+      "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+      "url": "https://arxiv.org/abs/2612.49102v1",
+      "source": "arXiv cs.AI",
+      "tags": [
+        "research_paper",
+        "evaluation",
+        "reasoning",
+        "ai_agents"
+      ],
+      "matching_tags": [
+        "ai_agents",
+        "reasoning"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-30T18:47:00.000Z",
+      "summary": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain unclear. We study three same-model agents on GSM8K and MATH. After answering independently, each agent answers again after reading its own prior answer (own history), one shared answer, or all three answers. We compare their final-layer, last-token states by within-question dispersion and by the share of variance outside a shared linear subspace. First, relative to own history, reading all three answers brings states subst",
+      "category": "research-feed"
+    },
+    {
+      "title": "Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion",
+      "url": "https://arxiv.org/abs/2612.49087v1",
+      "source": "arXiv cs.AI",
+      "tags": [
+        "research_paper",
+        "evaluation",
+        "reasoning",
+        "ai_agents"
+      ],
+      "matching_tags": [
+        "ai_agents",
+        "reasoning"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-30T18:43:21.000Z",
+      "summary": "In a linear structural causal model, every directed edge carries a direct causal effect, and confounding is modeled by correlated error terms (bidirected edges). An effect is generically identifiable if, for almost all parameter values, it can be recovered from the covariances of the observed variables. For models whose directed edges form a tree, recent randomized polynomial-time algorithms decide whether an effect generically has one, two, or infinitely many solutions, i.e., values consistent with these covariances. However, they rely on polynomial identity testing and do not explain why an effect has one solution and not two. We give the first complete graphical criterion for the number o",
+      "category": "research-feed"
+    },
+    {
+      "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+      "url": "https://arxiv.org/abs/2612.49083v1",
+      "source": "arXiv cs.AI",
+      "tags": [
+        "research_paper",
+        "evaluation",
+        "reasoning",
+        "ai_agents"
+      ],
+      "matching_tags": [
+        "ai_agents",
+        "reasoning"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-30T18:41:28.000Z",
+      "summary": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-ended tasks, however, this gap cannot be assumed, because a verifier must first infer what constitutes success. This raises a central question: can an agent construct or widen such a gap at deployment time from a small amount of environment interaction and use this gap to aid policy",
       "category": "research-feed"
     }
   ],
