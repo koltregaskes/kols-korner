@@ -22,6 +22,9 @@ The build uses [content/](../content/), [news-digests/](../news-digests/), track
 | [validate.yml](../.github/workflows/validate.yml) | PR, main push or manual; build, offline checks/tests and browser checks | GitHub-hosted Ubuntu |
 | [security.yml](../.github/workflows/security.yml) | PR, main push or manual; dependency audit, redacted history scan, internal/external links and static public boundary | GitHub-hosted Ubuntu; **no schedule** |
 | [daily-digest.yml](../.github/workflows/daily-digest.yml) | Manual build check only; does not publish | GitHub-hosted Ubuntu |
+| [workflow-failure-alert.yml](../.github/workflows/workflow-failure-alert.yml) | After a watched workflow finishes `failure` or `timed_out`; writes one row to `public.rooms_os_alert_events`. Live only after this file is on `main`. | GitHub-hosted Ubuntu; needs secret name `ROOMS_OS_DATABASE_URL` |
+| [schedule-watchdog.yml](../.github/workflows/schedule-watchdog.yml) | Hourly at :20 UTC; records a missed or stale run of the 05:15, 06:30 and 06:45 schedules | GitHub-hosted Ubuntu; needs secret name `ROOMS_OS_DATABASE_URL` |
+| [alert-selftest.yml](../.github/workflows/alert-selftest.yml) | Manual deliberate failure used only to prove the ledger route | GitHub-hosted Ubuntu |
 
 These cron times are UTC: the same UK times in winter, one hour later during British Summer Time. Schedules can be delayed or missed. Feed proof runs before digest publication, so it does not prove that day's post. Bot commits explicitly dispatch Pages rather than relying on a bot push triggering another workflow. A dispatch succeeding does not prove a deployment succeeded.
 
@@ -117,7 +120,7 @@ A historical feed may correctly fail freshness: do not alter its timestamps to p
 
 ## Failure alerts and response
 
-**Configured visibility:** failed jobs appear in GitHub Actions with logs/annotations and checks on applicable commits/PRs. GitHub's ordinary failed-run notifications depend on the recipient's Actions/watch/email settings. No custom email, issue creation, webhook, pager or guaranteed named recipient is defined in these workflows. Claude is responsible for review; there is no evidence here that Claude or Kol receives a failure notification. The proof script's `failureAlert` text explicitly says recipient delivery is unverified.
+**Configured visibility:** failed jobs appear in GitHub Actions with logs/annotations and checks on applicable commits/PRs. GitHub's ordinary failed-run notifications depend on the recipient's Actions/watch/email settings. This repository also has ledger writers for `public.rooms_os_alert_events`, read by Rooms OS NOW through `public.rooms_os_alert_feed_v`. Those writers stay inert until they are on `main` and the repository secret name `ROOMS_OS_DATABASE_URL` is present. If that secret is absent, the alert job fails closed and writes `NOT DELIVERED`. GitHub Issues stay disabled. No custom email, webhook, pager or guaranteed named recipient is defined. Claude is responsible for review; there is no evidence here that Claude or Kol receives a failure notification. The proof script's `failureAlert` text explicitly says recipient delivery is unverified.
 
 | Failure | What the repository exposes today | First response |
 |---|---|---|
@@ -125,7 +128,7 @@ A historical feed may correctly fail freshness: do not alter its timestamps to p
 | `routed-feed-freshness` | [check-routed-feed-freshness.mjs](../scripts/check-routed-feed-freshness.mjs) fails on invalid/future or at least 24-hour-old generation/source data. [check-public-feed-proof.mjs](../scripts/check-public-feed-proof.mjs) runs even after failure, fails mismatches/HTTP errors and writes the proof artifact; artifact absence also fails upload. | Inspect proof/head and 05:15 refresh; verify committed and live bytes before retrying. An early missing-file read can prevent a proof file, so retain the failed job URL too. |
 | `security` | **Not scheduled.** Audit, scanner and link/boundary jobs fail for detected errors. Some blocked/rate-limited external links are warnings/unverified and can leave a green job. | Inspect the exact failing job and head; retain redacted summaries only. Never open secrets. A green run is not comprehensive security acceptance. |
 | Refresh or Pages | Refresh fails on half-or-more source failures, preserving the feed; minority failures warn and can commit partial results. Pages build/deploy errors fail their run. | Preserve last good data/site, fix the specific error, then verify a fresh run and public output. |
-| A schedule never starts | No run means no failed-run notification. Freshness can catch an old feed only if its own schedule runs. No independent heartbeat or end-to-end digest delivery alert is configured. | Claude checks expected run presence daily and records missing execution as failed/unverified, not healthy. |
+| A schedule never starts | No run means no failed-run notification. [schedule-watchdog.yml](../.github/workflows/schedule-watchdog.yml) records a missed schedule after a 12-hour grace, including the previous UTC day's occurrence after midnight, and a stale schedule after 36 hours without a schedule run, once that workflow is on `main` and `ROOMS_OS_DATABASE_URL` is set. Freshness can catch an old feed only if its own schedule runs. | Claude checks expected run presence daily and records missing execution as failed/unverified, not healthy. Inspect the ledger row and the missing workflow's Actions page. |
 
 Read-only triage from an already authenticated checkout:
 
