@@ -10,8 +10,8 @@ This document describes the accessibility standard for this website and how to t
 
 Claims in this document are only as strong as the checks behind them. As of 31 December 2026:
 
-- **Machine-checked:** an axe-core sweep of every HTML route at 320px, 390px and 1280px widths against WCAG 2.0/2.1/2.2 A and AA rules, plus scripted keyboard traversal (skip link, visible focus, no focus trap), passed on the current build. Node test suite: 145/145 passing.
-- **Measured on the built pages:** footer navigation targets are at least 24px high at 390px wide; many inline text links are smaller and rely on the WCAG 2.5.8 inline exception. 44×44px touch targets are **not** verified anywhere on the site.
+- **Machine-checked:** reported in the local receipt `launch/ACCESSIBILITY-2026-12-31.md` (machine-readable: `launch/ACCESSIBILITY-COVERAGE-2026-12-31.json`). An axe-core sweep of **every HTML route** (370 routes) at 320px, 390px and 1280px widths against WCAG 2.0/2.1/2.2 A and AA rules passed with zero violations. Separately, scripted keyboard traversal passed on **8 routes × 3 widths (24 cases)** — it does not cover every route. Node test suite: 145/145 passing per the same receipt.
+- **Measured on the built pages** (same receipt): footer navigation targets are at least 24px high at 390px wide; many inline text links are smaller and rely on the WCAG 2.5.8 inline exception. 44×44px touch targets are **not** verified anywhere on the site.
 - **Pending manual checks:** screen-reader output (NVDA/VoiceOver/JAWS), real-device touch use, 200% zoom, and a fresh Lighthouse run. The Lighthouse scores below were last measured in December 2025 (v2.1.0) and are stale.
 
 Where a section says "pending", treat the feature as implemented in code but unproven for assistive-technology users until a manual pass is done.
@@ -55,7 +55,7 @@ Where a section says "pending", treat the feature as implemented in code but unp
 
 **Testing:**
 Unplug your mouse and try navigating the entire site with just your keyboard.
-Scripted keyboard traversal across eight page templates at 320/390/1280px passed on 31 December 2026 (skip link reaches `main`, every focused element shows an outline, traversal terminates). A manual pass is still pending.
+Scripted keyboard traversal across eight page templates at 320/390/1280px passed on 31 December 2026 (skip link reaches `main`, every focused element shows an outline, traversal terminates) — receipt: `launch/ACCESSIBILITY-2026-12-31.md`. This covers 8 routes only, not every page. A manual pass is still pending.
 
 ---
 
@@ -292,9 +292,9 @@ Use semantic HTML first, ARIA second. Only add ARIA when HTML alone isn't clear 
 
 ## Current Accessibility Score
 
-**Automated checks (31 December 2026):**
-- axe-core WCAG 2.0/2.1/2.2 A/AA sweep: **0 violations** across all routes at 320/390/1280px
-- Keyboard traversal spec: **24/24 cases pass**
+**Automated checks (31 December 2026 — receipt `launch/ACCESSIBILITY-2026-12-31.md`):**
+- axe-core WCAG 2.0/2.1/2.2 A/AA sweep: **0 violations** across all 370 routes at 320/390/1280px (1110 cases)
+- Keyboard traversal spec: **24/24 cases pass** — 8 routes × 3 widths, not every route
 - Node test suite: **145/145 pass**
 
 **Lighthouse Score (last measured v2.1.0, December 2025 — stale, pending re-run):**
@@ -312,7 +312,7 @@ Use semantic HTML first, ARIA second. Only add ARIA when HTML alone isn't clear 
 
 ## WCAG 2.2 AA Success Criteria
 
-Here are the main WCAG 2.2 AA criteria and how we meet them. ✅ means covered by automated checks (axe sweep and keyboard traversal, 31 December 2026) or implemented in code; criteria whose real-world effect needs a screen reader or device are marked pending in the notes below the table.
+Here are the main WCAG 2.2 AA criteria and how we meet them. ✅ means covered by automated checks (axe sweep across all routes, keyboard traversal on 8 routes, 31 December 2026 — receipt `launch/ACCESSIBILITY-2026-12-31.md`) or implemented in code; criteria whose real-world effect needs a screen reader or device are marked pending in the notes below the table.
 
 ### Perceivable
 
