@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-31T13:01:33.768Z",
+  "generated": "2027-01-02T12:08:20.805Z",
   "site": "Kol's Korner",
   "article_count": 15,
   "articles": [
     {
-      "title": "Suhail shares claim of silent Gemini Neon fallback to Flash Lite",
-      "url": "https://www.digg.com/ai/1w6lb6gu",
+      "title": "vLLM says it has 100,000 GitHub stars. Not a bad New Year’s gift.",
+      "url": "https://www.digg.com/ai/xojf37wb",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -23,13 +23,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-31T12:16:14.592Z",
-      "summary": "Nerfcheck calls Gemini 4 Neon “nerfed,” citing reduced capability, refusals and 1.8 times its usual reports.",
+      "date": "2027-01-02T09:35:51.487Z",
+      "summary": "The LLM-serving project opened 2027 by thanking the community behind its pull requests, issues, benchmarks and code.",
       "category": "industry-media"
     },
     {
-      "title": "thdxr says Opus wouldn't store Anthropic jokes. Tough crowd.",
-      "url": "https://www.digg.com/ai/91v6b8s7",
+      "title": "@chrislakin calls DeepSeek’s research culture “fascinating,” citing purported leaks",
+      "url": "https://www.digg.com/ai/ss0nkmna",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -47,13 +47,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-31T10:45:38.002Z",
-      "summary": "thdxr says Opus refused to store Dario or Anthropic jokes in a Slack workflow; the account remains unverified.",
+      "date": "2027-01-02T08:56:14.102Z",
+      "summary": "@chrislakin describes DeepSeek’s research culture as unlike the West’s, citing material characterized as leaks.",
       "category": "industry-media"
     },
     {
-      "title": "Qwen-Image-3.5 promises marathon edits; Audio 4 Live takes a beat",
-      "url": "https://www.digg.com/ai/q10e8jmq",
+      "title": "Reuters: New York RAISE Act takes effect; HeyZubbo says Jeffries calls for slowing advanced model work",
+      "url": "https://www.digg.com/ai/jr0cx2al",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -71,13 +71,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-31T09:52:03.000Z",
-      "summary": "Qwen-Image-3.5 accepts up to 10 reference images; Alibaba’s voice alpha pairs reported benchmark gains with higher input-audio costs.",
+      "date": "2027-01-02T08:48:57.000Z",
+      "summary": "Reuters reports New York's AI safety law requires frontier developers to report critical incidents within 72 hours.",
       "category": "industry-media"
     },
     {
-      "title": "Qwen-Audio-4-ASR tops non-streaming AA-WER Index by a whisker, Artificial Analysis reports",
-      "url": "https://www.digg.com/ai/0q6jmeoi",
+      "title": "AIBullshitGuy: Open-weight releases from River, Arcee, and PewDiePie draw attention",
+      "url": "https://www.digg.com/ai/abzeglkm",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -95,13 +95,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-31T05:36:01.499Z",
-      "summary": "Qwen says its new Audio-4 lineup covers live voice interaction, speech recognition and controllable speech generation.",
+      "date": "2027-01-02T08:42:47.000Z",
+      "summary": "AIBullshitGuy and Enzoooai report River-1-Base’s ~2.66T-parameter release, Arcee’s Neo-Flash and Neo-Lite base models, and PewDiePie’s locally runnable Ajax.",
       "category": "industry-media"
     },
     {
-      "title": "Asmongold’s game jam pitch: Over $100,000 in prizes and a jab at Concord",
-      "url": "https://www.digg.com/ai/2g1ztnjb",
+      "title": "Anthropic privacy complaint alleges Claude’s chat titles did too much talking",
+      "url": "https://www.digg.com/ai/4cwwf8n6",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -119,13 +119,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-31T05:25:52.134Z",
-      "summary": "Asmongold says his Initiative Game Jam runs January 1–28 and welcomes all developers, team sizes and tools.",
+      "date": "2027-01-02T08:25:45.524Z",
+      "summary": "A proposed class action alleges Claude sent revealing titles, account identifiers and some mobile location data to Sift.",
       "category": "industry-media"
     },
     {
-      "title": "GoldenEye 007 gets an Opus 5.6 facelift, creator says",
-      "url": "https://www.digg.com/ai/hhvfs7hb",
+      "title": "Matt Shumer says Grok 5 built a browser game console, electrons and all",
+      "url": "https://www.digg.com/ai/4do30sq0",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -143,13 +143,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-31T05:15:59.730Z",
-      "summary": "The creator says the original N64 ROM still runs underneath the graphics overhaul, keeping gameplay unchanged.",
+      "date": "2027-01-02T06:35:04.749Z",
+      "summary": "The demo site says EMBERLINE runs as machine code, with hardware views down to individual electrons.",
       "category": "industry-media"
     },
     {
-      "title": "@thsottiaux says the ‘last reset of the year’ already had a sequel scheduled",
-      "url": "https://www.digg.com/ai/66xthdgr",
+      "title": "The Rumpus removed works by nine authors accused of AI use, New York Times reports",
+      "url": "https://www.digg.com/ai/em45sxga",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -167,13 +167,13 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-31T04:45:48.985Z",
-      "summary": "An apology-style post teases another usage-limit reset; Yuchenj_UW calls it trolling, but exact timing and eligibility remain unspecified.",
+      "date": "2027-01-02T04:06:23.263Z",
+      "summary": "The New York Times reports removals at Roxane Gay’s literary magazine after December’s debate over AI use.",
       "category": "industry-media"
     },
     {
-      "title": "Gary Marcus calls Cybercab’s “full” self-driving “a joke”",
-      "url": "https://www.digg.com/ai/z7dhf1i6",
+      "title": "SpaceXSI says Grok’s upcoming terms will allow AI-building, but keep the ban on distillation",
+      "url": "https://www.digg.com/ai/gqyhfocx",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -191,13 +191,59 @@
         "ai_agents"
       ],
       "importance": 0.45,
-      "date": "2026-12-31T03:57:00.691Z",
-      "summary": "Cybercab tops out at 50 mph and avoids highways and heavy rain, Gary Marcus says.",
+      "date": "2027-01-02T01:25:16.095Z",
+      "summary": "SpaceXSI says forthcoming terms will permit AI-building through Grok’s app, Grok Build and API, with restrictions.",
       "category": "industry-media"
     },
     {
-      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
-      "url": "https://arxiv.org/abs/2612.49157v1",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch",
+        "announcement",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "importance": 0.45,
+      "date": "2027-01-01T18:00:00.000Z",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "category": "industry-media"
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch",
+        "announcement",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "importance": 0.45,
+      "date": "2026-12-31T19:27:58.000Z",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "url": "https://arxiv.org/abs/2612.51184v1",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -210,13 +256,13 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-30T18:59:49.000Z",
-      "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI. Since a task constrains the body only through hand-object contact and foot placement, its high-level policy, System 1 (S1), predicts only the poses of the wrists and ankles and is pretrained on about 50,000 hours of egocentri",
+      "date": "2026-12-31T18:57:20.000Z",
+      "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation as a controlled behavioral probe: responses generated by a 7B instruction-tuned model are held fixed and evaluated by four open-weight scorer models ranging from 8B to 32B parameters. Across conditions, we vary only a single sentence stating that, in an earlier exchange, the model now being evaluated had given the scorer either a low or high rating. We find that this minimal manipulation produces",
       "category": "research-feed"
     },
     {
-      "title": "Threat Protection Configuration for AI-Assisted Programming",
-      "url": "https://arxiv.org/abs/2612.49152v1",
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "url": "https://arxiv.org/abs/2612.51130v1",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -229,13 +275,13 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-30T18:58:26.000Z",
-      "summary": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term goals, such as learning and software quality, call for more. Other stakeholders, such as instructors, mentors, and team leads, often share these goals but have little direct control over how the AI is used. We investigate how stakeholders can articulate their concerns as threat models and use them to configure AI coding assistants with protections for those longer-term goals. Thr",
+      "date": "2026-12-31T18:45:25.000Z",
+      "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable transformer reader works beside a persistent, versioned store that keeps what it has read, records which facts replaced which, selects the few facts each question needs and supplies weight-update material. The theory is an analogy for testable predictions, with no anatomical claim. With the reader fixed, ~700 tokens from the store instead of a ~959K-token raw window lift 3-hop accuracy from 34.4% to ",
       "category": "research-feed"
     },
     {
-      "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
-      "url": "https://arxiv.org/abs/2612.49141v1",
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "url": "https://arxiv.org/abs/2612.51122v1",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -248,13 +294,13 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-30T18:57:00.000Z",
-      "summary": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian Splatting and its dynamic extensions, provide high visual quality and real-time rendering capabilities, but their deployment over mobile networks remains constrained by large data volumes, reconstruction complexity,and stringent delivery requirements.In this context, compression is essential not only to reduce storage and transmission overhead, but also to enable scalable immersive content delivery under bandwidth and",
+      "date": "2026-12-31T18:42:34.000Z",
+      "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep track of the agent. With labels for 1% of the episodes, LaFreeWM solves 75% of planning tasks across four benchmarks. The LeWM baseline, trained on labeled episodes alone, reaches 64 to 66%, even with all episodes labeled. On PushT, where the agent is small, LaFreeWM more than doubles its success. Whe",
       "category": "research-feed"
     },
     {
-      "title": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
-      "url": "https://arxiv.org/abs/2612.49124v1",
+      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "url": "https://arxiv.org/abs/2612.51117v1",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -267,13 +313,13 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-30T18:52:35.000Z",
-      "summary": "We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\\varepsilon_i$-differential privacy. For Gaussian mean testing, each center sums bounded transformations of individual observations and adds Laplace noise calibrated to the transformation's range. As the number of independent centers grows with fixed proportions of each $(n_i,\\varepsilon_i)$ pair, we maximize local asymptotic power over the transformations and the weights in a weighted-sum test. The optimum clips observations at center-specific thresholds and weights the privatized statistics equally.",
+      "date": "2026-12-31T18:41:19.000Z",
+      "summary": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal. We introduce final-state sufficiency as a requirement on state tracking: once the final state is reached, the answer distribution depends on that state alone. We also introduce a controlled test using matched histories that add the same two edges to a graph in opposite orders while keeping the final graph, question, candidate answers, and input modality fixed. We measure the cor",
       "category": "research-feed"
     },
     {
-      "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
-      "url": "https://arxiv.org/abs/2612.49102v1",
+      "title": "Modeling Longitudinal Patient States with an EHR World Model",
+      "url": "https://arxiv.org/abs/2612.51114v1",
       "source": "arXiv cs.AI",
       "tags": [
         "research_paper",
@@ -286,46 +332,8 @@
         "reasoning"
       ],
       "importance": 0.45,
-      "date": "2026-12-30T18:47:00.000Z",
-      "summary": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain unclear. We study three same-model agents on GSM8K and MATH. After answering independently, each agent answers again after reading its own prior answer (own history), one shared answer, or all three answers. We compare their final-layer, last-token states by within-question dispersion and by the share of variance outside a shared linear subspace. First, relative to own history, reading all three answers brings states subst",
-      "category": "research-feed"
-    },
-    {
-      "title": "Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion",
-      "url": "https://arxiv.org/abs/2612.49087v1",
-      "source": "arXiv cs.AI",
-      "tags": [
-        "research_paper",
-        "evaluation",
-        "reasoning",
-        "ai_agents"
-      ],
-      "matching_tags": [
-        "ai_agents",
-        "reasoning"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-30T18:43:21.000Z",
-      "summary": "In a linear structural causal model, every directed edge carries a direct causal effect, and confounding is modeled by correlated error terms (bidirected edges). An effect is generically identifiable if, for almost all parameter values, it can be recovered from the covariances of the observed variables. For models whose directed edges form a tree, recent randomized polynomial-time algorithms decide whether an effect generically has one, two, or infinitely many solutions, i.e., values consistent with these covariances. However, they rely on polynomial identity testing and do not explain why an effect has one solution and not two. We give the first complete graphical criterion for the number o",
-      "category": "research-feed"
-    },
-    {
-      "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
-      "url": "https://arxiv.org/abs/2612.49083v1",
-      "source": "arXiv cs.AI",
-      "tags": [
-        "research_paper",
-        "evaluation",
-        "reasoning",
-        "ai_agents"
-      ],
-      "matching_tags": [
-        "ai_agents",
-        "reasoning"
-      ],
-      "importance": 0.45,
-      "date": "2026-12-30T18:41:28.000Z",
-      "summary": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-ended tasks, however, this gap cannot be assumed, because a verifier must first infer what constitutes success. This raises a central question: can an agent construct or widen such a gap at deployment time from a small amount of environment interaction and use this gap to aid policy",
+      "date": "2026-12-31T18:39:54.000Z",
+      "summary": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measurements complicate patient-state modeling. Here we introduce EHR-State, an EHR world model with more than 1B parameters that learns transferable patient-state representations from longitudinal clinical event sequences. EHR-State combines a semantics-aware event tokenizer with a causal Transformer to integrate longitudinal interventions and observations into a latent patient state. We train the model on MIMIC-IV and eICU i",
       "category": "research-feed"
     }
   ],
