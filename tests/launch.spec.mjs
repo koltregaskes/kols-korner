@@ -10,7 +10,7 @@ async function pages(dir) {
   const entries = await fs.readdir(dir, { withFileTypes: true });
   return (await Promise.all(entries.map(e => e.isDirectory() ? pages(path.join(dir,e.name)) : e.name.endsWith('.html') ? [path.join(dir,e.name)] : []))).flat();
 }
-const types = {'.html':'text/html','.css':'text/css','.js':'text/javascript','.json':'application/json','.svg':'image/svg+xml','.png':'image/png','.xml':'application/xml'};
+const types = {'.html':'text/html','.css':'text/css','.js':'text/javascript','.json':'application/json','.svg':'image/svg+xml','.png':'image/png','.webp':'image/webp','.xml':'application/xml'};
 for (const file of await pages(root)) {
  const relative = path.relative(root,file).replaceAll('\\','/');
  const html = await fs.readFile(file,'utf8');
@@ -43,8 +43,14 @@ for (const file of await pages(root)) {
   expect(await page.evaluate(()=>globalThis.__cspViolations)).toEqual([]);
   const overflow=await page.evaluate(findHorizontalOverflow);
   expect(overflow,JSON.stringify(overflow.slice(0,10))).toEqual([]);
-  const result = await new AxeBuilder({page}).analyze();
-  expect(result.violations.filter(v => ['serious','critical'].includes(v.impact)).map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))).toEqual([]);
+  // The focused skip-link intentionally overlays the header temporarily.
+  // Audit resting layout after its separately tested keyboard interaction.
+  await focused.evaluate(el=>el.blur());
+  await expect(page.locator('.skip-link')).not.toBeInViewport();
+  await expect.poll(()=>page.locator('.fade-in-up').evaluateAll(nodes=>nodes.every(el=>getComputedStyle(el).opacity==='1'))).toBe(true);
+  const result = await new AxeBuilder({page})
+    .withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']).analyze();
+  expect(result.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary}))}))).toEqual([]);
   const links = await page.locator('[href], [src]').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href')||n.getAttribute('src')).filter(Boolean));
   for(const link of links) {
    const url=new URL(link,page.url());
