@@ -1,10 +1,20 @@
 # Accessibility - Kol's Korner
 
 **Standard:** WCAG 2.2 AA (Web Content Accessibility Guidelines)
-**Last Updated:** 25 December 2025
-**Version:** 2.1.0
+**Last Updated:** 31 December 2026
+**Version:** 2.2.0
 
 This document describes the accessibility standard for this website and how to test it.
+
+## Verification status
+
+Claims in this document are only as strong as the checks behind them. As of 31 December 2026:
+
+- **Machine-checked:** reported in the local receipt `launch/ACCESSIBILITY-2026-12-31.md` (machine-readable: `launch/ACCESSIBILITY-COVERAGE-2026-12-31.json`). An axe-core sweep of **every HTML route** (370 routes) at 320px, 390px and 1280px widths against WCAG 2.0/2.1/2.2 A and AA rules passed with zero violations. Separately, scripted keyboard traversal passed on **8 routes × 3 widths (24 cases)** — it does not cover every route. Node test suite: 145/145 passing per the same receipt.
+- **Measured on the built pages** (same receipt): footer navigation targets are at least 24px high at 390px wide; many inline text links are smaller and rely on the WCAG 2.5.8 inline exception. 44×44px touch targets are **not** verified anywhere on the site.
+- **Pending manual checks:** screen-reader output (NVDA/VoiceOver/JAWS), real-device touch use, 200% zoom, and a fresh Lighthouse run. The Lighthouse scores below were last measured in December 2025 (v2.1.0) and are stale.
+
+Where a section says "pending", treat the feature as implemented in code but unproven for assistive-technology users until a manual pass is done.
 
 ---
 
@@ -40,11 +50,12 @@ This document describes the accessibility standard for this website and how to t
 **Where It's Implemented:**
 - All navigation links are keyboard accessible
 - Gallery modal has keyboard shortcuts for navigation
-- Newsletter form can be filled with keyboard only
-- Content filters (checkboxes) are keyboard accessible
+- News filter checkboxes are keyboard accessible
+- (No newsletter form exists yet — the /subscribe/ page is a "launching soon" notice)
 
 **Testing:**
 Unplug your mouse and try navigating the entire site with just your keyboard.
+Scripted keyboard traversal across eight page templates at 320/390/1280px passed on 31 December 2026 (skip link reaches `main`, every focused element shows an outline, traversal terminates) — receipt: `launch/ACCESSIBILITY-2026-12-31.md`. This covers 8 routes only, not every page. A manual pass is still pending.
 
 ---
 
@@ -106,9 +117,8 @@ View the HTML source - you should see semantic tags, not just `<div>` everywhere
 The label wraps the input, so clicking the text also activates the checkbox.
 
 **Where It's Implemented:**
-- Newsletter email input
-- Newsletter preference checkboxes (weekly/daily/all)
-- Content filter checkboxes (Articles/Images/Videos/Music)
+- News page filter checkboxes (highlight only, hide non-AI, topic tags)
+- Each label wraps or is associated with its input, so clicking the text activates it
 
 **Testing:**
 Click on the label text - it should activate the associated input.
@@ -213,24 +223,26 @@ Use semantic HTML first, ARIA second. Only add ARIA when HTML alone isn't clear 
 - [ ] ESC closes modal
 - [ ] No keyboard traps (can always tab out)
 
-**Screen Reader Testing (Optional):**
-- [ ] Install NVDA (Windows, free) or JAWS
+### Screen Reader Testing — pending
+
+- [ ] Install NVDA (Windows, free) or VoiceOver (Mac)
 - [ ] Navigate site with screen reader on
 - [ ] Check all images have meaningful alt text
 - [ ] Check form labels are announced
 - [ ] Check heading structure makes sense
+- [ ] Check the news filter count announces result changes (it uses a `role="status"` live region, but speech output is unverified)
 
 **Visual Testing:**
-- [ ] Zoom to 200% - content still readable
+- [ ] Zoom to 200% - content still readable — pending manual check
 - [ ] Check colour contrast with Chrome DevTools
 - [ ] Verify focus indicators visible
 - [ ] Test with dark mode on/off
 
 **Mobile Testing:**
-- [ ] Site works on phone (320px width)
-- [ ] Touch targets large enough (44px minimum)
-- [ ] No horizontal scrolling required
-- [ ] All features work on touchscreen
+- [ ] Site works on phone (320px width) — covered by automated checks at 320/390/1280px
+- [ ] Touch targets meet the WCAG 2.2 AA minimum of 24×24 CSS px — footer targets measured ≥24px high on 31 December 2026; inline text links are smaller under the inline exception. 44px targets are a best practice, not verified — pending manual check
+- [ ] No horizontal scrolling required — covered by automated overflow checks
+- [ ] All features work on touchscreen — pending manual check
 
 ### Automated Testing Tools
 
@@ -280,20 +292,27 @@ Use semantic HTML first, ARIA second. Only add ARIA when HTML alone isn't clear 
 
 ## Current Accessibility Score
 
-**Lighthouse Score (as of v2.1.0):**
-- Accessibility: **95/100** ✅
-- Best Practices: **100/100** ✅
-- SEO: **100/100** ✅
-- Performance: **98/100** ✅
+**Automated checks (31 December 2026 — receipt `launch/ACCESSIBILITY-2026-12-31.md`):**
+- axe-core WCAG 2.0/2.1/2.2 A/AA sweep: **0 violations** across all 370 routes at 320/390/1280px (1110 cases)
+- Keyboard traversal spec: **24/24 cases pass** — 8 routes × 3 widths, not every route
+- Node test suite: **145/145 pass**
+
+**Lighthouse Score (last measured v2.1.0, December 2025 — stale, pending re-run):**
+- Accessibility: **95/100**
+- Best Practices: **100/100**
+- SEO: **100/100**
+- Performance: **98/100**
 
 **Known Issues:**
-- None currently
+- Screen-reader output unverified — manual assistive-technology pass pending
+- Real-device touch targets and 200% zoom unverified — manual pass pending
+- Some inline text links are below 24×24px and rely on the WCAG 2.5.8 inline exception
 
 ---
 
 ## WCAG 2.2 AA Success Criteria
 
-Here are the main WCAG 2.2 AA criteria and how we meet them:
+Here are the main WCAG 2.2 AA criteria and how we meet them. ✅ means covered by automated checks (axe sweep across all routes, keyboard traversal on 8 routes, 31 December 2026 — receipt `launch/ACCESSIBILITY-2026-12-31.md`) or implemented in code; criteria whose real-world effect needs a screen reader or device are marked pending in the notes below the table.
 
 ### Perceivable
 
@@ -326,13 +345,13 @@ Here are the main WCAG 2.2 AA criteria and how we meet them:
 | **2.4.7 Focus Visible** | ✅ | Clear focus indicators on all elements |
 | **2.4.11 Focus Not Obscured (Minimum)** | ✅ | Focused elements not hidden by other content |
 | **2.5.3 Label in Name** | ✅ | Visible labels match accessible names |
-| **2.5.8 Target Size (Minimum)** | ✅ | Touch targets at least 44×44px |
+| **2.5.8 Target Size (Minimum)** | ✅ | WCAG 2.2 AA requires 24×24 CSS px. Footer targets measured ≥24px high at 390px on 31 Dec 2026; smaller inline links rely on the inline exception. 44×44px is not an AA requirement and is not verified |
 
 ### Understandable
 
 | Criterion | Status | How We Meet It |
 |-----------|--------|----------------|
-| **3.1.1 Language of Page** | ✅ | HTML lang attribute set (`lang="en"`) |
+| **3.1.1 Language of Page** | ✅ | HTML lang attribute set (`lang="en-GB"`) |
 | **3.2.1 On Focus** | ✅ | Focus doesn't trigger unexpected changes |
 | **3.2.2 On Input** | ✅ | Input doesn't trigger unexpected changes |
 | **3.2.3 Consistent Navigation** | ✅ | Navigation same on all pages |
@@ -345,7 +364,9 @@ Here are the main WCAG 2.2 AA criteria and how we meet them:
 | Criterion | Status | How We Meet It |
 |-----------|--------|----------------|
 | **4.1.2 Name, Role, Value** | ✅ | Proper HTML elements with ARIA when needed |
-| **4.1.3 Status Messages** | ✅ | Newsletter form shows clear status |
+| **4.1.3 Status Messages** | ✅ | News filter count uses a `role="status"` live region — speech output pending manual check |
+
+**Pending manual verification:** whether alt text is *meaningful* (1.1.1), link purpose in context (2.4.4), label announcement (3.3.2) and status-message speech output (4.1.3) can only be confirmed with a screen reader. All are pending. Error identification (3.3.1) has no live form to test — the newsletter does not exist yet.
 
 ---
 
@@ -374,10 +395,7 @@ Here are the main WCAG 2.2 AA criteria and how we meet them:
 
 ### Planned for Sprint 3+
 
-1. **Skip to Content Link**
-   - Add "Skip to main content" link at top of page
-   - Visible only when focused (keyboard users)
-   - Jumps past navigation to main content
+1. ~~**Skip to Content Link**~~ — **done.** A "Skip to main content" link is present on every non-redirect page, visible only on focus, and verified by scripted keyboard traversal.
 
 2. **Search Functionality**
    - Add accessible search with clear labels
@@ -390,7 +408,7 @@ Here are the main WCAG 2.2 AA criteria and how we meet them:
    - Clear labels on all controls
    - Progress indicator accessible to screen readers
 
-4. **Improved Error Messages**
+4. **Improved Error Messages** (applies once the newsletter form ships — no form exists today)
    - More specific form validation errors
    - ARIA live regions for dynamic errors
    - Clear instructions for fixing errors

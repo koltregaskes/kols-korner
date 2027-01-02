@@ -1,0 +1,33 @@
+{
+  "checkedAt": "2026-12-31",
+  "base": "rebased PR #70 head on main 41cf351",
+  "commit": "6ae4c51f28f569daae234cc5bd81ded33a57be1b",
+  "environment": {
+    "os": "macOS Darwin 27.2.0",
+    "node": "v24.22.3",
+    "playwright": "1.65.0",
+    "browser": "Microsoft Edge channel (msedge)",
+    "network": "external requests intercepted/aborted; no live host, no real fonts"
+  },
+  "routes": 370,
+  "widths": [320, 390, 1280],
+  "results": {
+    "axeSweep": { "spec": "tests/launch.spec.mjs", "passed": 1110, "failed": 0, "scope": "every HTML route x 3 widths, WCAG 2.0/2.1/2.2 A/AA, zero tolerated violations" },
+    "keyboardTraversal": { "spec": "tests/accessibility-controls.spec.mjs", "passed": 24, "failed": 0, "scope": "8 routes x 3 widths only; not every route" },
+    "otherBrowserSpecs": { "passed": 34, "failed": 0, "specs": ["news-state", "overflow", "csp", "privacy"] },
+    "nodeTests": { "passed": 145, "failed": 0, "note": "requires python on PATH; 16 security-pages meta-admission cases fail without it, identically on main" }
+  },
+  "touchTargets390px": {
+    "footerTargets": "min-height 24px (measured 342x24 at 390px)",
+    "inlineLinks": "17-21px, rely on WCAG 2.5.8 inline exception",
+    "44px": "no target reaches 44x44px"
+  },
+  "pending": ["screen-reader output", "real-device touch", "200% zoom", "live host", "fresh Lighthouse"],
+  "fileHashes": {
+    "tests/launch.spec.mjs": "bc7466f94a5151cc3335e129935e0f6416f70a6d1ba17a85c022a29dd912c065",
+    "tests/accessibility-controls.spec.mjs": "9ef0c3ed34a945396c36172789be24458cbbf4e8dfd7f05b3f776418131f2460",
+    "site/styles.css": "c073db7330811c25906d4d063132bea31a9e7829f16297ac246ec0ee32639914",
+    "site/news/index.html": "c5eaa527d5507616e6b3400ad7b93e8e4aafc4dfbc710f56b0fbc8b2829e1d32",
+    "playwright.config.mjs": "23a3c7d83966325b02f19b6c3f1c62853ecdfeafe2abfd9bc1ae0d401500a811"
+  }
+}
